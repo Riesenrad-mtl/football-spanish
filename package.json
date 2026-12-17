@@ -1,0 +1,56 @@
+{
+  "name": "lvyin-spanish",
+  "version": "1.0.0",
+  "description": "绿茵西语 · 用足球听懂西班牙语（单机离线学习软件）",
+  "main": "main.js",
+  "author": "绿茵西语",
+  "license": "MIT",
+  "private": true,
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder --win",
+    "dist:exe": "electron-builder --win --x64",
+    "dist:portable": "electron-builder --win --x64 --dir"
+  },
+  "devDependencies": {
+    "electron": "28.3.3",
+    "electron-builder": "24.13.3"
+  },
+  "build": {
+    "appId": "com.lvyin.spanish",
+    "productName": "绿茵西语",
+    "copyright": "Copyright © 2026 绿茵西语",
+    "directories": {
+      "output": "dist",
+      "buildResources": "build"
+    },
+    "files": [
+      "index.html",
+      "main.js",
+      "build/icon.ico",
+      "build/icon.png"
+    ],
+    "win": {
+      "target": [
+        { "target": "nsis", "arch": ["x64"] },
+        { "target": "portable", "arch": ["x64"] }
+      ],
+      "icon": "build/icon.ico",
+      "artifactName": "绿茵西语-${version}-${arch}.${ext}"
+    },
+    "nsis": {
+      "oneClick": false,
+      "perMachine": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "绿茵西语",
+      "deleteAppDataOnUninstall": false,
+      "language": "2052",
+      "installerLanguages": ["zh_CN"]
+    },
+    "portable": {
+      "artifactName": "绿茵西语-便携版-${version}.${ext}"
+    }
+  }
+}

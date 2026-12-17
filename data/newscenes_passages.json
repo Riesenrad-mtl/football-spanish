@@ -1,0 +1,6442 @@
+[
+ {
+  "id": "PG-NS-TR001",
+  "cat": "transfer",
+  "level": "B1",
+  "club": "皇马",
+  "title": "恩德里克签约皇马",
+  "source": "皇家马德里官网 · 2024-07-27",
+  "url": "https://www.realmadrid.com/es-ES/noticias/futbol/primer-equipo/actualidad/endrick-firmo-su-contrato-con-el-real-madrid-27-07-2024",
+  "context": "皇马官网报道巴西前锋恩德里克正式签约，效力六个赛季。",
+  "paras": [
+   {
+    "es": "Endrick ya es jugador del Real Madrid . El presidente Florentino Pérez le dio la bienvenida en la sala de juntas de la Ciudad Real Madrid , donde el delantero brasileño firmó el contrato que le unirá a nuestro club durante las próximas seis temporadas. Tras la firma, Endrick recibió una réplica del estadio, un reloj y una camiseta con su nombre y el dorsal número 16.",
+    "zh": "恩德里克正式成为皇马球员。主席弗洛伦蒂诺·佩雷斯在皇马城董事会议室迎接他，这位巴西前锋签下了效力未来六个赛季的合同。签约后，恩德里克收到了球场模型、手表和一件印有他名字的球衣。",
+    "words": [
+     {
+      "w": "el delantero",
+      "m": "前锋",
+      "form": [
+       "el delantero"
+      ]
+     },
+     {
+      "w": "el contrato",
+      "m": "合同",
+      "form": [
+       "el contrato"
+      ]
+     },
+     {
+      "w": "el estadio",
+      "m": "体育场",
+      "form": [
+       "el estadio"
+      ]
+     },
+     {
+      "w": "el es",
+      "m": "他是（ser）",
+      "form": [
+       "el es"
+      ]
+     }
+    ]
+   }
+  ],
+  "quiz": [
+   {
+    "q": "文中「el es」是什么意思？",
+    "options": [
+     "表示惊讶的语气",
+     "体育场",
+     "他是（ser）"
+    ],
+    "answer": 2,
+    "explain": "el es = 他是（ser）"
+   }
+  ],
+  "real": true
+ },
+ {
+  "id": "PG-NS-IN001",
+  "cat": "injury",
+  "level": "B1",
+  "club": "皇马",
+  "title": "库尔图瓦因感冒临时缺阵",
+  "source": "皇家马德里官网 · 2026-10-25",
+  "url": "https://www.realmadrid.com/es-ES/noticias/futbol/primer-equipo/actualidad/courtois-baja-de-ultima-hora-25-10-2026",
+  "context": "皇马官网赛前公布的临时缺阵通知，因患感冒，库尔图瓦缺席对巴萨的国家德比。",
+  "paras": [
+   {
+    "es": "Courtois es baja de última hora debido a un proceso gripal para el partido de esta noche entre el Real Madrid y el Barcelona, correspondiente a la décima jornada de Liga . En su lugar entra en la convocatoria Illia Voloshyn .",
+    "zh": "库尔图瓦因感冒，临时缺席今晚皇马对巴塞罗那的联赛第10轮比赛。沃洛申（Illia Voloshyn）顶替他进入大名单。",
+    "words": [
+     {
+      "w": "la convocatoria",
+      "m": "征召、大名单",
+      "form": [
+       "la convocatoria"
+      ]
+     },
+     {
+      "w": "el partido",
+      "m": "比赛",
+      "form": [
+       "el partido"
+      ]
+     },
+     {
+      "w": "la decima",
+      "m": "第十座欧冠",
+      "form": [
+       "la décima"
+      ]
+     },
+     {
+      "w": "el bar",
+      "m": "酒吧",
+      "form": [
+       "el Bar"
+      ]
+     }
+    ]
+   }
+  ],
+  "quiz": [
+   {
+    "q": "文中「la decima」是什么意思？",
+    "options": [
+     "表示惊讶的语气",
+     "第十座欧冠",
+     "征召、大名单"
+    ],
+    "answer": 1,
+    "explain": "la decima = 第十座欧冠"
+   }
+  ],
+  "real": true
+ },
+ {
+  "id": "PG-NS-IN002",
+  "cat": "injury",
+  "level": "B1",
+  "club": "皇马",
+  "title": "维尼修斯：进球很开心，但为受伤的队友难过",
+  "source": "皇家马德里官网 · 2024-11-09",
+  "url": "https://www.realmadrid.com/es-ES/noticias/futbol/primer-equipo/actualidad/vini-jr-estoy-muy-contento-por-los-goles-pero-triste-por-mis-companeros-lesionados-09-11-2024",
+  "context": "维尼修斯在皇马战胜奥萨苏纳、上演帽子戏法后接受采访，谈到进球喜悦与队友伤病。",
+  "paras": [
+   {
+    "es": "Vini Jr. fue decisivo en el triunfo del Real Madrid contra Osasuna al marcar un hat-trick en el Santiago Bernabéu . Al terminar el partido, el brasileño dijo: “Hoy hemos jugado muy bien, lo que no hemos venido haciendo en los últimos partidos. Pero también estoy triste por Militão , Rodrygo y Lucas . Es una pena que nos pase tantas veces esta temporada. Ojalá podamos seguir firmes por ellos y puedan volver cuanto antes. Estoy muy contento por los goles, pero la sensación que tengo es de tristeza porque Militão tenga que volver a pasar por eso”.",
+    "zh": "维尼修斯在圣地亚哥伯纳乌对奥萨苏纳的比赛中上演帽子戏法，成为皇马取胜的关键。赛后这位巴西人说：『今天我们踢得很好，这是最近几场比赛没做到的。但我也为米利唐、罗德里戈和卢卡斯（受伤）感到难过。』",
+    "words": [
+     {
+      "w": "el partido",
+      "m": "比赛",
+      "form": [
+       "el partido"
+      ]
+     },
+     {
+      "w": "el triunfo",
+      "m": "胜利",
+      "form": [
+       "el triunfo"
+      ]
+     },
+     {
+      "w": "decisivo",
+      "m": "决定性的",
+      "form": [
+       "decisivo"
+      ]
+     },
+     {
+      "w": "tambien",
+      "m": "也",
+      "form": [
+       "también"
+      ]
+     },
+     {
+      "w": "marcar",
+      "m": "进球；得分",
+      "form": [
+       "marcar"
+      ]
+     },
+     {
+      "w": "seguir",
+      "m": "继续",
+      "form": [
+       "seguir"
+      ]
+     },
+     {
+      "w": "pasar",
+      "m": "传球",
+      "form": [
+       "pasar"
+      ]
+     },
+     {
+      "w": "ellos",
+      "m": "他们",
+      "form": [
+       "ellos"
+      ]
+     },
+     {
+      "w": "tengo",
+      "m": "我有（tener）",
+      "form": [
+       "tengo"
+      ]
+     }
+    ]
+   },
+   {
+    "es": "“Estoy muy bien desde el último parón, en el que he podido estar en Madrid por la lesión. He recuperado bien y siento que estoy en mi mejor versión. Tengo que seguir así para ayudar al equipo como la última temporada. Ojalá podamos ganar muchos títulos para los madridistas”.",
+    "zh": "『上一次国家队比赛间歇期后我状态很好，那时因伤留在马德里，恢复得不错，感觉正处于最佳状态。我要继续保持，像上赛季那样帮助球队。但愿我们能为球迷赢得很多冠军。』",
+    "words": [
+     {
+      "w": "los madridistas",
+      "m": "皇马球迷",
+      "form": [
+       "los madridistas"
+      ]
+     },
+     {
+      "w": "la lesion",
+      "m": "伤病",
+      "form": [
+       "la lesión"
+      ]
+     },
+     {
+      "w": "seguir",
+      "m": "继续",
+      "form": [
+       "seguir"
+      ]
+     },
+     {
+      "w": "ganar",
+      "m": "赢，获胜",
+      "form": [
+       "ganar"
+      ]
+     },
+     {
+      "w": "tengo",
+      "m": "我有（tener）",
+      "form": [
+       "Tengo"
+      ]
+     }
+    ]
+   },
+   {
+    "es": "Mejor partido de la temporada “Seguro. El míster ha encontrado la solución y los jugadores hemos puesto en práctica lo que nos ha dicho y lo que hemos entrenado estos últimos días. Creo que tenemos que seguir así, compactos y juntos para hacer grandes cosas esta temporada”.",
+    "zh": "本赛季最好的比赛 『当然。主帅找到了办法，我们把这几天练的东西都用在场上。我认为要保持这种紧凑、团结的状态，这个赛季才能干成大事。』",
+    "words": [
+     {
+      "w": "la temporada",
+      "m": "赛季",
+      "form": [
+       "la temporada"
+      ]
+     },
+     {
+      "w": "seguir",
+      "m": "继续",
+      "form": [
+       "seguir"
+      ]
+     }
+    ]
+   },
+   {
+    "es": "Compromiso colectivo “La clave siempre es el ritmo del juego. Hemos empezado bien y fuertes desde el inicio. Tenemos que jugar así porque luego las cosas salen bien”.",
+    "zh": "团队的投入 『关键始终是比赛节奏。我们开场就踢得又稳又猛。就该这样踢，后面的一切才会顺。』",
+    "words": [
+     {
+      "w": "la clave",
+      "m": "关键",
+      "form": [
+       "La clave"
+      ]
+     },
+     {
+      "w": "siempre",
+      "m": "总是",
+      "form": [
+       "siempre"
+      ]
+     },
+     {
+      "w": "juego",
+      "m": "我踢（jugar）",
+      "form": [
+       "juego"
+      ]
+     }
+    ]
+   }
+  ],
+  "quiz": [
+   {
+    "q": "文中「los madridistas」是什么意思？",
+    "options": [
+     "皇马球迷",
+     "进球；得分",
+     "决定性的"
+    ],
+    "answer": 0,
+    "explain": "los madridistas = 皇马球迷"
+   }
+  ],
+  "real": true
+ },
+ {
+  "id": "PG-NS-IN003",
+  "cat": "injury",
+  "level": "B1",
+  "club": "皇马",
+  "title": "穆里尼奥术后探望阿森西奥",
+  "source": "皇家马德里官网 · 2026-10-01",
+  "url": "https://www.realmadrid.com/es-ES/noticias/futbol/primer-equipo/actualidad/mourinho-visita-a-asencio-tras-la-operacion-01-10-2026",
+  "context": "皇马主帅穆里尼奥前往医院探望刚做完手术的后卫劳尔·阿森西奥。",
+  "paras": [
+   {
+    "es": "José Mourinho acudió al hospital para visitar a Raúl Asencio después de su operación . Nuestro entrenador se interesó por el estado del defensa madridista, que ha sido intervenido con éxito de una fractura por estrés en la tibia derecha.",
+    "zh": "何塞·穆里尼奥前往医院探望劳尔·阿森西奥。我们的主帅关心这位皇马后卫的恢复情况——他刚成功接受了右小腿应力性骨折手术。",
+    "words": [
+     {
+      "w": "el defensa",
+      "m": "后卫",
+      "form": [
+       "el defensa"
+      ]
+     },
+     {
+      "w": "madridista",
+      "m": "皇马球迷",
+      "form": [
+       "madridista"
+      ]
+     },
+     {
+      "w": "el es",
+      "m": "他是（ser）",
+      "form": [
+       "el es"
+      ]
+     }
+    ]
+   }
+  ],
+  "quiz": [
+   {
+    "q": "文中「el es」是什么意思？",
+    "options": [
+     "表示惊讶的语气",
+     "皇马球迷",
+     "他是（ser）"
+    ],
+    "answer": 2,
+    "explain": "el es = 他是（ser）"
+   }
+  ],
+  "real": true
+ },
+ {
+  "id": "PG-NS-AC001",
+  "cat": "academy",
+  "level": "B1",
+  "club": "皇马",
+  "title": "皇马B队开启季前备战",
+  "source": "皇家马德里官网 · 2025-07-29",
+  "url": "https://www.realmadrid.com/es-ES/noticias/futbol/cantera-femenina/actualidad/el-real-madrid-b-arranco-la-pretemporada-29-07-2025",
+  "context": "皇马官网报道皇马女足B队季前训练。",
+  "paras": [
+   {
+    "es": "Primer día de trabajo del Real Madrid B . Tras pasar el lunes los exámenes médicos, las jugadoras realizaron su primer entrenamiento sobre el césped del campo 10 de la Ciudad Real Madrid . La sesión comenzó con trabajo físico para, posteriormente, llevar a cabo ejercicios con el balón como protagonista.",
+    "zh": "皇马B队开始工作第一天。周一体检后，球员们在皇马城10号场完成首次训练。训练以体能开始，随后进行有球练习。",
+    "words": [
+     {
+      "w": "el cesped",
+      "m": "草坪",
+      "form": [
+       "el césped"
+      ]
+     },
+     {
+      "w": "el campo",
+      "m": "球场",
+      "form": [
+       "el campo"
+      ]
+     },
+     {
+      "w": "el balon",
+      "m": "足球（球）",
+      "form": [
+       "el balón"
+      ]
+     },
+     {
+      "w": "pasar",
+      "m": "传球",
+      "form": [
+       "pasar"
+      ]
+     }
+    ]
+   },
+   {
+    "es": "David Fernández , que cumple su quinta temporada en el club, será el encargado de dirigir al equipo en su segunda temporada en Primera Federación. Mario Fraguas hará la función de segundo entrenador, Igor Asenjo la de preparador físico y Javier Ochandiano será el entrenador de porteras. La competición arrancará el fin de semana del 6 y 7 de septiembre. El primer partido tendrá lugar en casa frente al Alavés.",
+    "zh": "大卫·费尔南德斯在俱乐部效力第五个赛季，将带队征战西协甲第二个赛季。马里奥·弗拉加斯任助理教练，伊戈尔·阿森霍负责体能，哈维尔·奥昌迪亚诺任门将教练。",
+    "words": [
+     {
+      "w": "el entrenador",
+      "m": "教练",
+      "form": [
+       "el entrenador"
+      ]
+     }
+    ]
+   },
+   {
+    "es": "Hasta el momento, están confirmados los siguientes amistosos: 08/08: Real Madrid B – Madrid CFF B (1-0) 13/08: Alavés – Real Madrid B (2-1) 17/08: Real Madrid B – Atlético de Madrid B (0-4) 23/08: Torneo de León - Real Oviedo- Real Madrid B (1-0) - Olímpico de León - Real Madrid B (0-2) 27/08: Real Madrid B – CD Getafe Femenino (2-0) 30/08: Cacereño – Real Madrid B (6-7, en los penaltis)",
+    "zh": "目前已确认的热身赛包括：8月8日皇马B-马德里CFF B（1-0）、8月13日阿拉维斯-皇马B（2-1）、8月17日皇马B-马竞B（0-4）等。",
+    "words": []
+   }
+  ],
+  "quiz": [
+   {
+    "q": "文中「el balon」是什么意思？",
+    "options": [
+     "表示惊讶的语气",
+     "足球（球）",
+     "表示惊讶的语气"
+    ],
+    "answer": 1,
+    "explain": "el balon = 足球（球）"
+   }
+  ],
+  "real": true
+ },
+ {
+  "id": "PG-NS-AC002",
+  "cat": "academy",
+  "level": "B1",
+  "club": "皇马",
+  "title": "青训周末战报",
+  "source": "皇家马德里官网 · 2025-02-21",
+  "url": "https://www.realmadrid.com/es-ES/noticias/futbol/cantera-masculina/actualidad/fin-de-semana-de-la-cantera-21-02-2025",
+  "context": "皇马官网汇总各级青训队周末联赛结果。",
+  "paras": [
+   {
+    "es": "Nuevo fin de semana de compromisos de Liga para todos equipos de la cantera del Real Madrid , excepto el Cadete A . El Castilla se impuso al Alcorcón en el Alfredo Di Stéfano ( 2-1 ). Victorias del Real Madrid C , Juvenil A , Juvenil C , Cadete B , los infantiles , los alevines , los benjamines y los prebenjamines .",
+    "zh": "皇马各级青训队迎来又一个联赛周末，只有青年A队例外。卡斯蒂亚在阿尔弗雷多·迪·斯蒂法诺球场2比1击败阿尔科孔。皇马C队、青年A队、青年C队、少年B队、儿童队、雏鹰队和Benjamin队均取得胜利。",
+    "words": [
+     {
+      "w": "di stefano",
+      "m": "迪斯蒂法诺",
+      "form": [
+       "Di Stéfano"
+      ]
+     }
+    ]
+   }
+  ],
+  "quiz": [
+   {
+    "q": "文中「di stefano」是什么意思？",
+    "options": [
+     "表示惊讶的语气",
+     "表示惊讶的语气",
+     "迪斯蒂法诺"
+    ],
+    "answer": 2,
+    "explain": "di stefano = 迪斯蒂法诺"
+   }
+  ],
+  "real": true
+ },
+ {
+  "id": "PG-NS-AC003",
+  "cat": "academy",
+  "level": "B1",
+  "club": "皇马",
+  "title": "青训周末战报",
+  "source": "皇家马德里官网 · 2024-02-02",
+  "url": "https://www.realmadrid.com/es-ES/noticias/futbol/cantera-masculina/actualidad/fin-de-semana-de-la-cantera-02-02-2024",
+  "context": "皇马官网汇总各级青训队周末联赛结果。",
+  "paras": [
+   {
+    "es": "Fin de semana de compromisos de Liga para nuestros equipos de la cantera. El Real Madrid Castilla perdió en su visita al Ceuta en la 22ª jornada de la Primera Federación (2-0). Victorias del Real Madrid C , los juveniles , el Cadete A , los infantiles, los alevines y los benjamines .",
+    "zh": "我们的青训队迎来联赛周末。皇马卡斯蒂亚在西协甲第22轮客场0比2负于休达。皇马C队、各青年队、少年A队、儿童队、雏鹰队和Benjamin队获胜。",
+    "words": []
+   },
+   {
+    "es": "Trival Valderas-Real Madrid C (1-2) Los de Pau Quesada consiguieron tres puntos importantes a domicilio con goles de Loren Zúñiga y Cuenca .",
+    "zh": "特里瓦尔-皇马C（1-2） 保·克萨达的球队客场拿到宝贵的三分，由洛伦·苏尼加和昆卡进球。",
+    "words": []
+   },
+   {
+    "es": "Leganés-Juvenil A (1-2) El primer juvenil ganó en su visita al Leganés. Mesonero e Iker Bravo fueron los goleadores del filial.",
+    "zh": "莱加内斯-青年A队（1-2） 青年一队客场战胜莱加内斯，梅塞内罗和伊克尔·布拉沃为预备队破门。",
+    "words": []
+   }
+  ],
+  "quiz": [],
+  "real": true
+ },
+ {
+  "id": "PG-NS-AC004",
+  "cat": "academy",
+  "level": "B1",
+  "club": "皇马",
+  "title": "少年B队夺得荣誉联赛第一组冠军",
+  "source": "皇家马德里官网 · 2025-05-17",
+  "url": "https://www.realmadrid.com/es-ES/noticias/futbol/cantera-masculina/actualidad/el-cadete-b-campeon-del-grupo-1-de-la-division-de-honor-17-05-2025",
+  "context": "皇马官网：少年B队提前两轮夺冠。",
+  "paras": [
+   {
+    "es": "El Cadete B del Real Madrid se alzó con el título de campeón del Grupo 1 de la División de Honor después de imponerse al Complutense Alcalá a domicilio (0-7). Nuestro filial, que todavía no conoce la derrota este curso (24 triunfos y 4 empates), se proclamó campeón a falta de dos jornadas.",
+    "zh": "皇马少年B队在客场7比0大胜康普卢滕塞·阿拉卡拉后，夺得荣誉联赛第一组冠军。这支预备队本赛季尚未尝败绩（24胜4平），提前两轮加冕。",
+    "words": [
+     {
+      "w": "el titulo",
+      "m": "冠军；头衔",
+      "form": [
+       "el título"
+      ]
+     },
+     {
+      "w": "imponerse",
+      "m": "战胜、取胜",
+      "form": [
+       "imponerse"
+      ]
+     },
+     {
+      "w": "el grupo",
+      "m": "团队、全队",
+      "form": [
+       "el Grupo"
+      ]
+     }
+    ]
+   }
+  ],
+  "quiz": [
+   {
+    "q": "文中「imponerse」是什么意思？",
+    "options": [
+     "战胜、取胜",
+     "冠军；头衔",
+     "团队、全队"
+    ],
+    "answer": 0,
+    "explain": "imponerse = 战胜、取胜"
+   }
+  ],
+  "real": true
+ },
+ {
+  "id": "PG-NS-AC005",
+  "cat": "academy",
+  "level": "B1",
+  "club": "皇马",
+  "title": "比利亚雷亚尔B队1-1卡斯蒂亚",
+  "source": "皇家马德里官网 · 2024-09-07",
+  "url": "https://www.realmadrid.com/es-ES/noticias/futbol/cantera-masculina/cronicas/cronica-villarreal-b-castilla-jornada-3-liga-07-09-2024",
+  "context": "皇马官网西协甲第3轮战报。",
+  "paras": [
+   {
+    "es": "El Real Madrid Castilla logró un empate en su visita a la Ciudad Deportiva José Manuel Llaneza. Nuestro equipo acabó 1-1 en el duelo de filiales ante el Villarreal B en un encuentro en el que Víctor Muñoz fue el encargado de abrir el marcador en el 70’. Sin embargo, en el último tramo de partido, el conjunto local volvió a poner las tablas. Los jugadores de Raúl ya piensan en su próximo compromiso de la Primera Federación , en el que se enfrentarán al Betis Deportivo en el Alfredo Di Stéfano (domingo, 12:00 h).",
+    "zh": "皇马卡斯蒂亚客场1比1战平比利亚雷亚尔B队。第70分钟维克托·穆尼奥斯为我们的球队首开纪录，但终场前主队扳平。",
+    "words": [
+     {
+      "w": "abrir el marcador",
+      "m": "首开纪录、改写比分",
+      "form": [
+       "abrir el marcador"
+      ]
+     },
+     {
+      "w": "el marcador",
+      "m": "记分牌",
+      "form": [
+       "el marcador"
+      ]
+     },
+     {
+      "w": "di stefano",
+      "m": "迪斯蒂法诺",
+      "form": [
+       "Di Stéfano"
+      ]
+     }
+    ]
+   },
+   {
+    "es": "Durante los primeros compases del partido la igualdad fue la tónica predominante. Nuestro filial, con algo más de presencia ofensiva, tuvo la primera ocasión del partido en el 27’, cuando Asencio remató un córner de cabeza que se marchó rozando el palo. La respuesta del rival llegó dos minutos más tarde con un disparo de Fabio Blanco desde la frontal que se fue desviado. En el 36’, Fran González evitó que el Villarreal B se adelantara al repeler un golpeo cruzado de Etta Eyong en una gran demostración de reflejos. Ya al borde del final del primer tiempo, Loren Zúñiga también pudo abrir el marcador tras recoger un buen pase en el área, pero el meta rival logró desviar su disparo en el mano a mano.",
+    "zh": "比赛开局双方势均力敌。我们的预备队进攻稍占优势，第27分钟阿森西奥头球攻门擦柱而出。两分钟后对手还以颜色。",
+    "words": [
+     {
+      "w": "abrir el marcador",
+      "m": "首开纪录、改写比分",
+      "form": [
+       "abrir el marcador"
+      ]
+     },
+     {
+      "w": "el marcador",
+      "m": "记分牌",
+      "form": [
+       "el marcador"
+      ]
+     },
+     {
+      "w": "mano a mano",
+      "m": "单刀（一对一）",
+      "form": [
+       "mano a mano"
+      ]
+     },
+     {
+      "w": "el partido",
+      "m": "比赛",
+      "form": [
+       "el partido"
+      ]
+     },
+     {
+      "w": "de cabeza",
+      "m": "头球（方式）",
+      "form": [
+       "de cabeza"
+      ]
+     },
+     {
+      "w": "el area",
+      "m": "禁区",
+      "form": [
+       "el área"
+      ]
+     },
+     {
+      "w": "tambien",
+      "m": "也",
+      "form": [
+       "también"
+      ]
+     },
+     {
+      "w": "el palo",
+      "m": "门柱",
+      "form": [
+       "el palo"
+      ]
+     },
+     {
+      "w": "desviar",
+      "m": "改变方向、蹭",
+      "form": [
+       "desviar"
+      ]
+     }
+    ]
+   },
+   {
+    "es": "Llegan los goles Después del paso por los vestuarios, los locales fueron en busca del primer tanto y Joseda lo intentó con un disparo lejano que de nuevo Fran González despejó con una buena estirada (51’). Inmediatamente después, nuestro equipo dio la réplica con un cabezazo picado de Gonzalo que Rubén Gómez detuvo hábilmente. Cumplida la hora de juego, Campos probó fortuna con un buen golpeo ajustado desde la frontal que el portero rival envió a córner. La insistencia dio sus frutos en el 70’ gracias a Víctor Muñoz , que conectó un potente tiro a pase de David Jiménez para hacer el 0-1. Sin embargo, en el minuto 81’, Etta Eyong remató en el área para devolver la igualdad al marcador. Ambos equipos pudieron hacerse con el triunfo en los últimos minutos, pero los guardametas lo evitaron y el partido terminó 1-1.",
+    "zh": "进球到来 中场休息后主队寻求首个进球，霍塞达（51分钟）远射又被弗兰·冈萨雷斯精彩扑救。紧接着我们的球队由冈萨洛头球回敬。",
+    "words": [
+     {
+      "w": "los locales",
+      "m": "主队",
+      "form": [
+       "los locales"
+      ]
+     },
+     {
+      "w": "el portero",
+      "m": "守门员",
+      "form": [
+       "el portero"
+      ]
+     },
+     {
+      "w": "el partido",
+      "m": "比赛",
+      "form": [
+       "el partido"
+      ]
+     },
+     {
+      "w": "la replica",
+      "m": "复刻版",
+      "form": [
+       "la réplica"
+      ]
+     },
+     {
+      "w": "el triunfo",
+      "m": "胜利",
+      "form": [
+       "el triunfo"
+      ]
+     },
+     {
+      "w": "el minuto",
+      "m": "分钟",
+      "form": [
+       "el minuto"
+      ]
+     },
+     {
+      "w": "el area",
+      "m": "禁区",
+      "form": [
+       "el área"
+      ]
+     },
+     {
+      "w": "juego",
+      "m": "我踢（jugar）",
+      "form": [
+       "juego"
+      ]
+     }
+    ]
+   }
+  ],
+  "quiz": [
+   {
+    "q": "文中「mano a mano」是什么意思？",
+    "options": [
+     "记分牌",
+     "首开纪录、改写比分",
+     "单刀（一对一）"
+    ],
+    "answer": 2,
+    "explain": "mano a mano = 单刀（一对一）"
+   }
+  ],
+  "real": true
+ },
+ {
+  "id": "PG-NS-AC006",
+  "cat": "academy",
+  "level": "B1",
+  "club": "皇马",
+  "title": "青年A队冠军杯八强对毕尔巴鄂",
+  "source": "皇家马德里官网 · 2026-04-28",
+  "url": "https://www.realmadrid.com/es-ES/noticias/futbol/cantera-masculina/actualidad/el-juvenil-a-se-medira-al-athletic-club-en-los-cuartos-de-final-de-la-copa-de-campeones-28-04-2026",
+  "context": "皇马官网：青年A队冠军杯四分之一决赛赛程。",
+  "paras": [
+   {
+    "es": "El Juvenil A se enfrentará al Athletic Club en los cuartos de final de la Copa de Campeones. El partido de ida se disputará en la Ciudad Real Madrid el 9 de mayo a las 17:00 h, mientras que la vuelta tendrá lugar a domicilio el 13 del mismo mes, también a las 17:00 h.",
+    "zh": "青年A队将在冠军杯四分之一决赛对阵毕尔巴鄂竞技。首回合5月9日17:00在皇马城进行，次回合同月13日同样17:00客场作战。",
+    "words": [
+     {
+      "w": "el partido de ida",
+      "m": "首回合",
+      "form": [
+       "El partido de ida"
+      ]
+     },
+     {
+      "w": "el partido",
+      "m": "比赛",
+      "form": [
+       "El partido"
+      ]
+     },
+     {
+      "w": "tambien",
+      "m": "也",
+      "form": [
+       "también"
+      ]
+     },
+     {
+      "w": "cuartos",
+      "m": "八强",
+      "form": [
+       "cuartos"
+      ]
+     }
+    ]
+   }
+  ],
+  "quiz": [
+   {
+    "q": "文中「el partido de ida」是什么意思？",
+    "options": [
+     "表示惊讶的语气",
+     "首回合",
+     "表示惊讶的语气"
+    ],
+    "answer": 1,
+    "explain": "el partido de ida = 首回合"
+   }
+  ],
+  "real": true
+ },
+ {
+  "id": "PG-NS-CO001",
+  "cat": "coach",
+  "level": "B1",
+  "club": "皇马",
+  "title": "安切洛蒂成首位欧冠200场主帅",
+  "source": "皇家马德里官网 · 2024-04-07",
+  "url": "https://www.realmadrid.com/es-ES/noticias/futbol/primer-equipo/actualidad/ancelotti-primer-entrenador-en-alcanzar-los-200-partidos-en-la-champions-07-04-2024",
+  "context": "皇马官网：安切洛蒂成为欧冠史上首位执教200场的主教练。",
+  "paras": [
+   {
+    "es": "Carlo Ancelotti es el primer entrenador que alcanza los 200 partidos en la Champions League. El italiano llegó a esta cifra en el empate frente al Manchester City en el Santiago Bernabéu . Desde que se estrenó este formato en la temporada 1992/93, nadie ha conseguido este hito, para el que solo se tienen en cuenta las fases finales de la competición y no las de clasificación.",
+    "zh": "卡洛·安切洛蒂是首位执教欧冠达到200场的主帅。这位意大利人在伯纳乌对曼城的平局中达成这一数字。自1992/93赛季采用这一赛制以来，无人做到过，能执教这么多场已属不易。",
+    "words": [
+     {
+      "w": "la champions league",
+      "m": "欧冠联赛",
+      "form": [
+       "la Champions League"
+      ]
+     },
+     {
+      "w": "la temporada",
+      "m": "赛季",
+      "form": [
+       "la temporada"
+      ]
+     },
+     {
+      "w": "desde que",
+      "m": "自从",
+      "form": [
+       "Desde que"
+      ]
+     }
+    ]
+   },
+   {
+    "es": "Los encuentros del técnico italiano en la Champions se reparten entre 21 ediciones y ocho equipos: Parma (6), Juventus (10), Milan (73), Chelsea (18), PSG (10), Bayern de Múnich (12), Nápoles (12) y Real Madrid (59). Además, es el único entrenador que ha ganado cuatro veces esta competición (dos con el Real Madrid y dos con el Milan) y el que más victorias acumula (114).",
+    "zh": "这位意大利教练的欧冠场次分布在21届赛事、8支球队：帕尔马（6）、尤文图斯（10）、AC米兰（73）、切尔西（18）、巴黎圣日耳曼（10）、拜仁慕尼黑（12）、那不勒斯（12）和皇马（59）。他还是唯一四次赢得这项赛事的教练。",
+    "words": []
+   },
+   {
+    "es": "Ancelotti: “Llegar a 200 partidos en Champions significa mucho” “Tiene bastante mérito. Recuerdo mi primer partido, fue contra el Sparta de Praga cuando estaba en el Parma. Entonces, llegar a 200 partidos significaba mucho. Ha sido un éxito sobrevivir tantos años en el fútbol, especialmente a mi edad”.",
+    "zh": "安切洛蒂：『执教200场欧冠意义重大。相当了不起。我记得我的第一场，是对布拉格斯巴达，那时我在帕尔马。能执教200场意义重大。能在足球界生存这么多年是一种成功，尤其在我这个年龄。』",
+    "words": []
+   }
+  ],
+  "quiz": [
+   {
+    "q": "文中「la champions league」是什么意思？",
+    "options": [
+     "欧冠联赛",
+     "表示惊讶的语气",
+     "表示惊讶的语气"
+    ],
+    "answer": 0,
+    "explain": "la champions league = 欧冠联赛"
+   }
+  ],
+  "real": true
+ },
+ {
+  "id": "PG-NS-CO002",
+  "cat": "coach",
+  "level": "B1",
+  "club": "皇马",
+  "title": "安切洛蒂获意大利最佳教练奖",
+  "source": "皇家马德里官网 · 2025-03-24",
+  "url": "https://www.realmadrid.com/es-ES/noticias/futbol/primer-equipo/actualidad/ancelotti-recibe-el-premio-al-mejor-entrenador-italiano-de-la-temporada-pasada-24-03-2025",
+  "context": "皇马官网：安切洛蒂获意大利足协特别金板凳奖，表彰其第五座欧冠与执教生涯。",
+  "paras": [
+   {
+    "es": "Carlo Ancelotti recibió el premio Panchina d'Oro Speciale en un acto que organiza la Federación Italiana de Fútbol y que se celebró en Florencia. Nuestro entrenador fue reconocido por la consecución de su quinta Champions, la 15ª del Real Madrid, y su trayectoria.",
+    "zh": "卡洛·安切洛蒂在意大利足协组织、于佛罗伦萨举行的仪式上获得特别金板凳奖。我们的教练因夺得第五座欧冠（皇马第15座）及其执教生涯而受到表彰。",
+    "words": []
+   },
+   {
+    "es": "Tras recoger el galardón, Ancelotti declaró: “Es muy emocionante estar aquí, muy emocionante. El tema es el fútbol del Real Madrid. No tiene una identidad concreta, es flexible. Intentamos adaptarnos a los distintos rivales y a las diferentes situaciones dentro del partido”.",
+    "zh": "领奖后，安切洛蒂表示：『来到这里非常激动。重点是皇马的足球。它没有固定的身份，很灵活。我们努力适应不同的对手和比赛中的不同情形。』",
+    "words": [
+     {
+      "w": "emocionante",
+      "m": "激动人心的",
+      "form": [
+       "emocionante"
+      ]
+     },
+     {
+      "w": "el partido",
+      "m": "比赛",
+      "form": [
+       "el partido"
+      ]
+     }
+    ]
+   },
+   {
+    "es": "“Nuestro trabajo, el mío y el de mi cuerpo técnico, es intentar focalizar a los jugadores. Su actitud, su sacrificio, su concentración… Creo que en el trato entre personas uno tiene que ser quien es. Todos dicen: ‘Es cuestión de ser un buen gestor, de gestionar bien’. Sí, pero no es algo que haya tenido que estudiar. Es como soy y siempre seré así”.",
+    "zh": "『我们的工作——我和我的教练组——是努力让球员专注。他们的态度、牺牲精神、专注度……我认为在人与人的相处中，一个人必须做真实的自己。大家都说关键在于做个好的管理者，是的，但这并不是我刻意去做的。』",
+    "words": [
+     {
+      "w": "siempre",
+      "m": "总是",
+      "form": [
+       "siempre"
+      ]
+     }
+    ]
+   }
+  ],
+  "quiz": [
+   {
+    "q": "文中「emocionante」是什么意思？",
+    "options": [
+     "激动人心的",
+     "表示惊讶的语气",
+     "表示惊讶的语气"
+    ],
+    "answer": 0,
+    "explain": "emocionante = 激动人心的"
+   }
+  ],
+  "real": true
+ },
+ {
+  "id": "PG-NS-CO003",
+  "cat": "coach",
+  "level": "B1",
+  "club": "皇马",
+  "title": "穆里尼奥皇马执教场次第五多",
+  "source": "皇家马德里官网 · 2026-11-28",
+  "url": "https://www.realmadrid.com/es-ES/noticias/futbol/primer-equipo/actualidad/mourinho-5o-entrenador-con-mas-partidos-en-el-real-madrid-28-11-2026",
+  "context": "皇马官网：穆里尼奥达成执教皇马198场，升至队史第五。",
+  "paras": [
+   {
+    "es": "José Mourinho alcanzó contra la Real Sociedad los 198 encuentros como entrenador del Real Madrid . El técnico, que posee un balance de 145 victorias, 28 empates y 25 derrotas, supera a un histórico como Leo Beenhakker y se convierte en el quinto entrenador madridista con más partidos. Por delante se encuentran Miguel Muñoz (605), Ancelotti (353), Zidane (263) y Del Bosque (246).",
+    "zh": "何塞·穆里尼奥在对皇家社会的比赛中达成执教皇马198场。这位教练战绩为145胜28平25负，超越了名宿莱奥·贝恩哈克，成为皇马执教场次第五多的主帅。",
+    "words": [
+     {
+      "w": "por delante",
+      "m": "领先",
+      "form": [
+       "Por delante"
+      ]
+     },
+     {
+      "w": "madridista",
+      "m": "皇马球迷",
+      "form": [
+       "madridista"
+      ]
+     },
+     {
+      "w": "historico",
+      "m": "历史性的",
+      "form": [
+       "histórico"
+      ]
+     }
+    ]
+   },
+   {
+    "es": "Los partidos de Mourinho al frente de nuestro equipo se dividen así: 129 de Liga, 41 de Champions, 24 de Copa del Rey y 4 de Supercopa de España. Su palmarés como técnico del Real Madrid está compuesto por tres títulos: 1 Liga, 1 Copa del Rey y 1 Supercopa de España. Leo Beenhakker dirigió a nuestro equipo entre 1986 y 1989, y en 1992; ganó 3 Ligas, 1 Copa del Rey y 2 Supercopas de España.",
+    "zh": "穆里尼奥执教我们球队的场次分布为：联赛129场、欧冠41场、国王杯24场、西班牙超级杯4场。他作为皇马教练的荣誉包括三座冠军：1座联赛、1座国王杯和1座西班牙超级杯。",
+    "words": []
+   }
+  ],
+  "quiz": [
+   {
+    "q": "文中「historico」是什么意思？",
+    "options": [
+     "历史性的",
+     "表示惊讶的语气",
+     "皇马球迷"
+    ],
+    "answer": 0,
+    "explain": "historico = 历史性的"
+   }
+  ],
+  "real": true
+ },
+ {
+  "id": "PG-NS-CO004",
+  "cat": "coach",
+  "level": "B1",
+  "club": "巴萨",
+  "title": "弗利克当选西甲最佳教练",
+  "source": "巴塞罗那官网",
+  "url": "https://www.fcbarcelona.es/es/futbol/primer-equipo/noticias/4513881/hansi-flick-mejor-entrenador-de-la-liga",
+  "context": "西甲官网：巴萨主帅汉西·弗利克当选2025/26西甲最佳教练。",
+  "paras": [
+   {
+    "es": "Tras un campeonato nacional espectacular, Hansi Flick ha sido elegido mejor entrenador de LaLiga 2025/26 . El conjunto azulgrana ha firmado cifras de récord, con 19 victorias en 19 partidos en casa y un total de 94 puntos. Además, el juego ofensivo de los culers implantado por el técnico ha servido para sumar 95 goles.",
+    "zh": "在经历了一个出色的赛季后，汉西·弗利克当选2025/26西甲最佳教练。这支红蓝军团创造了纪录：主场19战19胜，总共94分。此外，这位教练打造的进攻打法也广受赞誉。",
+    "words": [
+     {
+      "w": "juego",
+      "m": "我踢（jugar）",
+      "form": [
+       "juego"
+      ]
+     },
+     {
+      "w": "sumar",
+      "m": "累积、取得",
+      "form": [
+       "sumar"
+      ]
+     }
+    ]
+   },
+   {
+    "es": "Flick ya ganó este galardón la temporada pasada, cuando conquistó también LaLiga, además de la Supercopa y la Copa del Rey. Este curso, se ha llevado igualmente la Supercopa y LaLiga.",
+    "zh": "弗利克上赛季就赢得过该奖项，当时他还夺得了西甲、超级杯和国王杯。本赛季他同样拿下超级杯和西甲。",
+    "words": [
+     {
+      "w": "la copa del rey",
+      "m": "国王杯",
+      "form": [
+       "la Copa del Rey"
+      ]
+     },
+     {
+      "w": "la temporada",
+      "m": "赛季",
+      "form": [
+       "la temporada"
+      ]
+     },
+     {
+      "w": "tambien",
+      "m": "也",
+      "form": [
+       "también"
+      ]
+     }
+    ]
+   },
+   {
+    "es": "El alemán se ha impuesto en la votación final a José Bordalás (Getafe) y a Marcelino (Villarreal).",
+    "zh": "这位德国人在最终投票中击败了赫塔费的博尔达拉斯和比利亚雷亚尔的马塞利诺。",
+    "words": []
+   }
+  ],
+  "quiz": [
+   {
+    "q": "文中「sumar」是什么意思？",
+    "options": [
+     "累积、取得",
+     "国王杯",
+     "我踢（jugar）"
+    ],
+    "answer": 0,
+    "explain": "sumar = 累积、取得"
+   }
+  ],
+  "real": true
+ },
+ {
+  "id": "PG-NS-TR002",
+  "cat": "transfer",
+  "level": "B1",
+  "club": "西甲",
+  "title": "用数据分析潜在新援",
+  "source": "西甲官网 · 西甲",
+  "url": "https://www.laliga.com/noticias/luis-helguera-director-deportivo-de-ud-las-palmas-revela-como-utilizan-trabajan-los-datos-de-beyond-stats-para-analizar-posibles-nuevos-fichajes",
+  "context": "西甲官网：拉斯帕尔马斯体育总监埃尔格拉讲解如何用Beyond Stats数据分析引援目标。",
+  "paras": [
+   {
+    "es": "El acceso a datos de todos los clubes de LALIGA permite a los clubes analizar diferentes perfiles antes de tomar la decisión de fichar a un nuevo jugador.",
+    "zh": "掌握西甲所有俱乐部的数据，让各队在决定签下新球员前能分析不同球员类型。",
+    "words": [
+     {
+      "w": "fichar",
+      "m": "签约、签下",
+      "form": [
+       "fichar"
+      ]
+     }
+    ]
+   },
+   {
+    "es": "El acceso a datos de todos los clubes de LALIGA permite a los clubes analizar diferentes perfiles antes de tomar la decisión de fichar a un nuevo jugador. En este caso, Luis Helguera, Director Deportivo de UD Las Palmas explica el paso a paso de cómo utilizan los datos de Beyond Stats para realizar ese análisis; desde el desempeño con su club y el tipo de juego que tiene, a la manera en la que podría encajar con la plantilla actual.",
+    "zh": "掌握西甲所有俱乐部的数据，让各队在决定签下新球员前能分析不同球员类型。这里，拉斯帕尔马斯体育总监路易斯·埃尔格拉逐步讲解他们如何使用Beyond Stats的数据做分析——从球员表现开始。",
+    "words": [
+     {
+      "w": "la plantilla",
+      "m": "阵容",
+      "form": [
+       "la plantilla"
+      ]
+     },
+     {
+      "w": "fichar",
+      "m": "签约、签下",
+      "form": [
+       "fichar"
+      ]
+     },
+     {
+      "w": "juego",
+      "m": "我踢（jugar）",
+      "form": [
+       "juego"
+      ]
+     }
+    ]
+   }
+  ],
+  "quiz": [
+   {
+    "q": "文中「fichar」是什么意思？",
+    "options": [
+     "表示惊讶的语气",
+     "签约、签下",
+     "我踢（jugar）"
+    ],
+    "answer": 1,
+    "explain": "fichar = 签约、签下"
+   }
+  ],
+  "real": true
+ },
+ {
+  "id": "PG-NS-TR003",
+  "cat": "transfer",
+  "level": "B1",
+  "club": "西甲",
+  "title": "23座冠军与4.66亿转会费：青训的价值",
+  "source": "西甲官网 · 西甲",
+  "url": "https://www.laliga.com/noticias/23-titulos-y-466-millones-en-traspasos-entre-otros-datos-un-analisis-de-laliga-demuestra-el-valor-de-apostar-por-la-cantera",
+  "context": "西甲官网分析：押注青训如何带来竞技与经济损失双丰收。",
+  "paras": [
+   {
+    "es": "Un análisis de LALIGA explora el vínculo entre los éxitos internacionales de la última década en clubes y selecciones españolas de diferentes categorías al modelo español de apuesta por la cantera",
+    "zh": "西甲的一项分析探讨了过去十年俱乐部和西班牙各级国家队的国际成功，与西班牙押注青训模式之间的联系。",
+    "words": []
+   },
+   {
+    "es": "LALIGA ha realizado un análisis en profundidad sobre el impacto de la cantera en el éxito deportivo y económico del fútbol español, tomando como referencia la conquista del Mundial 2026 y el rendimiento acumulado de las selecciones españolas masculinas, femeninas y de categorías inferiores durante la última década, además del reflejo en los éxitos de los clubes en LALIGA EA SPORTS y HYPERMOTION. Los datos reflejan que la apuesta sostenida por la formación de talento se ha convertido en uno de los principales motores de competitividad del fútbol español a nivel global.",
+    "zh": "西甲深入分析了青训对西班牙足球竞技和经济成功的影响，以2026世界杯夺冠和过去十年西班牙男女足及各级青年国家队的累计表现为参照。",
+    "words": [
+     {
+      "w": "la formacion",
+      "m": "阵型",
+      "form": [
+       "la formación"
+      ]
+     }
+    ]
+   },
+   {
+    "es": "El estudio realizado por el área de Proyectos de Fútbol de LALIGA, arquitectos del Plan Nacional de Canteras de los clubes de la entidad, muestra que España es la selección europea con mayor éxito internacional acumulado en los últimos diez años, con un total de 23 títulos conquistados entre selecciones absolutas y categorías inferiores masculinas y femeninas, seguidos de lejos por los 9 títulos de Alemania, los 7 de Inglaterra, 6 de Francia y Portugal, 5 de Países Bajos y 4 de Italia. Desde 2016 se aprecia una aceleración de estos éxitos deportivos, en paralelo a la consolidación del trabajo desarrollado por clubes, federación y LALIGA en materia de formación y desarrollo de jugadores a través de la red de inteligencia colectiva de los Encuentros de Cantera desde 2016 y el Plan Nacional de Mejora y Optimización de Canteras lanzado en 2022.",
+    "zh": "这项由西甲足球项目部门（俱乐部青训国家计划的制定者）开展的研究显示，西班牙是过去十年国际成功累计最多的欧洲国家队，成年和青年国家队共夺得23座冠军。",
+    "words": [
+     {
+      "w": "la seleccion",
+      "m": "国家队",
+      "form": [
+       "la selección"
+      ]
+     },
+     {
+      "w": "el area",
+      "m": "禁区",
+      "form": [
+       "el área"
+      ]
+     },
+     {
+      "w": "la red",
+      "m": "球网",
+      "form": [
+       "la red"
+      ]
+     },
+     {
+      "w": "el es",
+      "m": "他是（ser）",
+      "form": [
+       "El es"
+      ]
+     }
+    ]
+   }
+  ],
+  "quiz": [
+   {
+    "q": "文中「el es」是什么意思？",
+    "options": [
+     "表示惊讶的语气",
+     "国家队",
+     "他是（ser）"
+    ],
+    "answer": 2,
+    "explain": "el es = 他是（ser）"
+   }
+  ],
+  "real": true
+ },
+ {
+  "id": "PG-NS-CO005",
+  "cat": "coach",
+  "level": "B1",
+  "club": "西甲",
+  "title": "佩莱格里尼当选三月最佳教练",
+  "source": "西甲官网 · 西甲",
+  "url": "https://www.laliga.com/noticias/manuel-pellegrini-mejor-entrenador-de-laliga-ea-sports-en-marzo",
+  "context": "西甲官网：贝蒂斯主帅佩莱格里尼当选三月LALIGA EA SPORTS最佳教练。",
+  "paras": [
+   {
+    "es": "El técnico del Real Betis Balompié ha sido elegido como el mejor tras un sobresaliente mes de marzo.",
+    "zh": "这位皇家贝蒂斯主帅凭借出色的三月当选最佳教练。",
+    "words": []
+   },
+   {
+    "es": "Manuel Pellegrini ha sido elegido Mejor Entrenador de LALIGA EA SPORTS en marzo, una distinción que entrega LALIGA junto a Microsoft . El Real Betis Balompié ha llegado a puestos europeos y se encuentra en sexta posición con 44 puntos en su casillero particular, acumulando una racha de cinco victorias consecutivas.",
+    "zh": "曼努埃尔·佩莱格里尼当选三月LALIGA EA SPORTS最佳教练，该奖项由西甲与微软联合颁发。皇家贝蒂斯已跻身欧战区，以44分排名第六，取得五连胜。",
+    "words": []
+   },
+   {
+    "es": "El conjunto verdiblanco ha vencido a CD Leganés (2-3), Las Palmas (1-0) y Real Madrid (2-1) en un mes de marzo impoluto de los de Pellegrini, lo que le han llevado a encontrar su mejor versión de la temporada en LALIGA EA SPORTS hasta alzarse a puestos europeos.",
+    "zh": "这支绿白军团在完美的三月击败了莱加内斯（2-3）、拉斯帕尔马斯（1-0）和皇马（2-1），让球队在LALIGA EA SPORTS中展现出赛季最佳状态，登上欧战区。",
+    "words": [
+     {
+      "w": "la temporada",
+      "m": "赛季",
+      "form": [
+       "la temporada"
+      ]
+     }
+    ]
+   }
+  ],
+  "quiz": [],
+  "real": true
+ },
+ {
+  "id": "PG-NS-CO006",
+  "cat": "coach",
+  "level": "B1",
+  "club": "西甲",
+  "title": "加里塔诺出任特内里费主帅",
+  "source": "西甲官网 · 西甲",
+  "url": "https://www.laliga.com/noticias/asier-garitano-nuevo-entrenador-del-cd-tenerife",
+  "context": "西甲官网：巴斯克教练阿西尔·加里塔诺执教特内里费。",
+  "paras": [
+   {
+    "es": "El club canario ha anunciado este lunes que el técnico vasco dirigirá al equipo durante la próxima temporada.",
+    "zh": "这支加那利球队本周一宣布，这位巴斯克教练将执教球队下个赛季。",
+    "words": []
+   },
+   {
+    "es": "El CD Tenerife puso fin a su campaña 2022/23 el pasado viernes con su empate 1-1 ante el Real Zaragoza y ya está manos a la obra preparando la nueva temporada. El club canario anunció este lunes que Asier Garitano será su nuevo entrenador para la próxima campaña.",
+    "zh": "特内里费上周五1比1战平萨拉戈萨，结束2022/23赛季，如今已着手备战新赛季。这支加那利球队本周一宣布，阿西尔·加里塔诺将成为下赛季新主帅。",
+    "words": []
+   },
+   {
+    "es": "El técnico vasco, con amplia experiencia tanto en LaLiga SmartBank como en LaLiga Santander, sustituye en el cargo a Luis Miguel Ramis, y dirigirá el nuevo proyecto tinerfeño en la categoría después de haber entrenado con anterioridad a equipos como CD Leganés, al que llevó a los mayores logros de su historia, Real Sociedad y Deportivo Alavés.",
+    "zh": "这位巴斯克教练在西乙和西甲经验丰富，接替路易斯·米格尔·拉米斯的职位，将带领特内里费在新赛季征战该级别联赛，此前他曾执教莱加内斯等球队，并带领其取得队史最佳成绩。",
+    "words": []
+   }
+  ],
+  "quiz": [],
+  "real": true
+ },
+ {
+  "id": "PG-NS-CO007",
+  "cat": "coach",
+  "level": "B1",
+  "club": "西甲",
+  "title": "巴尔韦德当选二月最佳教练",
+  "source": "西甲官网 · 西甲",
+  "url": "https://www.laliga.com/noticias/ernesto-valverde-mejor-entrenador-de-laliga-ea-sports-en-febrero",
+  "context": "西甲官网：毕尔巴鄂竞技主帅巴尔韦德当选二月LALIGA EA SPORTS最佳教练。",
+  "paras": [
+   {
+    "es": "El técnico del Athletic Club se alza con el galardón tras completar un gran mes, asentando a los leones en puestos europeos.",
+    "zh": "这位毕尔巴鄂竞技主帅凭借出色的一个月获奖，将雄狮稳居欧战区。",
+    "words": []
+   },
+   {
+    "es": "Ernesto Valverde ha sido elegido Mejor Entrenador de LALIGA EA SPORTS en febrero, una distinción que entrega LALIGA junto a Microsoft . El Athletic Club ha completado un gran mes que le ha permitido asentarse en la quinta posición con 49 puntos, tras sumar en tres de los cuatro partidos disputados.",
+    "zh": "埃内斯托·巴尔韦德当选二月LALIGA EA SPORTS最佳教练，该奖项由西甲与微软联合颁发。毕尔巴鄂竞技度过了精彩的一个月，以49分稳居第五。",
+    "words": [
+     {
+      "w": "sumar",
+      "m": "累积、取得",
+      "form": [
+       "sumar"
+      ]
+     }
+    ]
+   },
+   {
+    "es": "El conjunto vasco ha conseguido dos victorias este febrero, y las dos en su templo junto a su afición, la goleada por 4-0 ante el RCD Mallorca, y el triunfo ante el Girona FC por 3-2. Además, de un empate a cero ante la UD Almería.",
+    "zh": "这支巴斯克球队二月取得两场胜利，且都在主场球迷面前：4比0大胜马略卡、3比2击败赫罗纳，此外还有一场0比0战平阿尔梅里亚。",
+    "words": [
+     {
+      "w": "la goleada",
+      "m": "大胜",
+      "form": [
+       "la goleada"
+      ]
+     },
+     {
+      "w": "el triunfo",
+      "m": "胜利",
+      "form": [
+       "el triunfo"
+      ]
+     }
+    ]
+   }
+  ],
+  "quiz": [
+   {
+    "q": "文中「sumar」是什么意思？",
+    "options": [
+     "累积、取得",
+     "表示惊讶的语气",
+     "表示惊讶的语气"
+    ],
+    "answer": 0,
+    "explain": "sumar = 累积、取得"
+   }
+  ],
+  "real": true
+ },
+ {
+  "id": "PG-NS-IN004",
+  "cat": "injury",
+  "level": "B1",
+  "club": "皇马",
+  "title": "卢宁临时缺阵",
+  "source": "皇家马德里官网 · 2025-05-14",
+  "url": "https://www.realmadrid.com/es-ES/noticias/futbol/primer-equipo/actualidad/lunin-baja-de-ultima-hora-en-la-convocatoria-14-05-2025",
+  "context": "皇马官网赛前通知：门将卢宁因训练中右手挫伤临时退出对马略卡的大名单。",
+  "paras": [
+   {
+    "es": "Andriy Lunin causa baja en la convocatoria para el encuentro de hoy frente al Real Mallorca (21:30 h; Dazn) por una contusión en su mano derecha producida durante el entrenamiento de ayer. En su lugar entra en la convocatoria Fran González .",
+    "zh": "安德烈·卢宁因昨天训练中右手挫伤，临时缺席今晚对皇家马略卡的比赛（21:30，Dazn转播）。弗兰·冈萨雷斯顶替他进入大名单。",
+    "words": [
+     {
+      "w": "la convocatoria",
+      "m": "征召、大名单",
+      "form": [
+       "la convocatoria"
+      ]
+     },
+     {
+      "w": "el encuentro",
+      "m": "比赛；对决",
+      "form": [
+       "el encuentro"
+      ]
+     }
+    ]
+   }
+  ],
+  "quiz": [
+   {
+    "q": "文中「el encuentro」是什么意思？",
+    "options": [
+     "比赛；对决",
+     "征召、大名单",
+     "表示惊讶的语气"
+    ],
+    "answer": 0,
+    "explain": "el encuentro = 比赛；对决"
+   }
+  ],
+  "real": true
+ },
+ {
+  "id": "PG-NS-IN005",
+  "cat": "injury",
+  "level": "B1",
+  "club": "皇马",
+  "title": "楚阿梅尼临时缺阵",
+  "source": "皇家马德里官网 · 2025-01-19",
+  "url": "https://www.realmadrid.com/es-ES/noticias/futbol/primer-equipo/actualidad/tchouameni-baja-de-ultima-hora-en-la-convocatoria-19-01-2025",
+  "context": "皇马官网赛前通知：楚阿梅尼因左腿不适临时退出对拉斯帕尔马斯的大名单。",
+  "paras": [
+   {
+    "es": "El Real Madrid se mide esta tarde a la UD Las Palmas en el Santiago Bernabéu en el encuentro de la 20ª jornada de Liga con la baja de última hora de Tchouameni por unas molestias en la pierna izquierda. En su lugar entran en la convocatoria Jacobo y Chema .",
+    "zh": "皇马今晚在伯纳乌迎战拉斯帕尔马斯（联赛第20轮），楚阿梅尼因左腿不适临时缺阵。雅各布和切马顶替他进入大名单。",
+    "words": [
+     {
+      "w": "la convocatoria",
+      "m": "征召、大名单",
+      "form": [
+       "la convocatoria"
+      ]
+     },
+     {
+      "w": "el encuentro",
+      "m": "比赛；对决",
+      "form": [
+       "el encuentro"
+      ]
+     },
+     {
+      "w": "la baja",
+      "m": "缺阵、伤停",
+      "form": [
+       "la baja"
+      ]
+     }
+    ]
+   }
+  ],
+  "quiz": [
+   {
+    "q": "文中「el encuentro」是什么意思？",
+    "options": [
+     "比赛；对决",
+     "征召、大名单",
+     "缺阵、伤停"
+    ],
+    "answer": 0,
+    "explain": "el encuentro = 比赛；对决"
+   }
+  ],
+  "real": true
+ },
+ {
+  "id": "PG-NS-IN006",
+  "cat": "injury",
+  "level": "B1",
+  "club": "皇马",
+  "title": "何塞卢临时缺阵",
+  "source": "皇家马德里官网 · 2024-03-16",
+  "url": "https://www.realmadrid.com/es-ES/noticias/futbol/primer-equipo/actualidad/joselu-baja-de-ultima-hora-en-la-convocatoria-16-03-2024",
+  "context": "皇马官网赛前通知：前锋何塞卢因肠胃炎缺席对奥萨苏纳的比赛。",
+  "paras": [
+   {
+    "es": "Joselu no estará disponible esta tarde para el encuentro entre el Real Madrid y Osasuna, correspondiente a la 29ª jornada de Liga. El delantero es baja de última hora debido a una gastroenteritis.",
+    "zh": "何塞卢今天下午将无法出战皇马对奥萨苏纳的联赛第29轮比赛。这位前锋因肠胃炎临时缺阵。",
+    "words": [
+     {
+      "w": "el delantero",
+      "m": "前锋",
+      "form": [
+       "El delantero"
+      ]
+     },
+     {
+      "w": "el encuentro",
+      "m": "比赛；对决",
+      "form": [
+       "el encuentro"
+      ]
+     }
+    ]
+   }
+  ],
+  "quiz": [
+   {
+    "q": "文中「el encuentro」是什么意思？",
+    "options": [
+     "比赛；对决",
+     "表示惊讶的语气",
+     "表示惊讶的语气"
+    ],
+    "answer": 0,
+    "explain": "el encuentro = 比赛；对决"
+   }
+  ],
+  "real": true
+ },
+ {
+  "id": "PG-NS-IN007",
+  "cat": "injury",
+  "level": "B1",
+  "club": "皇马",
+  "title": "卡瓦哈尔与米利唐复出",
+  "source": "皇家马德里官网 · 2025-07-10",
+  "url": "https://www.realmadrid.com/es-ES/noticias/futbol/primer-equipo/actualidad/el-regreso-de-carvajal-y-militao-10-07-2025",
+  "context": "皇马官网报道两名后卫伤愈复出，在世俱杯半决赛重返赛场，回顾漫长康复历程。",
+  "paras": [
+   {
+    "es": "Dani Carvajal y Eder Militão reaparecieron con el Real Madrid en las semifinales del Mundial de Clubes tras recuperarse de sus respectivas lesiones. El lateral volvió nueve meses después de sufrir una rotura del ligamento cruzado anterior, una rotura del ligamento colateral externo y una rotura del tendón poplíteo en la pierna derecha.",
+    "zh": "丹尼·卡瓦哈尔和埃德尔·米利唐在世俱杯半决赛伤愈复出，重新代表皇马出场。这位边后卫在遭遇前交叉韧带断裂、外侧副韧带断裂和腘绳肌腱断裂九个月后重返赛场。",
+    "words": [
+     {
+      "w": "recuperarse",
+      "m": "康复",
+      "form": [
+       "recuperarse"
+      ]
+     },
+     {
+      "w": "el lateral",
+      "m": "边后卫",
+      "form": [
+       "El lateral"
+      ]
+     },
+     {
+      "w": "sufrir",
+      "m": "遭受、受伤",
+      "form": [
+       "sufrir"
+      ]
+     }
+    ]
+   },
+   {
+    "es": "Carvajal se lesionó el 5 de octubre de 2024 en un partido contra el Villarreal en el Bernabéu , correspondiente a la novena jornada de Liga . Seis días después, fue intervenido quirúrgicamente y, a partir de ahí, arrancó un largo proceso de recuperación que ha culminado con su vuelta a los terrenos de juego. El lateral sustituyó a Gonzalo en el minuto 71 y regresó con nuestro equipo en un partido oficial.",
+    "zh": "卡瓦哈尔于2024年10月5日在伯纳乌对比利亚雷亚尔的联赛第9轮比赛中受伤。六天后接受手术，此后开始了漫长的康复过程，最终以重返球场告终。",
+    "words": [
+     {
+      "w": "los terrenos de juego",
+      "m": "球场、场地",
+      "form": [
+       "los terrenos de juego"
+      ]
+     },
+     {
+      "w": "el lateral",
+      "m": "边后卫",
+      "form": [
+       "El lateral"
+      ]
+     },
+     {
+      "w": "el minuto",
+      "m": "分钟",
+      "form": [
+       "el minuto"
+      ]
+     },
+     {
+      "w": "oficial",
+      "m": "正版的、官方的",
+      "form": [
+       "oficial"
+      ]
+     },
+     {
+      "w": "juego",
+      "m": "我踢（jugar）",
+      "form": [
+       "juego"
+      ]
+     }
+    ]
+   },
+   {
+    "es": "Militão regresó ocho meses después de sufrir una rotura completa del ligamento cruzado anterior con afectación de ambos meniscos en la pierna derecha.",
+    "zh": "米利唐则在右膝前交叉韧带完全断裂并累及两个半月板八个月后复出。",
+    "words": [
+     {
+      "w": "sufrir",
+      "m": "遭受、受伤",
+      "form": [
+       "sufrir"
+      ]
+     }
+    ]
+   },
+   {
+    "es": "El brasileño se lesionó el 9 de noviembre de 2024 en un partido contra Osasuna en el Bernabéu , correspondiente a la 13ª jornada de Liga . Diez días después, fue intervenido quirúrgicamente y, desde entonces, comenzó un camino largo de recuperación que ha finalizado con su retorno al campo. Tras varias semanas entrenando junto a sus compañeros, Militão arrancó el partido en el banquillo y en el minuto 64 sustituyó a Asencio .",
+    "zh": "这位巴西人于2024年11月9日在伯纳乌对奥萨苏纳的联赛第13轮比赛中受伤。十天后接受手术，从此踏上漫长的康复之路，最终重返球场。",
+    "words": [
+     {
+      "w": "el banquillo",
+      "m": "替补席",
+      "form": [
+       "el banquillo"
+      ]
+     },
+     {
+      "w": "el partido",
+      "m": "比赛",
+      "form": [
+       "el partido"
+      ]
+     },
+     {
+      "w": "el minuto",
+      "m": "分钟",
+      "form": [
+       "el minuto"
+      ]
+     }
+    ]
+   }
+  ],
+  "quiz": [
+   {
+    "q": "文中「oficial」是什么意思？",
+    "options": [
+     "遭受、受伤",
+     "正版的、官方的",
+     "边后卫"
+    ],
+    "answer": 1,
+    "explain": "oficial = 正版的、官方的"
+   }
+  ],
+  "real": true
+ },
+ {
+  "id": "PG-NS-IN008",
+  "cat": "injury",
+  "level": "B1",
+  "club": "皇马",
+  "title": "卡瓦哈尔复出",
+  "source": "皇家马德里官网 · 2025-07-09",
+  "url": "https://www.realmadrid.com/es-ES/noticias/futbol/primer-equipo/actualidad/el-regreso-de-carvajal-09-07-2025",
+  "context": "皇马官网报道队长卡瓦哈尔在世俱杯半决赛复出，回顾其十字韧带等伤势与康复。",
+  "paras": [
+   {
+    "es": "Dani Carvajal reapareció con el Real Madrid en las semifinales del Mundial de Clubes nueves meses después de sufrir la rotura del ligamento cruzado anterior, una rotura del ligamento colateral externo y una rotura del tendón poplíteo en la pierna derecha.",
+    "zh": "丹尼·卡瓦哈尔在遭遇右腿前交叉韧带断裂、外侧副韧带断裂和腘绳肌腱断裂九个月后，于世俱杯半决赛代表皇马复出。",
+    "words": [
+     {
+      "w": "sufrir",
+      "m": "遭受、受伤",
+      "form": [
+       "sufrir"
+      ]
+     }
+    ]
+   },
+   {
+    "es": "El capitán se lesionó el 5 de octubre de 2024 en un partido contra el Villarreal en el Bernabéu , correspondiente a la novena jornada de Liga . Seis días después, fue intervenido quirúrgicamente y, a partir de ahí, arrancó un largo proceso de recuperación que ha culminado con su vuelta a los terrenos de juego frente al PSG. Carvajal sustituyó a Gonzalo en el minuto 71 y regresó con nuestro equipo en un partido oficial.",
+    "zh": "这位队长于2024年10月5日在伯纳乌对比利亚雷亚尔的联赛第9轮比赛中受伤。六天后接受手术，此后开始了漫长的康复过程，最终重返球场。",
+    "words": [
+     {
+      "w": "los terrenos de juego",
+      "m": "球场、场地",
+      "form": [
+       "los terrenos de juego"
+      ]
+     },
+     {
+      "w": "el capitan",
+      "m": "队长",
+      "form": [
+       "El capitán"
+      ]
+     },
+     {
+      "w": "el minuto",
+      "m": "分钟",
+      "form": [
+       "el minuto"
+      ]
+     },
+     {
+      "w": "oficial",
+      "m": "正版的、官方的",
+      "form": [
+       "oficial"
+      ]
+     },
+     {
+      "w": "juego",
+      "m": "我踢（jugar）",
+      "form": [
+       "juego"
+      ]
+     }
+    ]
+   }
+  ],
+  "quiz": [
+   {
+    "q": "文中「oficial」是什么意思？",
+    "options": [
+     "球场、场地",
+     "正版的、官方的",
+     "遭受、受伤"
+    ],
+    "answer": 1,
+    "explain": "oficial = 正版的、官方的"
+   }
+  ],
+  "real": true
+ },
+ {
+  "id": "PG-NS-IN009",
+  "cat": "injury",
+  "level": "B1",
+  "club": "皇马",
+  "title": "阿拉巴复出",
+  "source": "皇家马德里官网 · 2025-01-19",
+  "url": "https://www.realmadrid.com/es-ES/noticias/futbol/primer-equipo/actualidad/el-regreso-de-alaba-19-01-2025",
+  "context": "皇马官网报道奥地利后卫阿拉巴左膝十字韧带断裂399天后重返赛场，及他的感言。",
+  "paras": [
+   {
+    "es": "David Alaba reapareció con el Real Madrid en el encuentro ante la UD Las Palmas 399 días después de sufrir una rotura en el ligamento cruzado anterior de la rodilla izquierda. Al término del partido, el defensa austriaco recibió la felicitación en el vestuario del presidente y sus compañeros y fue entrevistado por Realmadrid TV : “Estoy muy feliz. Es un día especial para mí. Doy las gracias a la afición. He esperado mucho tiempo este momento porque el año pasado fue muy duro y largo. He trabajado muy fuerte cada día esperando este momento. Volver en casa ha sido muy bonito”.",
+    "zh": "大卫·阿拉巴在对拉斯帕尔马斯的比赛中代表皇马复出，距他左膝前交叉韧带断裂已过去399天。赛后这位奥地利后卫在更衣室收到主席和队友的祝贺。",
+    "words": [
+     {
+      "w": "estoy muy feliz.",
+      "m": "我非常高兴。",
+      "form": [
+       "Estoy muy feliz."
+      ]
+     },
+     {
+      "w": "el vestuario",
+      "m": "更衣室",
+      "form": [
+       "el vestuario"
+      ]
+     },
+     {
+      "w": "el encuentro",
+      "m": "比赛；对决",
+      "form": [
+       "el encuentro"
+      ]
+     },
+     {
+      "w": "el defensa",
+      "m": "后卫",
+      "form": [
+       "el defensa"
+      ]
+     },
+     {
+      "w": "el partido",
+      "m": "比赛",
+      "form": [
+       "el partido"
+      ]
+     },
+     {
+      "w": "la aficion",
+      "m": "球迷群体",
+      "form": [
+       "la afición"
+      ]
+     },
+     {
+      "w": "sufrir",
+      "m": "遭受、受伤",
+      "form": [
+       "sufrir"
+      ]
+     }
+    ]
+   },
+   {
+    "es": "“El equipo me ha ayudado mucho y sin mis compañeros, el cuerpo médico, los fisios y los readaptadores hubiese sido más duro. Me han ayudado mucho cada día trabajando muy fuerte a diario”.",
+    "zh": "『球队给了我很大帮助。没有队友、医疗组、理疗师和体能恢复师，日子会更难熬。他们每天都非常努力地帮我。』",
+    "words": [
+     {
+      "w": "el equipo",
+      "m": "球队",
+      "form": [
+       "El equipo"
+      ]
+     }
+    ]
+   },
+   {
+    "es": "El partido “Jugamos muy bien. Para mí el partido ha sido top y merecimos la victoria”.",
+    "zh": "这场比赛 『我们踢得很好。对我来说这场比赛堪称完美，我们本该赢下比赛。』",
+    "words": [
+     {
+      "w": "la victoria",
+      "m": "胜利",
+      "form": [
+       "la victoria"
+      ]
+     },
+     {
+      "w": "el partido",
+      "m": "比赛",
+      "form": [
+       "El partido"
+      ]
+     }
+    ]
+   },
+   {
+    "es": "El momento esperado Alaba se lesionó el 17 de diciembre de 2023 contra el Villarreal en el Bernabéu . Dos días más tarde fue intervenido quirúrgicamente y, a partir de ahí, arrancó un largo proceso de recuperación que ha culminado con su vuelta a los terrenos de juego en la jornada 20 de la Liga 24/25 . Superada la lesión, y tras varias semanas entrenando junto a sus compañeros, Ancelotti declaró que Alaba iba a tener minutos contra el equipo canario. En el minuto 76, saltó al césped sustituyendo a Rüdiger y el Santiago Bernabéu le dedicó una emocionante ovación.",
+    "zh": "期待的时刻 阿拉巴于2023年12月17日在伯纳乌对比利亚雷亚尔时受伤。两天后接受手术，此后开始漫长康复，最终在联赛第20轮重返球场。",
+    "words": [
+     {
+      "w": "los terrenos de juego",
+      "m": "球场、场地",
+      "form": [
+       "los terrenos de juego"
+      ]
+     },
+     {
+      "w": "emocionante",
+      "m": "激动人心的",
+      "form": [
+       "emocionante"
+      ]
+     },
+     {
+      "w": "la jornada",
+      "m": "比赛轮次",
+      "form": [
+       "la jornada"
+      ]
+     },
+     {
+      "w": "el minuto",
+      "m": "分钟",
+      "form": [
+       "el minuto"
+      ]
+     },
+     {
+      "w": "el equipo",
+      "m": "球队",
+      "form": [
+       "el equipo"
+      ]
+     },
+     {
+      "w": "la lesion",
+      "m": "伤病",
+      "form": [
+       "la lesión"
+      ]
+     },
+     {
+      "w": "la liga",
+      "m": "联赛",
+      "form": [
+       "la Liga"
+      ]
+     },
+     {
+      "w": "juego",
+      "m": "我踢（jugar）",
+      "form": [
+       "juego"
+      ]
+     }
+    ]
+   }
+  ],
+  "quiz": [
+   {
+    "q": "文中「sufrir」是什么意思？",
+    "options": [
+     "遭受、受伤",
+     "更衣室",
+     "我非常高兴。"
+    ],
+    "answer": 0,
+    "explain": "sufrir = 遭受、受伤"
+   }
+  ],
+  "real": true
+ },
+ {
+  "id": "PG-NS-IN010",
+  "cat": "injury",
+  "level": "B1",
+  "club": "皇马",
+  "title": "罗德里戈：这是一场重要的胜利",
+  "source": "皇家马德里官网 · 2024-12-10",
+  "url": "https://www.realmadrid.com/es-ES/noticias/futbol/primer-equipo/actualidad/rodrygo-ha-sido-una-victoria-muy-importante-hemos-trabajado-bien-10-12-2024",
+  "context": "罗德里戈在皇马客场战胜亚特兰大后受访，谈到伤愈过程和队内伤病情况。",
+  "paras": [
+   {
+    "es": "Rodrygo , que entró al terreno de juego en sustitución de Mbappé en la primera mitad, valoró la victoria del Real Madrid ante el Atalanta en Bérgamo: \"Ha sido un triunfo muy importante. Hemos trabajado bien y sacamos los tres puntos\".",
+    "zh": "罗德里戈上半场替补姆巴佩登场，赛后评价皇马在贝加莫战胜亚特兰大：『这是一场非常重要的胜利。我们踢得不错，拿到了三分。』",
+    "words": [
+     {
+      "w": "la victoria",
+      "m": "胜利",
+      "form": [
+       "la victoria"
+      ]
+     },
+     {
+      "w": "juego",
+      "m": "我踢（jugar）",
+      "form": [
+       "juego"
+      ]
+     }
+    ]
+   },
+   {
+    "es": "\"El Atalanta juega de una manera un poco diferente a la que estamos acostumbrados. Es un poco difícil a veces jugar contra un equipo así, pero hemos aprovechado bien las ocasiones que tuvimos con espacios. Fue un buen partido\".",
+    "zh": "『亚特兰大的踢法和我们习惯的有点不同。有时对付这样的球队有点难，但我们很好地利用了出现的空间机会。这是场不错的比赛。』",
+    "words": [
+     {
+      "w": "dificil",
+      "m": "困难的",
+      "form": [
+       "difícil"
+      ]
+     }
+    ]
+   },
+   {
+    "es": "El trabajo para superar la lesión \"Las últimas semanas fueron duras para mí, muy complicadas con lesiones que normalmente no me pasan. La temporada pasada no tuve ninguna lesión y esta llevo dos ya. Me está costando, pero no hay otra y hay que seguir trabajando\".",
+    "zh": "努力克服伤病 『最近几周对我来说很艰难，伤病挺复杂，是我平时不常遇到的。上赛季我没受伤，这赛季已经两次了。我挺费劲，但没办法，只能继续努力训练。』",
+    "words": [
+     {
+      "w": "la temporada",
+      "m": "赛季",
+      "form": [
+       "La temporada"
+      ]
+     },
+     {
+      "w": "la lesion",
+      "m": "伤病",
+      "form": [
+       "la lesión"
+      ]
+     },
+     {
+      "w": "superar",
+      "m": "通过、克服",
+      "form": [
+       "superar"
+      ]
+     },
+     {
+      "w": "seguir",
+      "m": "继续",
+      "form": [
+       "seguir"
+      ]
+     }
+    ]
+   },
+   {
+    "es": "El número de lesionados de su equipo \"Cada dos días jugamos partidos muy difíciles y con poco descanso. Debemos dar todo en todos los partidos y son cosas que pueden pasar. El calendario es un poco complicado, pero es lo que hay y seguiremos dando la cara en todos los partidos\".",
+    "zh": "队内伤病人数 『我们每两天就要踢一场硬仗，休息很少。每场比赛都得全力以赴，这种事可能发生。赛程有点紧，但就是这样，我们会在每场比赛里继续拼搏。』",
+    "words": [
+     {
+      "w": "el calendario",
+      "m": "日历",
+      "form": [
+       "El calendario"
+      ]
+     },
+     {
+      "w": "el numero",
+      "m": "号码",
+      "form": [
+       "El número"
+      ]
+     },
+     {
+      "w": "pasar",
+      "m": "传球",
+      "form": [
+       "pasar"
+      ]
+     }
+    ]
+   }
+  ],
+  "quiz": [
+   {
+    "q": "文中「dificil」是什么意思？",
+    "options": [
+     "我踢（jugar）",
+     "通过、克服",
+     "困难的"
+    ],
+    "answer": 2,
+    "explain": "dificil = 困难的"
+   }
+  ],
+  "real": true
+ },
+ {
+  "id": "PG-NS-TR004",
+  "cat": "transfer",
+  "level": "B1",
+  "club": "皇马",
+  "title": "2025/26赛季引援特辑",
+  "source": "皇家马德里官网 · 2025-07-20",
+  "url": "https://www.realmadrid.com/es-ES/noticias/futbol/primer-equipo/especiales/especial-fichajes-2025-2026-20-07-2025",
+  "context": "皇马官网盘点2025年夏窗几位新援的履历与特点。",
+  "paras": [
+   {
+    "es": "Joven talento que, a sus 20 años, ya ha jugado en la Serie A de Italia y en la Premier League. Procedente de las filas del Bournemouth, fue uno de los candidatos a mejor jugador joven de la Premier 2024-2025 y se encuentra entre los nominados al Premio Golden Boy 2025 . Además, es internacional con España.",
+    "zh": "一位年轻天才，20岁就已在意甲和英超踢球。来自伯恩茅斯，是2024-25赛季英超最佳年轻球员的候选之一，也入围了2025年金童奖提名。他还是西班牙国家队成员。",
+    "words": []
+   },
+   {
+    "es": "El lateral derecho, internacional con Inglaterra, ha desarrollado en el Liverpool toda su trayectoria como futbolista, donde ha conquistado 9 títulos siendo una pieza fundamental para el equipo. Ha disputado como titular tres finales de la Champions y ha sido protagonista en las dos últimas Premier League conquistadas por el conjunto inglés.",
+    "zh": "这位右边后卫是英格兰国脚，整个职业生涯都在利物浦度过，随队夺得9座冠军，是球队的关键一员。他三次以主力身份出战欧冠决赛，是英格兰最近两座英超冠军的主角。",
+    "words": [
+     {
+      "w": "el lateral",
+      "m": "边后卫",
+      "form": [
+       "El lateral"
+      ]
+     },
+     {
+      "w": "el equipo",
+      "m": "球队",
+      "form": [
+       "el equipo"
+      ]
+     }
+    ]
+   },
+   {
+    "es": "El internacional sub-21 español, de 22 años, procede del Benfica, donde ha destacado por su gran rendimiento. Lateral izquierdo de largo recorrido, ha disputado con el equipo portugués 68 partidos y marcado 5 goles, y fue una pieza clave en la conquista de la Copa de la Liga 2024/25.",
+    "zh": "这位22岁的西班牙U21国脚来自本菲卡，以出色表现著称。作为一名经验丰富的左后卫，他为葡超出战68场、打进5球，是2024/25联赛杯夺冠的关键球员。",
+    "words": [
+     {
+      "w": "el internacional",
+      "m": "国脚、国家队球员",
+      "form": [
+       "El internacional"
+      ]
+     },
+     {
+      "w": "el equipo",
+      "m": "球队",
+      "form": [
+       "el equipo"
+      ]
+     },
+     {
+      "w": "la liga",
+      "m": "联赛",
+      "form": [
+       "la Liga"
+      ]
+     }
+    ]
+   }
+  ],
+  "quiz": [
+   {
+    "q": "文中「el internacional」是什么意思？",
+    "options": [
+     "边后卫",
+     "国脚、国家队球员",
+     "表示惊讶的语气"
+    ],
+    "answer": 1,
+    "explain": "el internacional = 国脚、国家队球员"
+   }
+  ],
+  "real": true
+ },
+ {
+  "id": "PG-NS-TR005",
+  "cat": "transfer",
+  "level": "B1",
+  "club": "皇马",
+  "title": "皇马C队开启新赛季",
+  "source": "皇家马德里官网 · 2025-07-16",
+  "url": "https://www.realmadrid.com/es-ES/noticias/futbol/cantera-masculina/actualidad/presentacion-real-madrid-c-16-07-2025",
+  "context": "皇马官网报道皇马C队季前备战第一天。",
+  "paras": [
+   {
+    "es": "Primer día de trabajo para el Real Madrid C . Los jugadores pasaron el martes los reconocimientos médicos y esta mañana empezaron a entrenarse en el campo 6 de la Ciudad Real Madrid para dar comienzo a la pretemporada 2025/26. Antes de la sesión, Manu Fernández dio la bienvenida a la plantilla y al cuerpo técnico. Joselu Sánchez continúa llevando las riendas del equipo. Alfonso Berenguer , segundo entrenador; Alberto Berrocal , preparador físico; y Mario Soria , preparador de porteros, completan el cuerpo técnico.",
+    "zh": "皇马C队开始工作第一天。球员周二完成体检，今天上午在皇马城6号场开始训练，开启2025/26季前赛。训练前，马努·费尔南德斯欢迎全队和教练组。",
+    "words": [
+     {
+      "w": "la plantilla",
+      "m": "阵容",
+      "form": [
+       "la plantilla"
+      ]
+     },
+     {
+      "w": "el equipo",
+      "m": "球队",
+      "form": [
+       "el equipo"
+      ]
+     },
+     {
+      "w": "el campo",
+      "m": "球场",
+      "form": [
+       "el campo"
+      ]
+     }
+    ]
+   },
+   {
+    "es": "Durante la pretemporada, el filial tiene confirmados estos amistosos de preparación: 2/8: Real Madrid C -Leganés B (3-1) 6/8: Gimnástica Segoviana- Real Madrid C (1-1) 8/8: Mérida- Real Madrid C (2-2) 15/8: Getafe B- Real Madrid C (1-3) 19/08: CD Bala Azul- Real Madrid C (1-2) 23/8: Puente Genil- Real Madrid C (2-1) 30/8: Xerez Deportivo- Real Madrid C (0-2)",
+    "zh": "季前赛期间，这支预备队已确定多场热身赛：8月2日皇马C队-莱加内斯B（3-1）、8月6日塞哥维亚-皇马C（1-1）、8月8日梅里达-皇马C（2-2）等。",
+    "words": []
+   },
+   {
+    "es": "Inicio de Liga Nuestro equipo ya conoce el calendario del grupo 5 de Segunda Federación para la Liga 2025-26. Se estrenará a domicilio el fin de semana del 7 de septiembre ante el Colonia Moscardó. La última jornada la jugará el 3 de mayo frente al Conquense en casa.",
+    "zh": "联赛开局 球队已了解西协乙第5组2025-26赛程，将于9月7日周末客场首战莫斯卡多，5月3日主场迎战孔昆塞结束赛季。",
+    "words": [
+     {
+      "w": "el calendario",
+      "m": "日历",
+      "form": [
+       "el calendario"
+      ]
+     },
+     {
+      "w": "el grupo",
+      "m": "团队、全队",
+      "form": [
+       "el grupo"
+      ]
+     },
+     {
+      "w": "la liga",
+      "m": "联赛",
+      "form": [
+       "la Liga"
+      ]
+     }
+    ]
+   }
+  ],
+  "quiz": [
+   {
+    "q": "文中「el grupo」是什么意思？",
+    "options": [
+     "表示惊讶的语气",
+     "团队、全队",
+     "表示惊讶的语气"
+    ],
+    "answer": 1,
+    "explain": "el grupo = 团队、全队"
+   }
+  ],
+  "real": true
+ },
+ {
+  "id": "PG-NS-TR006",
+  "cat": "transfer",
+  "level": "B1",
+  "club": "皇马",
+  "title": "马斯坦托诺签约皇马",
+  "source": "皇家马德里官网 · 2025-08-14",
+  "url": "https://www.realmadrid.com/es-ES/noticias/futbol/primer-equipo/actualidad/mastantuono-firmo-su-contrato-con-el-real-madrid-14-08-2025",
+  "context": "皇马官网报道阿根廷新星佛朗哥·马斯坦托诺正式签约，将效力六个赛季。",
+  "paras": [
+   {
+    "es": "Franco Mastantuono ya es jugador del Real Madrid . El presidente Florentino Pérez le dio la bienvenida en la sala de juntas de la Ciudad Real Madrid , donde el argentino firmó el contrato que le unirá al club durante las próximas seis temporadas. Tras la firma, Mastantuono recibió una réplica del estadio, un reloj y una camiseta con su nombre y el dorsal número 30.",
+    "zh": "佛朗哥·马斯坦托诺正式成为皇马球员。主席弗洛伦蒂诺·佩雷斯在皇马城的董事会议室迎接他，这位阿根廷人在这里签下了将效力未来六个赛季的合同。签约后，马斯坦托诺收到了球场模型、一块手表和一件印有他名字的球衣。",
+    "words": [
+     {
+      "w": "el contrato",
+      "m": "合同",
+      "form": [
+       "el contrato"
+      ]
+     },
+     {
+      "w": "el estadio",
+      "m": "体育场",
+      "form": [
+       "el estadio"
+      ]
+     },
+     {
+      "w": "el es",
+      "m": "他是（ser）",
+      "form": [
+       "el es"
+      ]
+     }
+    ]
+   }
+  ],
+  "quiz": [
+   {
+    "q": "文中「el es」是什么意思？",
+    "options": [
+     "表示惊讶的语气",
+     "体育场",
+     "他是（ser）"
+    ],
+    "answer": 2,
+    "explain": "el es = 他是（ser）"
+   }
+  ],
+  "real": true
+ },
+ {
+  "id": "PG-NS-TR007",
+  "cat": "transfer",
+  "level": "B1",
+  "club": "皇马",
+  "title": "马斯坦托诺亮相发布会",
+  "source": "皇家马德里官网 · 2025-08-14",
+  "url": "https://www.realmadrid.com/es-ES/noticias/futbol/primer-equipo/actualidad/mastantuono-presentado-como-nuevo-jugador-del-real-madrid-14-08-2025",
+  "context": "皇马官网刊载弗洛伦蒂诺在马斯坦托诺亮相仪式上的致辞全文。",
+  "paras": [
+   {
+    "es": "Discurso íntegro de Florentino Pérez en el acto de presentación de Franco Mastantuono",
+    "zh": "弗洛伦蒂诺·佩雷斯在马斯坦托诺亮相仪式上的致辞全文。",
+    "words": []
+   },
+   {
+    "es": "Franco Mastantuono fue presentado como nuevo jugador del Real Madrid . El acto tuvo lugar en la Ciudad Real Madrid y comenzó con la proyección de un vídeo con las mejores imágenes del futbolista. A continuación, el presidente Florentino Pérez tomó la palabra: \"Hoy es otro de esos grandes días de especial emoción para todos los que sentimos pasión por el Real Madrid. Porque llega a nuestro club uno de los mayores talentos que han emergido en los últimos tiempos en el mundo del fútbol. Hoy damos la bienvenida a Franco Mastantuono\".",
+    "zh": "佛朗哥·马斯坦托诺作为皇马新援亮相。仪式在皇马城举行，以播放这位球员精彩画面的视频开场。随后主席弗洛伦蒂诺·佩雷斯发言：『今天又是让我们所有热爱这家俱乐部的人激动的大日子。』",
+    "words": []
+   },
+   {
+    "es": "\"Felicidades porque hoy se hace realidad tu gran sueño, en el día de tu cumpleaños. Has tenido que esperar a cumplir los 18 años para vestir la camiseta del club más querido, admirado, y más laureado del mundo. Hoy es uno de los días más importantes de tu vida y lo es también para tu familia, que te acompaña en este momento: para tus padres y para tus hermanos. Ellos saben bien lo que has tenido que luchar para conseguir llegar hasta aquí\".",
+    "zh": "『祝贺你，今天在你生日这天，你伟大的梦想成真了。你一直等到年满18岁，才穿上这颗世界上最受喜爱、最受敬仰、荣誉最多的俱乐部的球衣。今天是你人生中最重要的日子之一，对你的家人也是如此。』",
+    "words": [
+     {
+      "w": "la camiseta",
+      "m": "球衣",
+      "form": [
+       "la camiseta"
+      ]
+     },
+     {
+      "w": "conseguir",
+      "m": "取得、获得",
+      "form": [
+       "conseguir"
+      ]
+     },
+     {
+      "w": "tambien",
+      "m": "也",
+      "form": [
+       "también"
+      ]
+     },
+     {
+      "w": "ellos",
+      "m": "他们",
+      "form": [
+       "Ellos"
+      ]
+     }
+    ]
+   }
+  ],
+  "quiz": [
+   {
+    "q": "文中「conseguir」是什么意思？",
+    "options": [
+     "取得、获得",
+     "表示惊讶的语气",
+     "表示惊讶的语气"
+    ],
+    "answer": 0,
+    "explain": "conseguir = 取得、获得"
+   }
+  ],
+  "real": true
+ },
+ {
+  "id": "PG-NS-TR008",
+  "cat": "transfer",
+  "level": "B1",
+  "club": "皇马",
+  "title": "马斯坦托诺加盟皇马",
+  "source": "皇家马德里官网 · 2025-06-13",
+  "url": "https://www.realmadrid.com/es-ES/noticias/futbol/primer-equipo/actualidad/mastantuono-nuevo-jugador-del-real-madrid-13-06-2025",
+  "context": "皇马官网官方公告：18岁阿根廷中场马斯坦托诺从河床加盟。",
+  "paras": [
+   {
+    "es": "Franco Mastantuono (Azul, Buenos Aires; 14/08/2007) es nuevo jugador del Real Madrid . Nuestro club se refuerza con uno de los futbolistas con más proyección en el mundo. Tiene 18 años y con 17 ya era el jugador más joven en debutar con la selección de Argentina en partido oficial. Procede de River Plate, donde ha batido varios récords de precocidad.",
+    "zh": "佛朗哥·马斯坦托诺（出生于布宜诺斯艾利斯，2007年8月14日）成为皇马新援。俱乐部引进了世界上最有前途的球员之一。他18岁，17岁时就已代表阿根廷国家队在正式比赛中出场，是最年轻的纪录保持者。他来自河床，在那里打破多项纪录。",
+    "words": [
+     {
+      "w": "la seleccion",
+      "m": "国家队",
+      "form": [
+       "la selección"
+      ]
+     },
+     {
+      "w": "el jugador",
+      "m": "球员",
+      "form": [
+       "el jugador"
+      ]
+     },
+     {
+      "w": "oficial",
+      "m": "正版的、官方的",
+      "form": [
+       "oficial"
+      ]
+     }
+    ]
+   },
+   {
+    "es": "Mastantuono posee una gran visión de juego y ha disputado 61 partidos y marcado 10 goles con River Plate. Se incorporó a sus categorías inferiores en 2019. En enero de 2024, con 16 años, se convirtió en uno de los jugadores más jóvenes de la historia del club argentino en debutar en partido oficial.",
+    "zh": "马斯坦托诺视野开阔，为河床出战61场、打进10球。他2019年加入河床青训，2024年1月，16岁的他成为这家阿根廷俱乐部历史上最年轻的正式比赛出场球员之一。",
+    "words": [
+     {
+      "w": "la historia del club",
+      "m": "俱乐部历史",
+      "form": [
+       "la historia del club"
+      ]
+     },
+     {
+      "w": "oficial",
+      "m": "正版的、官方的",
+      "form": [
+       "oficial"
+      ]
+     },
+     {
+      "w": "juego",
+      "m": "我踢（jugar）",
+      "form": [
+       "juego"
+      ]
+     }
+    ]
+   },
+   {
+    "es": "En febrero de 2024 se estrenó como goleador y batió otro récord: ser el más joven en marcar con River (16 años, 5 meses y 24 días ). Y en marzo conquistó su primer título, la Supercopa Argentina. Gracias a sus buenas actuaciones fue convocado por Scaloni para los compromisos internacionales en junio. Mastantuono debutó frente a Chile con 17 años, 9 meses y 22 días, convirtiéndose en el más joven de la historia en jugar un encuentro oficial con la selección absoluta.",
+    "zh": "2024年2月他首次破门并再创纪录——以16岁5个月24天成为河床最年轻的进球者。3月他夺得首个冠军阿根廷超级杯。凭借出色表现，他被斯卡洛尼召入6月的国家队集训。马斯坦托诺在对智利的比赛中完成首秀。",
+    "words": [
+     {
+      "w": "la seleccion",
+      "m": "国家队",
+      "form": [
+       "la selección"
+      ]
+     },
+     {
+      "w": "oficial",
+      "m": "正版的、官方的",
+      "form": [
+       "oficial"
+      ]
+     },
+     {
+      "w": "marcar",
+      "m": "进球；得分",
+      "form": [
+       "marcar"
+      ]
+     }
+    ]
+   }
+  ],
+  "quiz": [
+   {
+    "q": "文中「juego」是什么意思？",
+    "options": [
+     "我踢（jugar）",
+     "正版的、官方的",
+     "国家队"
+    ],
+    "answer": 0,
+    "explain": "juego = 我踢（jugar）"
+   }
+  ],
+  "real": true
+ },
+ {
+  "id": "PG-NS-TR009",
+  "cat": "transfer",
+  "level": "B1",
+  "club": "皇马",
+  "title": "怀森加盟皇马",
+  "source": "皇家马德里官网 · 2025-05-17",
+  "url": "https://www.realmadrid.com/es-ES/noticias/futbol/primer-equipo/actualidad/huijsen-nuevo-jugador-del-real-madrid-17-05-2025",
+  "context": "皇马官网官方公告：20岁西班牙中卫迪恩·怀森从伯恩茅斯加盟。",
+  "paras": [
+   {
+    "es": "Dean Huijsen (Ámsterdam, Países Bajos; 14/04/2005) es nuevo futbolista del Real Madrid . Nuestro equipo refuerza su línea defensiva con un joven talento que, a sus 20 años, acaba de disputar la final de la Liga de Naciones con la selección española. Además, ya ha jugado en la Serie A de Italia y en la Premier League.",
+    "zh": "迪恩·怀森（出生于荷兰阿姆斯特丹，2005年4月14日）成为皇马新球员。球队为后防线补进一位年轻天才，20岁的他刚随西班牙国家队征战欧国联决赛，还踢过意甲和英超。",
+    "words": [
+     {
+      "w": "la seleccion",
+      "m": "国家队",
+      "form": [
+       "la selección"
+      ]
+     },
+     {
+      "w": "la final",
+      "m": "决赛",
+      "form": [
+       "la final"
+      ]
+     },
+     {
+      "w": "la liga",
+      "m": "联赛",
+      "form": [
+       "la Liga"
+      ]
+     }
+    ]
+   },
+   {
+    "es": "Huijsen se formó en las categorías inferiores del Málaga y en 2021 fichó por la cantera de la Juventus, donde debutó con el primer equipo en un partido contra el Milan. Más tarde, estuvo media temporada cedido en la Roma para finalmente recalar en las filas del Bournemouth. Internacional absoluto con España desde marzo de 2025, el nuevo central madridista fue uno de los candidatos a mejor jugador joven de la Premier League 2024-2025 y se encuentra entre los nominados al Premio Golden Boy 2025.",
+    "zh": "怀森在马拉加青训成长，2021年加盟尤文图斯青训，并在对AC米兰的比赛中完成一线队首秀。之后半个赛季租借效力罗马，最终来到伯恩茅斯。自2025年3月起成为西班牙成年国家队成员。",
+    "words": [
+     {
+      "w": "madridista",
+      "m": "皇马球迷",
+      "form": [
+       "madridista"
+      ]
+     }
+    ]
+   },
+   {
+    "es": "Trayectoria: -Categorías inferiores del Málaga CF (2015-2021) -Categorías inferiores de la Juventus (2021-2023) -Juventus (2023-2024) -AS Roma (2024) -Bournemouth (2024-2025) -Real Madrid (2025)",
+    "zh": "履历：马拉加青训（2015-2021）、尤文图斯青训（2021-2023）、尤文图斯（2023-2024）、罗马（2024）、伯恩茅斯（2024-2025）、皇马（2025）。",
+    "words": []
+   }
+  ],
+  "quiz": [
+   {
+    "q": "文中「madridista」是什么意思？",
+    "options": [
+     "表示惊讶的语气",
+     "国家队",
+     "皇马球迷"
+    ],
+    "answer": 2,
+    "explain": "madridista = 皇马球迷"
+   }
+  ],
+  "real": true
+ },
+ {
+  "id": "PG-NS-TR010",
+  "cat": "transfer",
+  "level": "B1",
+  "club": "皇马",
+  "title": "阿诺德亮相发布会",
+  "source": "皇家马德里官网 · 2025-06-11",
+  "url": "https://www.realmadrid.com/es-ES/noticias/futbol/primer-equipo/actualidad/rueda-de-prensa-presentacion-alexander-arnold-11-06-2025",
+  "context": "皇马官网：特伦特·亚历山大-阿诺德作为新援出席发布会，谈加盟感受与哈维·阿隆索。",
+  "paras": [
+   {
+    "es": "Trent Alexander-Arnold compareció ante los medios de comunicación en la sala de prensa de la Ciudad Real Madrid después de ser presentado como nuevo futbolista del Real Madrid . El inglés, que estuvo acompañado por el director de Relaciones Institucionales Emilio Butragueño , señaló: “Es muy emocionante para mí, es un día que llevo mucho tiempo esperando. Estoy muy orgulloso, es un sueño para mí. Hay mucho trabajo por delante y estoy emocionado por empezar inmediatamente”.",
+    "zh": "特伦特·亚历山大-阿诺德作为皇马新球员在皇马城新闻厅面对媒体。这位英格兰人由机构关系总监布特拉格诺陪同，他表示：『这对我来说非常激动，是我期待很久的一天。』",
+    "words": [
+     {
+      "w": "emocionante",
+      "m": "激动人心的",
+      "form": [
+       "emocionante"
+      ]
+     },
+     {
+      "w": "por delante",
+      "m": "领先",
+      "form": [
+       "por delante"
+      ]
+     }
+    ]
+   },
+   {
+    "es": "“Cuando digo que llevo mucho tiempo esperando me refiero a un par de semanas, no años. Estoy muy emocionado de estar aquí. Apoyes al club o no hay que respetar su historia y sus títulos. Siempre he admirado a los jugadores y al club. He crecido viendo ganar a este club 3 Champions seguidas. No me extraña ver al Real Madrid ganando títulos. Quería ser parte de todo el éxito del club de ahora en adelante. Es un equipo que tiene la mentalidad de ganar títulos y estoy deseando empezar. Vamos directamente a Estados Unidos para el Mundial de Clubes y estoy desenado empezar”.",
+    "zh": "『我说期待很久，是指几个星期，不是好几年。我在这里非常兴奋。无论你支持不支持这家俱乐部，都要尊重它的历史和荣誉。我一直仰慕这里的球员和俱乐部。我是看着这家俱乐部连续赢下三座欧冠长大的。看到皇马夺冠我并不意外。』",
+    "words": [
+     {
+      "w": "siempre",
+      "m": "总是",
+      "form": [
+       "Siempre"
+      ]
+     },
+     {
+      "w": "ganar",
+      "m": "赢，获胜",
+      "form": [
+       "ganar"
+      ]
+     }
+    ]
+   },
+   {
+    "es": "Expectativas con Xabi Alonso “He crecido siendo un fan del Liverpool, haciendo cosas increíbles con el entrenador. Hemos hablado un poco, es bueno tener esta comunicación. Le he dicho que era un ídolo para mí y ahora estar con él es un sueño hecho realidad. Ha impactado mucho en la forma en la que yo juego. Hacía cosas imposibles y me ha influido a la hora de entrenar y trabajar duro. Gracias a él tengo estos estándares tan altos. No nos hemos presentado formalmente, pero en estos días podremos hablar de lo que espera de mí. No soy solo yo el nuevo en llegar, él también lo es. A lo mejor tardamos un poco, pero él ya ha demostrado lo bueno que es como entrenador y como jugador. Estoy encantado y voy a absorber toda la información que me facilite”.",
+    "zh": "关于哈维·阿隆索的期待 『我是看着利物浦长大的球迷，和教练一起做了不起的事。我们聊了一些，保持这种沟通很好。我告诉他他曾是我的偶像，现在和他共事是梦想成真。他对我踢球方式影响很大。他做过一些不可思议的事，让我开阔了眼界。』",
+    "words": [
+     {
+      "w": "el entrenador",
+      "m": "教练",
+      "form": [
+       "el entrenador"
+      ]
+     },
+     {
+      "w": "tambien",
+      "m": "也",
+      "form": [
+       "también"
+      ]
+     },
+     {
+      "w": "el es",
+      "m": "他是（ser）",
+      "form": [
+       "él es"
+      ]
+     },
+     {
+      "w": "tengo",
+      "m": "我有（tener）",
+      "form": [
+       "tengo"
+      ]
+     },
+     {
+      "w": "juego",
+      "m": "我踢（jugar）",
+      "form": [
+       "juego"
+      ]
+     },
+     {
+      "w": "voy",
+      "m": "我去（ir）",
+      "form": [
+       "voy"
+      ]
+     }
+    ]
+   }
+  ],
+  "quiz": [
+   {
+    "q": "文中「tengo」是什么意思？",
+    "options": [
+     "激动人心的",
+     "我有（tener）",
+     "赢，获胜"
+    ],
+    "answer": 1,
+    "explain": "tengo = 我有（tener）"
+   }
+  ],
+  "real": true
+ },
+ {
+  "id": "PG-NS-TR011",
+  "cat": "transfer",
+  "level": "B1",
+  "club": "皇马",
+  "title": "阿诺德亮相皇马",
+  "source": "皇家马德里官网 · 2025-06-12",
+  "url": "https://www.realmadrid.com/es-ES/noticias/futbol/primer-equipo/actualidad/alexander-arnold-presentado-como-nuevo-jugador-del-real-madrid-12-06-2025",
+  "context": "皇马官网刊载弗洛伦蒂诺在阿诺德亮相仪式上的致辞。",
+  "paras": [
+   {
+    "es": "Discurso íntegro de Florentino Pérez en el acto de presentación de Alexander-Arnold",
+    "zh": "弗洛伦蒂诺·佩雷斯在亚历山大-阿诺德亮相仪式上的致辞全文。",
+    "words": []
+   },
+   {
+    "es": "Trent Alexander-Arnold fue presentado como nuevo jugador del Real Madrid . El acto tuvo lugar en la Ciudad Real Madrid y comenzó con la proyección de un vídeo con las mejores imágenes del futbolista. A continuación, el presidente Florentino Pérez tomó la palabra: \"Hoy volvemos a vivir un día muy importante para todos los madridistas, porque llega al Real Madrid un jugador que lo ha ganado todo, que es uno de los mejores defensas laterales del mundo y que ha marcado una época en uno de los clubes de fútbol más importantes y prestigiosos, como es el Liverpool. Hoy recibimos a un jugador excepcional que quiere sentir la emoción de vestir nuestra camiseta. Damos la bienvenida a Trent Alexander-Arnold\".",
+    "zh": "特伦特·亚历山大-阿诺德作为皇马新援亮相。仪式在皇马城举行，以播放这位球员精彩画面的视频开场。随后主席弗洛伦蒂诺发言：『今天我们再次迎来对所有皇马人非常重要的日子。』",
+    "words": [
+     {
+      "w": "los madridistas",
+      "m": "皇马球迷",
+      "form": [
+       "los madridistas"
+      ]
+     },
+     {
+      "w": "excepcional",
+      "m": "出众的、例外的",
+      "form": [
+       "excepcional"
+      ]
+     }
+    ]
+   },
+   {
+    "es": "\"Querido Trent, ya formas parte del Real Madrid . Este es el club de fútbol más querido, más admirado y laureado del mundo. El club de las 15 Copas de Europa . Si has elegido jugar en el Real Madrid es porque tu talento y tu capacidad de sacrificio te llevan al convencimiento de que aquí vas a conquistar nuevos éxitos. Y para ello ya te espera una afición que te va a apoyar siempre y que te dará las fuerzas necesarias cuando más lo necesites. Te espera el Bernabéu . Allí vas a vivir momentos únicos que a veces serán difíciles de entender. Su magia y su mística te emocionarán\".",
+    "zh": "『亲爱的特伦特，你已经成为皇马的一员。这是世界上最受喜爱、最受敬仰、荣誉最多的足球俱乐部，是拥有15座欧冠的俱乐部。如果你选择来皇马踢球，是因为你的天赋和奉献精神让你相信，在这里你将赢得新的成功。为此你已经……』",
+    "words": [
+     {
+      "w": "siempre",
+      "m": "总是",
+      "form": [
+       "siempre"
+      ]
+     },
+     {
+      "w": "apoyar",
+      "m": "支持",
+      "form": [
+       "apoyar"
+      ]
+     }
+    ]
+   }
+  ],
+  "quiz": [
+   {
+    "q": "文中「excepcional」是什么意思？",
+    "options": [
+     "皇马球迷",
+     "表示惊讶的语气",
+     "出众的、例外的"
+    ],
+    "answer": 2,
+    "explain": "excepcional = 出众的、例外的"
+   }
+  ],
+  "real": true
+ },
+ {
+  "id": "PG-NS-TR012",
+  "cat": "transfer",
+  "level": "B1",
+  "club": "皇马",
+  "title": "皇马2025/26引援特辑",
+  "source": "皇家马德里官网 · 2025-08-05",
+  "url": "https://www.realmadrid.com/es-ES/noticias/futbol/primer-equipo-femenino/actualidad/especial-los-fichajes-del-real-madrid-2025-26-05-08-2025",
+  "context": "皇马官网盘点女足与新援的加盟信息。",
+  "paras": [
+   {
+    "es": "Internacional absoluta con Dinamarca, Holmgaard llega al Real Madrid para apuntalar la defensa. Puede ocupar cualquier posición de la zaga aunque suele jugar en el lateral izquierdo. Se define como fuerte en los duelos, pero también es rápida y capaz de aportar en ataque. Procede del Everton y antes jugó para el Fortuna Hjorring y el Turbine Potsdam.",
+    "zh": "丹麦国脚霍尔姆高加盟皇马，加强后防。她能胜任后防线任何位置，通常踢左后卫。她自评对抗能力强，同时速度快、能参与进攻。她来自埃弗顿，此前效力过弗图纳和特宾克。",
+    "words": [
+     {
+      "w": "el lateral",
+      "m": "边后卫",
+      "form": [
+       "el lateral"
+      ]
+     },
+     {
+      "w": "tambien",
+      "m": "也",
+      "form": [
+       "también"
+      ]
+     },
+     {
+      "w": "aportar",
+      "m": "贡献、带来",
+      "form": [
+       "aportar"
+      ]
+     }
+    ]
+   },
+   {
+    "es": "Centrocampista con una amplia trayectoria en la élite. Destaca por su calidad técnica y visión de juego. Ha jugado en el Bayern de Múnich, PSG y Olympique de Lyon, con el que ha conquistado 6 títulos en las últimas tres temporadas. Además, es internacional con Alemania.",
+    "zh": "一位在中场有丰富经验的球员，以技术和视野见长。曾效力拜仁慕尼黑、巴黎圣日耳曼和里昂，最近三个赛季随里昂夺得6座冠军，还是德国国脚。",
+    "words": [
+     {
+      "w": "juego",
+      "m": "我踢（jugar）",
+      "form": [
+       "juego"
+      ]
+     }
+    ]
+   },
+   {
+    "es": "Nuestro equipo refuerza su centro del campo con una futbolista con capacidad de asociación y buen disparo lejano. Con 22 años, llega al Real Madrid tras haber militado en las Ligas de Suecia, Inglaterra e Italia. Con su selección, ganó la medalla de plata en los Juegos Olímpicos de Tokio y la de bronce en el Mundial de Australia y Nueva Zelanda.",
+    "zh": "球队为中场补进一位擅长配合、远射出色的球员。22岁的她此前闯荡瑞典、英格兰和意大利联赛，随国家队获得东京奥运会银牌和澳大利亚世界杯铜牌。",
+    "words": [
+     {
+      "w": "el campo",
+      "m": "球场",
+      "form": [
+       "el campo"
+      ]
+     }
+    ]
+   }
+  ],
+  "quiz": [
+   {
+    "q": "文中「aportar」是什么意思？",
+    "options": [
+     "贡献、带来",
+     "我踢（jugar）",
+     "边后卫"
+    ],
+    "answer": 0,
+    "explain": "aportar = 贡献、带来"
+   }
+  ],
+  "real": true
+ },
+ {
+  "id": "PG-NS-TR013",
+  "cat": "transfer",
+  "level": "B1",
+  "club": "皇马",
+  "title": "卡雷拉斯亮相皇马",
+  "source": "皇家马德里官网 · 2025-07-15",
+  "url": "https://www.realmadrid.com/es-ES/noticias/futbol/primer-equipo/actualidad/carreras-presentado-como-nuevo-jugador-del-real-madrid-15-07-2025",
+  "context": "皇马官网刊载弗洛伦蒂诺在阿尔瓦罗·卡雷拉斯亮相仪式上的致辞。",
+  "paras": [
+   {
+    "es": "Discurso íntegro de Florentino Pérez en el acto de presentación de Carreras",
+    "zh": "弗洛伦蒂诺·佩雷斯在卡雷拉斯亮相仪式上的致辞全文。",
+    "words": []
+   },
+   {
+    "es": "Álvaro Carreras fue presentado como nuevo jugador del Real Madrid . El acto tuvo lugar en la Ciudad Real Madrid y comenzó con la proyección de un vídeo con las mejores imágenes del futbolista. A continuación, el presidente Florentino Pérez tomó la palabra: \"Hoy presentamos a otro de esos grandes jugadores que eligen el Real Madrid para construir su sueño y que llega para ayudarnos a ser mejores. Hoy damos la bienvenida a Álvaro Carreras. Querido Álvaro: enhorabuena y bienvenido a una casa que conoces bien. Hoy regresas al Real Madrid y lo haces en esta ciudad deportiva que te traerá recuerdos muy especiales a ti y a tu familia. Porque a esta Ciudad Real Madrid llegaste en el año 2017, cuando eras tan solo un niño de 14 años. Aquí te formaste durante tres temporadas y aprendiste lo que representa formar parte del club más laureado, más querido y admirado del mundo\".",
+    "zh": "阿尔瓦罗·卡雷拉斯作为皇马新援亮相。仪式在皇马城举行，以播放这位球员精彩画面的视频开场。随后主席弗洛伦蒂诺发言：『今天我们介绍又一位选择皇马、想要书写历史的伟大球员。』",
+    "words": [
+     {
+      "w": "formar parte de",
+      "m": "成为……的一员",
+      "form": [
+       "formar parte de"
+      ]
+     }
+    ]
+   },
+   {
+    "es": "El regreso de un madridista \"Tu sueño, como el de tantos jóvenes, era jugar algún día en el Real Madrid . Y para ello, como han hecho algunos de los que a partir de hoy serán tus compañeros, decidiste traspasar las fronteras para convertirte en el jugador que hoy eres y que te permite cumplir con ese sueño de defender este escudo y esta camiseta\".",
+    "zh": "『一位皇马人的回归 你的梦想，和许多年轻人一样，是有一天为皇马效力。为此，正如你今天一些队友曾经做过的那样，你决定走出国门，成长为今天的球员，从而实现守护这枚队徽、这件球衣的梦想。』",
+    "words": [
+     {
+      "w": "el jugador",
+      "m": "球员",
+      "form": [
+       "el jugador"
+      ]
+     },
+     {
+      "w": "madridista",
+      "m": "皇马球迷",
+      "form": [
+       "madridista"
+      ]
+     },
+     {
+      "w": "el regreso",
+      "m": "回归",
+      "form": [
+       "El regreso"
+      ]
+     },
+     {
+      "w": "defender",
+      "m": "防守",
+      "form": [
+       "defender"
+      ]
+     }
+    ]
+   }
+  ],
+  "quiz": [
+   {
+    "q": "文中「madridista」是什么意思？",
+    "options": [
+     "表示惊讶的语气",
+     "成为……的一员",
+     "皇马球迷"
+    ],
+    "answer": 2,
+    "explain": "madridista = 皇马球迷"
+   }
+  ],
+  "real": true
+ },
+ {
+  "id": "PG-NS-TR014",
+  "cat": "transfer",
+  "level": "B1",
+  "club": "皇马",
+  "title": "卡雷拉斯签约皇马",
+  "source": "皇家马德里官网 · 2025-07-15",
+  "url": "https://www.realmadrid.com/es-ES/noticias/futbol/primer-equipo/actualidad/carreras-firmo-su-contrato-con-el-real-madrid-15-07-2025",
+  "context": "皇马官网报道阿尔瓦罗·卡雷拉斯正式签约，效力六个赛季。",
+  "paras": [
+   {
+    "es": "Álvaro Carreras ya es jugador del Real Madrid . El presidente Florentino Pérez le dio la bienvenida en la sala de juntas de la Ciudad Real Madrid , donde el defensa firmó el contrato que le unirá al club durante las próximas seis temporadas. Tras la firma, Carreras recibió una réplica del estadio, un reloj y una camiseta con su nombre y el dorsal número 18.",
+    "zh": "阿尔瓦罗·卡雷拉斯正式成为皇马球员。主席弗洛伦蒂诺·佩雷斯在皇马城董事会议室迎接他，这位后卫签下了效力未来六个赛季的合同。签约后，卡雷拉斯收到了球场模型、手表和一件印有他名字的球衣。",
+    "words": [
+     {
+      "w": "el contrato",
+      "m": "合同",
+      "form": [
+       "el contrato"
+      ]
+     },
+     {
+      "w": "el estadio",
+      "m": "体育场",
+      "form": [
+       "el estadio"
+      ]
+     },
+     {
+      "w": "el defensa",
+      "m": "后卫",
+      "form": [
+       "el defensa"
+      ]
+     },
+     {
+      "w": "el es",
+      "m": "他是（ser）",
+      "form": [
+       "el es"
+      ]
+     }
+    ]
+   }
+  ],
+  "quiz": [
+   {
+    "q": "文中「el es」是什么意思？",
+    "options": [
+     "表示惊讶的语气",
+     "体育场",
+     "他是（ser）"
+    ],
+    "answer": 2,
+    "explain": "el es = 他是（ser）"
+   }
+  ],
+  "real": true
+ },
+ {
+  "id": "PG-NS-TR015",
+  "cat": "transfer",
+  "level": "B1",
+  "club": "皇马",
+  "title": "阿尔瓦罗·卡雷拉斯加盟皇马",
+  "source": "皇家马德里官网 · 2025-07-14",
+  "url": "https://www.realmadrid.com/es-ES/noticias/futbol/primer-equipo/actualidad/alvaro-carreras-nuevo-jugador-del-real-madrid-14-07-2025",
+  "context": "皇马官网官方公告：22岁西班牙左后卫卡雷拉斯从本菲卡回归。",
+  "paras": [
+   {
+    "es": "Álvaro Fernández Carreras (Mallorca, 23/03/2003) es nuevo jugador del Real Madrid . El internacional sub-21 español, de 22 años, procede del Benfica, donde ha destacado por su gran rendimiento. En el conjunto portugués ha disputado 68 partidos y marcado 5 goles, y fue una pieza clave en la conquista de la Copa de la Liga 2024/25. Además, ha sido incluido en el once ideal de la última Liga portuguesa por los entrenadores y capitanes.",
+    "zh": "阿尔瓦罗·费尔南德斯·卡雷拉斯（马略卡出生，2003年3月23日）成为皇马新援。这位22岁的西班牙U21国脚来自本菲卡，表现出色，为葡超出战68场、打进5球，是2024/25联赛杯夺冠关键，并当选3月联赛最佳后卫。",
+    "words": [
+     {
+      "w": "el internacional",
+      "m": "国脚、国家队球员",
+      "form": [
+       "El internacional"
+      ]
+     },
+     {
+      "w": "la liga",
+      "m": "联赛",
+      "form": [
+       "la Liga"
+      ]
+     }
+    ]
+   },
+   {
+    "es": "Lateral izquierdo de largo recorrido, Carreras llegó a la cantera del Real Madrid en 2017, tras su paso por el Racing de Ferrol y el Deportivo de La Coruña. En nuestro club jugó en el Cadete B, luego en el Cadete A y en la 2019-2020 formó parte de la plantilla del Juvenil C. En el verano de 2020 fichó por el Manchester United, donde fue elegido mejor jugador sub-21 en la 21-22.",
+    "zh": "这位跑动能力强的左后卫2017年进入皇马青训，此前效力费罗尔竞技和拉科鲁尼亚。在皇马他先后踢过Cadete B、Cadete A，2019-20赛季进入Juvenil C。2020年夏天加盟曼联。",
+    "words": [
+     {
+      "w": "la plantilla",
+      "m": "阵容",
+      "form": [
+       "la plantilla"
+      ]
+     }
+    ]
+   },
+   {
+    "es": "Después de una campaña en el Preston North End y otra en el Granada, con el que debutó en la Liga española, Carreras se incorporó al Benfica en enero de 2024. En Portugal su proyección ha sido meteórica hasta ser nombrado jugador revelación del conjunto lisboeta y mejor defensa del campeonato en el mes de marzo.",
+    "zh": "在普雷斯顿和格拉纳达各效力一个赛季（并在格拉纳达完成西甲首秀）后，卡雷拉斯于2024年1月加盟本菲卡。在葡萄牙他的成长突飞猛进，被评为里斯本俱乐部的惊喜球员和3月联赛最佳后卫。",
+    "words": [
+     {
+      "w": "el campeon",
+      "m": "冠军",
+      "form": [
+       "el campeon"
+      ]
+     },
+     {
+      "w": "la liga",
+      "m": "联赛",
+      "form": [
+       "la Liga"
+      ]
+     }
+    ]
+   }
+  ],
+  "quiz": [
+   {
+    "q": "文中「el internacional」是什么意思？",
+    "options": [
+     "表示惊讶的语气",
+     "国脚、国家队球员",
+     "表示惊讶的语气"
+    ],
+    "answer": 1,
+    "explain": "el internacional = 国脚、国家队球员"
+   }
+  ],
+  "real": true
+ },
+ {
+  "id": "PG-NS-AC007",
+  "cat": "academy",
+  "level": "B1",
+  "club": "皇马",
+  "title": "卡斯蒂亚2025/26赛程出炉",
+  "source": "皇家马德里官网 · 2025-07-01",
+  "url": "https://www.realmadrid.com/es-ES/noticias/futbol/cantera-masculina/actualidad/asi-queda-el-calendario-del-castilla-para-la-liga-2025-26-01-07-2025",
+  "context": "皇马官网报道卡斯蒂亚新赛季西协甲赛程。",
+  "paras": [
+   {
+    "es": "Ya se conoce el calendario de Liga del Real Madrid Castilla para la temporada 2025/26, que arrancará el fin de semana del 29 de agosto. El primer rival de nuestro filial será el Lugo, al que se enfrentará en el Alfredo Di Stéfano . En la última jornada, visitará al Guadalajara el 23-24 de mayo de 2026.",
+    "zh": "皇马卡斯蒂亚2025/26赛季联赛赛程已公布，将于8月29日那个周末开打。这支预备队的首个对手是卢戈，比赛在阿尔弗雷多·迪·斯蒂法诺球场进行；最后一轮将于2026年5月23-24日客场挑战瓜达拉哈拉。",
+    "words": [
+     {
+      "w": "el calendario",
+      "m": "日历",
+      "form": [
+       "el calendario"
+      ]
+     },
+     {
+      "w": "la temporada",
+      "m": "赛季",
+      "form": [
+       "la temporada"
+      ]
+     },
+     {
+      "w": "di stefano",
+      "m": "迪斯蒂法诺",
+      "form": [
+       "Di Stéfano"
+      ]
+     }
+    ]
+   },
+   {
+    "es": "El conjunto dirigido por Álvaro Arbeloa ha quedado encuadrado en el Grupo I de la Primera Federación, en el que se medirá a equipos de Galicia, Asturias, Castilla y León, Extremadura, Castilla-La Mancha, Madrid, Navarra, País Vasco y Canarias.",
+    "zh": "由阿尔瓦罗·阿贝洛亚执教的球队被分入西协甲第一组，对手来自加利西亚、阿斯图里亚斯、卡斯蒂利亚-莱昂、埃斯特雷马杜拉、卡斯蒂利亚-拉曼恰、马德里、纳瓦拉、巴斯克地区和加那利群岛。",
+    "words": [
+     {
+      "w": "el grupo",
+      "m": "团队、全队",
+      "form": [
+       "el Grupo"
+      ]
+     }
+    ]
+   },
+   {
+    "es": "Formato de la competición Los 40 clubes que componen la Primera Federación están divididos en dos grupos de 20. La competición se desarrollará en dos fases. La primera corresponderá a la competición regular. Los que acaben en primera posición ascienden directamente a Segunda y los clasificados entre la segunda y la quinta posición disputarán el playoff de ascenso. Los cinco últimos clasificados serán los clubes que descenderán a la Segunda Federación.",
+    "zh": "赛制 西协甲40支球队分为两组各20队，分两个阶段进行。第一阶段为常规赛，各组第一名直接升入西乙，其后名次进入附加赛。",
+    "words": [
+     {
+      "w": "regular",
+      "m": "一般的，平淡的",
+      "form": [
+       "regular"
+      ]
+     }
+    ]
+   }
+  ],
+  "quiz": [
+   {
+    "q": "文中「el grupo」是什么意思？",
+    "options": [
+     "迪斯蒂法诺",
+     "团队、全队",
+     "一般的，平淡的"
+    ],
+    "answer": 1,
+    "explain": "el grupo = 团队、全队"
+   }
+  ],
+  "real": true
+ },
+ {
+  "id": "PG-NS-AC008",
+  "cat": "academy",
+  "level": "B1",
+  "club": "皇马",
+  "title": "卡斯蒂亚确定国际超级联赛杯小组对手",
+  "source": "皇家马德里官网 · 2025-08-08",
+  "url": "https://www.realmadrid.com/es-ES/noticias/futbol/cantera-masculina/actualidad/el-castilla-ya-conoce-sus-rivales-para-la-fase-de-grupos-de-la-premier-league-international-cup-08-08-2025",
+  "context": "皇马官网：卡斯蒂亚首次参加英超国际杯小组赛。",
+  "paras": [
+   {
+    "es": "El Real Madrid Castilla jugará por primera vez la fase de grupos de la Premier League International Cup .",
+    "zh": "皇马卡斯蒂亚将首次参加英超国际杯（Premier League International Cup）的小组赛。",
+    "words": []
+   },
+   {
+    "es": "El equipo entrenado por Arbeloa ha quedado encuadrado en el grupo A y se enfrentará en la primera fase al Wolverhampton Wanderers (10/09; 20:00 h; Realmadrid TV), al Everton (3/12; 20:00 h) al Manchester City (16/12; 20:00 h) y al Southampton (fecha y horario pendientes de confirmación).",
+    "zh": "阿贝洛亚执教的球队被分入A组，首阶段将对阵狼队（9月10日20:00）、埃弗顿（12月3日20:00）、曼城（12月16日20:00）和南安普顿（日期待定）。",
+    "words": [
+     {
+      "w": "el equipo",
+      "m": "球队",
+      "form": [
+       "El equipo"
+      ]
+     },
+     {
+      "w": "el grupo",
+      "m": "团队、全队",
+      "form": [
+       "el grupo"
+      ]
+     }
+    ]
+   },
+   {
+    "es": "También forman parte de este grupo el Mónaco, el PSV Eindhoven y el Leipzig, pero al ser equipos europeos invitados sólo se medirán a los conjuntos ingleses.",
+    "zh": "同组还有摩纳哥、埃因霍温和莱比锡，但作为受邀的欧洲球队，他们只与英格兰球队交手。",
+    "words": [
+     {
+      "w": "tambien",
+      "m": "也",
+      "form": [
+       "También"
+      ]
+     }
+    ]
+   }
+  ],
+  "quiz": [
+   {
+    "q": "文中「el grupo」是什么意思？",
+    "options": [
+     "表示惊讶的语气",
+     "团队、全队",
+     "表示惊讶的语气"
+    ],
+    "answer": 1,
+    "explain": "el grupo = 团队、全队"
+   }
+  ],
+  "real": true
+ },
+ {
+  "id": "PG-NS-AC009",
+  "cat": "academy",
+  "level": "B1",
+  "club": "皇马",
+  "title": "卡斯蒂亚季前赛对伊维萨",
+  "source": "皇家马德里官网 · 2025-08-17",
+  "url": "https://www.realmadrid.com/es-ES/noticias/futbol/cantera-masculina/previas/previa-castilla-ibiza-17-08-2025",
+  "context": "皇马官网卡斯蒂亚季前热身赛前瞻。",
+  "paras": [
+   {
+    "es": "Nuevo test de pretemporada para el Real Madrid Castilla , que se medirá al Ibiza en el Alfredo Di Stéfano (domingo, 10:30 h; Realmadrid TV). Será el quinto de los seis partidos amistosos del filial antes de iniciar su participación en Liga frente al Lugo, el 29 de agosto.",
+    "zh": "皇马卡斯蒂亚迎来又一次季前测试，将在阿尔弗雷多·迪·斯蒂法诺球场对阵伊维萨（周日10:30，皇马TV转播）。这是这支预备队在8月29日对卢戈开始联赛前的六场热身中的第五场。",
+    "words": [
+     {
+      "w": "di stefano",
+      "m": "迪斯蒂法诺",
+      "form": [
+       "Di Stéfano"
+      ]
+     }
+    ]
+   },
+   {
+    "es": "El equipo dirigido por Arbeloa inició la pretemporada con dos triunfos, ante el Marbella y el Racing de Ferrol, luego perdió contra el Andorra, equipo de Segunda División, y en su duelo más reciente empató frente al Valencia Mestalla .",
+    "zh": "阿贝洛亚的球队季前赛开局取得两连胜，击败马贝拉和费罗尔竞技，随后输给西乙球队安道尔，最近一场与瓦伦西亚梅斯塔利亚打平。",
+    "words": [
+     {
+      "w": "el equipo",
+      "m": "球队",
+      "form": [
+       "El equipo"
+      ]
+     }
+    ]
+   },
+   {
+    "es": "El Castilla finalizará su pretemporada enfrentándose al Alcorcón, el 22 de agosto. La plantilla continúa poniéndose a punto de cara a una temporada 2025-26 que será exigente, por su participación en el Grupo I de Primera RFEF y en la Premier League International Cup .",
+    "zh": "卡斯蒂亚将于8月22日对阵阿尔科孔结束季前赛。球队继续为艰苦的的2025-26赛季做准备——他们将参加西协甲第一组和英超国际杯。",
+    "words": [
+     {
+      "w": "la plantilla",
+      "m": "阵容",
+      "form": [
+       "La plantilla"
+      ]
+     },
+     {
+      "w": "la final",
+      "m": "决赛",
+      "form": [
+       "la final"
+      ]
+     },
+     {
+      "w": "el grupo",
+      "m": "团队、全队",
+      "form": [
+       "el Grupo"
+      ]
+     }
+    ]
+   }
+  ],
+  "quiz": [
+   {
+    "q": "文中「el grupo」是什么意思？",
+    "options": [
+     "迪斯蒂法诺",
+     "团队、全队",
+     "表示惊讶的语气"
+    ],
+    "answer": 1,
+    "explain": "el grupo = 团队、全队"
+   }
+  ],
+  "real": true
+ },
+ {
+  "id": "PG-NS-AC010",
+  "cat": "academy",
+  "level": "B1",
+  "club": "皇马",
+  "title": "青年队开始备战新赛季",
+  "source": "皇家马德里官网 · 2025-08-12",
+  "url": "https://www.realmadrid.com/es-ES/noticias/futbol/cantera-femenina/actualidad/el-juvenil-empieza-a-preparar-la-temporada-2025-2026-12-08-2025",
+  "context": "皇马官网报道青年队季前训练开启。",
+  "paras": [
+   {
+    "es": "La plantilla del Juvenil completó su primera sesión de la pretemporada 2025/26 en el campo 10 de la Ciudad Real Madrid . Tras pasar los reconocimientos médicos por la mañana, el equipo dirigido por Fernando Maillo saltó al césped para realizar un suave entrenamiento. La sesión tuvo una primera parte con ejercicios físicos y coordinativos para luego pasar al trabajo con balón.",
+    "zh": "青年队在皇马城10号场完成了2025/26季前赛的首次训练。上午体检后，费尔南多·马伊略执教的球队登场进行了一次轻松训练。",
+    "words": [
+     {
+      "w": "la plantilla",
+      "m": "阵容",
+      "form": [
+       "La plantilla"
+      ]
+     },
+     {
+      "w": "el equipo",
+      "m": "球队",
+      "form": [
+       "el equipo"
+      ]
+     },
+     {
+      "w": "el campo",
+      "m": "球场",
+      "form": [
+       "el campo"
+      ]
+     },
+     {
+      "w": "pasar",
+      "m": "传球",
+      "form": [
+       "pasar"
+      ]
+     }
+    ]
+   },
+   {
+    "es": "Fernando Maillo continua un año más como técnico del equipo, que competirá en la categoría de Primera División Autonómica Femenina Juvenil de la Comunidad de Madrid. Estará acompañado por Álvaro Peña como segundo entrenador, Julio Díaz será el preparador físico e Ignacio Ayuso el preparador de porteras.",
+    "zh": "马伊略再执教一年，球队将参加马德里大区女子青年甲级联赛。阿尔瓦罗·佩尼亚任助理教练，胡利奥·迪亚斯负责体能，伊格纳西奥·阿尤索负责门将训练。",
+    "words": [
+     {
+      "w": "el equipo",
+      "m": "球队",
+      "form": [
+       "el equipo"
+      ]
+     }
+    ]
+   },
+   {
+    "es": "La competición arrancará el fin de semana del 27 y 28 de septiembre. Hasta el momento, tiene confirmados los siguientes amistosos: 23/08: Juvenil -Madrid CFF \"C\" (2-0) 30/08: F.C.F Atlético Jiennense- Juvenil 5-7/09: Torelló Cup 13/09: Juvenil- CD Masriver 20/09: Juvenil- CD Getafe Femenino",
+    "zh": "联赛将于9月27-28日周末开打。目前已确定多场热身赛，包括8月23日对马德里CFF C队（2-0）等。",
+    "words": []
+   }
+  ],
+  "quiz": [],
+  "real": true
+ },
+ {
+  "id": "PG-NS-AC011",
+  "cat": "academy",
+  "level": "B1",
+  "club": "皇马",
+  "title": "卡斯蒂亚补时绝平瓦伦西亚梅斯塔利亚",
+  "source": "皇家马德里官网 · 2025-08-13",
+  "url": "https://www.realmadrid.com/es-ES/noticias/futbol/cantera-masculina/cronicas/cronica-castilla-vs-valencia-mestalla-13-08-2025",
+  "context": "皇马官网战报：卡斯蒂亚季前热身最后一刻角球扳平。",
+  "paras": [
+   {
+    "es": "El Real Madrid Castilla lo intentó una y otra vez en el Alfredo Di Stéfano . En el cuarto partido amistoso de la pretemporada los dirigidos por Arbeloa perdían frente al Valencia Mestalla, pero empataron en la última jugada del partido en un tiro de esquina. En el primer tiempo dominó nuestro filial, aunque sin poder abrir el marcador. En una trabajada segunda parte equilibró el resultado.",
+    "zh": "皇马卡斯蒂亚在阿尔弗雷多·迪·斯蒂法诺球场一次次尝试。季前赛第四场，阿贝洛亚的球队一度落后瓦伦西亚梅斯塔利亚，但凭借最后一次进攻的角球在终场前扳平。上半场我们的预备队占据主动。",
+    "words": [
+     {
+      "w": "abrir el marcador",
+      "m": "首开纪录、改写比分",
+      "form": [
+       "abrir el marcador"
+      ]
+     },
+     {
+      "w": "el resultado",
+      "m": "比分；结果",
+      "form": [
+       "el resultado"
+      ]
+     },
+     {
+      "w": "el marcador",
+      "m": "记分牌",
+      "form": [
+       "el marcador"
+      ]
+     },
+     {
+      "w": "el partido",
+      "m": "比赛",
+      "form": [
+       "el partido"
+      ]
+     },
+     {
+      "w": "di stefano",
+      "m": "迪斯蒂法诺",
+      "form": [
+       "Di Stéfano"
+      ]
+     }
+    ]
+   },
+   {
+    "es": "Las mejores oportunidades las protagonizó el Castilla . Primero pudo marcar Rachad (3’) con un complicado remate dentro del área que despejó el portero rival, y después Diego Aguado con un disparo desde la frontal que se estrelló contra el palo (5’). El filial llevaba la iniciativa. En el 20’ Yáñez rozó el primer tanto con un disparo en el área tras un magnífico control orientado que el guardameta valencianista desvió con una exigente estirada. Después, en una gran jugada de asociación (28’), Valdepeñas lo intentó buscando el primer poste, pero nuevamente el cancerbero impidió que el Castilla se adelantara en el marcador. A pesar de las numerosas ocasiones, el partido se fue al descanso sin goles.",
+    "zh": "最好的机会由卡斯蒂亚创造：拉查德（3分钟）在禁区内难度很大的射门被对方门将化解，随后迭戈·阿瓜多（5分钟）禁区前抽射击中立柱。20分钟时亚涅斯……",
+    "words": [
+     {
+      "w": "el marcador",
+      "m": "记分牌",
+      "form": [
+       "el marcador"
+      ]
+     },
+     {
+      "w": "al descanso",
+      "m": "中场休息时",
+      "form": [
+       "al descanso"
+      ]
+     },
+     {
+      "w": "el portero",
+      "m": "守门员",
+      "form": [
+       "el portero"
+      ]
+     },
+     {
+      "w": "el partido",
+      "m": "比赛",
+      "form": [
+       "el partido"
+      ]
+     },
+     {
+      "w": "a pesar de",
+      "m": "尽管",
+      "form": [
+       "A pesar de"
+      ]
+     },
+     {
+      "w": "el area",
+      "m": "禁区",
+      "form": [
+       "el área"
+      ]
+     },
+     {
+      "w": "el palo",
+      "m": "门柱",
+      "form": [
+       "el palo"
+      ]
+     },
+     {
+      "w": "marcar",
+      "m": "进球；得分",
+      "form": [
+       "marcar"
+      ]
+     }
+    ]
+   },
+   {
+    "es": "El Castilla empata en los últimos instantes La superioridad madridista durante el primer periodo fue evidente, sin embargo, Navarro puso la ventaja para el Valencia Mestalla en el minuto 51. Más tarde, Cestero pudo devolver las tablas al marcador con un cabezazo que se marchó rozando el palo (67’). Y siete minutos después, otro testarazo de Diego Martínez se estrelló contra el lateral de la red. El filial luchó por el gol hasta el final, y lo consiguió en el tiempo añadido con un gran remate de Cestero tras un córner. Intensidad y suspense hasta el último segundo.",
+    "zh": "卡斯蒂亚最后时刻扳平 上半场皇马的优势明显，但纳瓦罗在第51分钟为瓦伦西亚梅斯塔利亚取得领先。之后塞斯特罗（67分钟）头球险些扳平，擦柱而出。",
+    "words": [
+     {
+      "w": "el tiempo anadido",
+      "m": "补时",
+      "form": [
+       "el tiempo añadido"
+      ]
+     },
+     {
+      "w": "el lateral",
+      "m": "边后卫",
+      "form": [
+       "el lateral"
+      ]
+     },
+     {
+      "w": "madridista",
+      "m": "皇马球迷",
+      "form": [
+       "madridista"
+      ]
+     },
+     {
+      "w": "el minuto",
+      "m": "分钟",
+      "form": [
+       "el minuto"
+      ]
+     },
+     {
+      "w": "el palo",
+      "m": "门柱",
+      "form": [
+       "el palo"
+      ]
+     },
+     {
+      "w": "el gol",
+      "m": "进球；球门",
+      "form": [
+       "el gol"
+      ]
+     },
+     {
+      "w": "la red",
+      "m": "球网",
+      "form": [
+       "la red"
+      ]
+     }
+    ]
+   }
+  ],
+  "quiz": [
+   {
+    "q": "文中「al descanso」是什么意思？",
+    "options": [
+     "中场休息时",
+     "比分；结果",
+     "首开纪录、改写比分"
+    ],
+    "answer": 0,
+    "explain": "al descanso = 中场休息时"
+   }
+  ],
+  "real": true
+ },
+ {
+  "id": "PG-NS-AC012",
+  "cat": "academy",
+  "level": "B1",
+  "club": "皇马",
+  "title": "卡斯蒂亚对瓦伦西亚梅斯塔利亚前瞻",
+  "source": "皇家马德里官网 · 2025-08-13",
+  "url": "https://www.realmadrid.com/es-ES/noticias/futbol/cantera-masculina/previas/previa-castilla-valencia-mestalla-13-08-2025",
+  "context": "皇马官网卡斯蒂亚季前赛前瞻。",
+  "paras": [
+   {
+    "es": "El Castilla continúa preparando la temporada 2025-26. El equipo que dirige Arbeloa afronta un nuevo compromiso en el Alfredo Di Stéfano, esta vez ante el Valencia Mestalla (19:00 h; Realmadrid TV). Será el cuarto de los seis amistosos que el filial madridista afrontará antes del comienzo de la Liga .",
+    "zh": "卡斯蒂亚继续备战2025-26赛季。阿贝洛亚执教的球队在阿尔弗雷多·迪·斯蒂法诺球场迎来新对手瓦伦西亚梅斯塔利亚（19:00，皇马TV）。这是预备队在联赛开始前六场热身中的第四场。",
+    "words": [
+     {
+      "w": "la temporada",
+      "m": "赛季",
+      "form": [
+       "la temporada"
+      ]
+     },
+     {
+      "w": "di stefano",
+      "m": "迪斯蒂法诺",
+      "form": [
+       "Di Stéfano"
+      ]
+     },
+     {
+      "w": "madridista",
+      "m": "皇马球迷",
+      "form": [
+       "madridista"
+      ]
+     },
+     {
+      "w": "el equipo",
+      "m": "球队",
+      "form": [
+       "El equipo"
+      ]
+     },
+     {
+      "w": "la liga",
+      "m": "联赛",
+      "form": [
+       "la Liga"
+      ]
+     }
+    ]
+   },
+   {
+    "es": "El Castilla ha ganado dos de los tres partidos de pretemporada que ha disputado. Derrotó al Marbella y al Racing de Ferrol , pero perdió el último contra el Andorra, un rival de la Segunda División.",
+    "zh": "卡斯蒂亚前三场季前赛赢了两场，击败马贝拉和费罗尔竞技，但上一场输给西乙球队安道尔。",
+    "words": []
+   },
+   {
+    "es": "Antes de iniciar su participación en el Grupo I del Campeonato de Primera RFEF y en la Premier League International Cup , el Castilla pondrá fin a su pretemporada con los partidos ante el Ibiza y el Alcorcón, que también visitarán la Ciudad Real Madrid.",
+    "zh": "在开始西协甲第一组和英超国际杯的征程前，卡斯蒂亚将以对伊维萨和阿尔科孔的比赛结束季前赛，对手也将造访皇马城。",
+    "words": [
+     {
+      "w": "el campeon",
+      "m": "冠军",
+      "form": [
+       "el Campeon"
+      ]
+     },
+     {
+      "w": "el grupo",
+      "m": "团队、全队",
+      "form": [
+       "el Grupo"
+      ]
+     },
+     {
+      "w": "tambien",
+      "m": "也",
+      "form": [
+       "también"
+      ]
+     }
+    ]
+   }
+  ],
+  "quiz": [
+   {
+    "q": "文中「madridista」是什么意思？",
+    "options": [
+     "团队、全队",
+     "迪斯蒂法诺",
+     "皇马球迷"
+    ],
+    "answer": 2,
+    "explain": "madridista = 皇马球迷"
+   }
+  ],
+  "real": true
+ },
+ {
+  "id": "PG-NS-AC013",
+  "cat": "academy",
+  "level": "B1",
+  "club": "皇马",
+  "title": "蒂亚戈与罗贝托·马丁完成皇马首秀",
+  "source": "皇家马德里官网 · 2025-08-12",
+  "url": "https://www.realmadrid.com/es-ES/noticias/futbol/cantera-masculina/actualidad/thiago-y-roberto-martin-debutan-con-el-real-madrid-12-08-2025",
+  "context": "皇马官网：两名青训小将在热身赛登场。",
+  "paras": [
+   {
+    "es": "Thiago y Roberto Martín debutaron con el Real Madrid en el triunfo ante el WSG Tirol . Los dos canteranos salieron al campo en el minuto 83 en lugar de Mbappé y Arda Güler , respectivamente. Thiago llegó al club en 2023. Por su parte, Roberto Martín , que celebró su 19º cumpleaños estrenándose con el primer equipo, entró en las categorías inferiores en 2020, cuando se incorporó al Cadete B.",
+    "zh": "蒂亚戈和罗贝托·马丁在对WSG蒂罗尔的胜利中完成皇马首秀。两名青训球员第83分钟分别替换姆巴佩和阿尔达·居莱尔登场。蒂亚戈2023年加盟俱乐部；罗贝托·马丁则在19岁生日当天完成首秀。",
+    "words": [
+     {
+      "w": "el triunfo",
+      "m": "胜利",
+      "form": [
+       "el triunfo"
+      ]
+     },
+     {
+      "w": "el minuto",
+      "m": "分钟",
+      "form": [
+       "el minuto"
+      ]
+     }
+    ]
+   },
+   {
+    "es": "Thiago: “Es un orgullo jugar con esta camiseta” “Es un orgullo jugar con esta camiseta y debutar. Es el sueño que tiene todo niño de pequeño y con el mejor club del mundo. Poco más se puede decir”.",
+    "zh": "蒂亚戈：『穿上这件球衣并完成首秀是种自豪。这是每个孩子小时候和世界最佳俱乐部一起做的梦。没什么更多可说的了。』",
+    "words": []
+   },
+   {
+    "es": "“El entrenador nos ha dicho que disfrutemos y que hagamos lo que sabemos hacer. Es una ilusión hablar con Xabi Alonso , que fue un jugador muy top. Desde pequeños lo veíamos en la tele y tenerlo ahora enfrente es todo un orgullo”.",
+    "zh": "『教练让我们享受比赛、做我们擅长的事。和哈维·阿隆索说话很激动，他曾是顶级球员。我们从小在电视上看他，现在他就站在我们面前，真是骄傲。』",
+    "words": [
+     {
+      "w": "el entrenador",
+      "m": "教练",
+      "form": [
+       "El entrenador"
+      ]
+     }
+    ]
+   }
+  ],
+  "quiz": [],
+  "real": true
+ },
+ {
+  "id": "PG-NS-AC014",
+  "cat": "academy",
+  "level": "B1",
+  "club": "皇马",
+  "title": "卡雷拉斯完成皇马首秀",
+  "source": "皇家马德里官网 · 2025-08-12",
+  "url": "https://www.realmadrid.com/es-ES/noticias/futbol/primer-equipo/actualidad/alvaro-carreras-debuta-con-el-real-madrid-12-08-2025",
+  "context": "皇马官网：新援卡雷拉斯季前赛首次代表皇马出场。",
+  "paras": [
+   {
+    "es": "Álvaro Carreras debutó con el Real Madrid en el partido amistoso de pretemporada contra el WSG Tirol . El defensa, que fue presentado como nuevo jugador de nuestro equipo el 15 de julio, formó parte del once inicial y disputó 62 minutos antes del estreno de los de Xabi Alonso en la Liga .",
+    "zh": "阿尔瓦罗·卡雷拉斯在对WSG蒂罗尔的季前热身赛中完成皇马首秀。这位7月15日刚作为新援亮相的后卫进入首发，在哈维·阿隆索球队联赛首战前踢了62分钟。",
+    "words": [
+     {
+      "w": "el defensa",
+      "m": "后卫",
+      "form": [
+       "El defensa"
+      ]
+     },
+     {
+      "w": "el partido",
+      "m": "比赛",
+      "form": [
+       "el partido"
+      ]
+     },
+     {
+      "w": "la liga",
+      "m": "联赛",
+      "form": [
+       "la Liga"
+      ]
+     },
+     {
+      "w": "el es",
+      "m": "他是（ser）",
+      "form": [
+       "el es"
+      ]
+     }
+    ]
+   },
+   {
+    "es": "Al terminar el encuentro, el defensa mostró su alegría: “Es un orgullo volver a vestir esta camiseta. Toca seguir preparándonos para lo que viene. Llevo estos días entrenando con el equipo, me han acogido muy bien. Ahora toca seguir preparándonos a tope, que viene un reto muy bonito por delante”.",
+    "zh": "赛后这位后卫难掩喜悦：『重新穿上这件球衣很自豪。接下来要继续为新赛季做准备。这几天我一直和球队一起训练，大家待我很好。现在要全力以赴，前面有美好的挑战等着我们。』",
+    "words": [
+     {
+      "w": "el encuentro",
+      "m": "比赛；对决",
+      "form": [
+       "el encuentro"
+      ]
+     },
+     {
+      "w": "por delante",
+      "m": "领先",
+      "form": [
+       "por delante"
+      ]
+     },
+     {
+      "w": "el defensa",
+      "m": "后卫",
+      "form": [
+       "el defensa"
+      ]
+     },
+     {
+      "w": "el equipo",
+      "m": "球队",
+      "form": [
+       "el equipo"
+      ]
+     },
+     {
+      "w": "seguir",
+      "m": "继续",
+      "form": [
+       "seguir"
+      ]
+     }
+    ]
+   },
+   {
+    "es": "Balance del partido “Nos da igual que sea amistoso, para nosotros era un partido muy importante. Siempre es importante ganar”.",
+    "zh": "比赛总结 『是不是热身赛我们无所谓，对我们来说这是场重要比赛。赢球总是重要的。』",
+    "words": [
+     {
+      "w": "el partido",
+      "m": "比赛",
+      "form": [
+       "el partido"
+      ]
+     },
+     {
+      "w": "nosotros",
+      "m": "我们",
+      "form": [
+       "nosotros"
+      ]
+     },
+     {
+      "w": "siempre",
+      "m": "总是",
+      "form": [
+       "Siempre"
+      ]
+     },
+     {
+      "w": "ganar",
+      "m": "赢，获胜",
+      "form": [
+       "ganar"
+      ]
+     }
+    ]
+   }
+  ],
+  "quiz": [
+   {
+    "q": "文中「el encuentro」是什么意思？",
+    "options": [
+     "比赛；对决",
+     "他是（ser）",
+     "赢，获胜"
+    ],
+    "answer": 0,
+    "explain": "el encuentro = 比赛；对决"
+   }
+  ],
+  "real": true
+ },
+ {
+  "id": "PG-NS-CO008",
+  "cat": "coach",
+  "level": "B1",
+  "club": "皇马",
+  "title": "阿隆索：世俱杯晋级八强",
+  "source": "皇家马德里官网 · 2025-08-18",
+  "url": "https://www.realmadrid.com/es-ES/noticias/futbol/primer-equipo/ruedas-de-prensa/rueda-de-prensa-xabi-alonso-18-08-2025",
+  "context": "皇马官网：哈维·阿隆索击败尤文图斯后谈世俱杯晋级。",
+  "paras": [
+   {
+    "es": "Xabi Alonso compareció en la sala de prensa de la Ciudad Real Madrid en la previa del partido de estreno en Liga de nuestro equipo ante Osasuna, que se disputará en el Bernabéu (martes, 21:00 h; Orange TV y Dazn): “Todos lo afrontamos expectantes e ilusionados. Con ganas de empezar ya la temporada después del parón. Han sido dos semanas cortas pero intensas y ya queremos pisar el Bernabéu. Para muchos es más cercano a la última vez, para otros ya ha pasado más tiempo, para otros va a ser la primera vez y todo eso ya se va a juntar en las ganas que tiene el equipo, y seguro las ganas que tiene la afición de volver a ver a su equipo en el estadio. Queremos empezar bien contra Osasuna. El primer partido siempre es importante por muchas razones y mañana ya es el día”.",
+    "zh": "哈维·阿隆索面对媒体，分析皇马击败尤文图斯后晋级世俱杯八强：『要用有限的条件做很多事。我们在一起的时间很短，但正在为重要的目标竞争。』",
+    "words": [
+     {
+      "w": "la temporada",
+      "m": "赛季",
+      "form": [
+       "la temporada"
+      ]
+     },
+     {
+      "w": "el estadio",
+      "m": "体育场",
+      "form": [
+       "el estadio"
+      ]
+     },
+     {
+      "w": "el partido",
+      "m": "比赛",
+      "form": [
+       "el partido"
+      ]
+     },
+     {
+      "w": "la aficion",
+      "m": "球迷群体",
+      "form": [
+       "la afición"
+      ]
+     },
+     {
+      "w": "el equipo",
+      "m": "球队",
+      "form": [
+       "el equipo"
+      ]
+     },
+     {
+      "w": "la previa",
+      "m": "赛前前瞻",
+      "form": [
+       "la previa"
+      ]
+     },
+     {
+      "w": "el paron",
+      "m": "间歇期",
+      "form": [
+       "el parón"
+      ]
+     },
+     {
+      "w": "siempre",
+      "m": "总是",
+      "form": [
+       "siempre"
+      ]
+     },
+     {
+      "w": "el es",
+      "m": "他是（ser）",
+      "form": [
+       "el es"
+      ]
+     }
+    ]
+   },
+   {
+    "es": "Mastantuono “La primera vez que hablé con Mastantuono me sorprendió su personalidad. Tenía 17 años por aquel entonces y tenía mucha seguridad. No tenía ningún vértigo de dar el paso de venir al Real Madrid . Desde que ha llegado se nota esa madurez y calidad. Se ve que va a integrarse rápido, tanto en la dinámica del juego como del vestuario”.",
+    "zh": "『稳固和防守纪律至关重要，这是我们一开始就努力灌输的。小伙子们充满渴望和意愿，这很关键。他们想吸收德国来的教练组要求的东西。』",
+    "words": [
+     {
+      "w": "el vestuario",
+      "m": "更衣室",
+      "form": [
+       "el vestuario"
+      ]
+     },
+     {
+      "w": "la dinamica",
+      "m": "节奏、状态",
+      "form": [
+       "la dinámica"
+      ]
+     },
+     {
+      "w": "desde que",
+      "m": "自从",
+      "form": [
+       "Desde que"
+      ]
+     },
+     {
+      "w": "juego",
+      "m": "我踢（jugar）",
+      "form": [
+       "juego"
+      ]
+     }
+    ]
+   },
+   {
+    "es": "¿Se ha alcanzado el nivel esperado? “Vamos dando pasos. Qué nivel es difícil medirlo, no hay un termómetro para saberlo, pero sí que vamos a ir dando pasos. Seguro que todavía nos quedan unos cuantos por dar, pero lo principal y las ideas fundamentales ya las veníamos introduciendo durante el Mundial de Clubes y ahora en estas dos semanas hemos incidido en ellas. A partir de ahí vamos a ir haciendo el recorrido. La sensación es buena\".",
+    "zh": "称赞MVP瓦尔韦德 『他让我轻松很多，因为他是顶级、全面的球员。他几乎什么都做得很好，在场上领导球队，是有球无球时最好的球员之一。我很高兴与他共事。』",
+    "words": [
+     {
+      "w": "dificil",
+      "m": "困难的",
+      "form": [
+       "difícil"
+      ]
+     },
+     {
+      "w": "el es",
+      "m": "他是（ser）",
+      "form": [
+       "el es"
+      ]
+     }
+    ]
+   }
+  ],
+  "quiz": [
+   {
+    "q": "文中「el vestuario」是什么意思？",
+    "options": [
+     "体育场",
+     "球迷群体",
+     "更衣室"
+    ],
+    "answer": 2,
+    "explain": "el vestuario = 更衣室"
+   }
+  ],
+  "real": true
+ },
+ {
+  "id": "PG-NS-CO009",
+  "cat": "coach",
+  "level": "B1",
+  "club": "皇马",
+  "title": "阿隆索：带着确定的结论离开",
+  "source": "皇家马德里官网 · 2025-07-09",
+  "url": "https://www.realmadrid.com/es-ES/noticias/futbol/primer-equipo/ruedas-de-prensa/xabi-alonso-09-07-2025",
+  "context": "皇马官网：哈维·阿隆索世俱杯半决赛负巴黎后发布会。",
+  "paras": [
+   {
+    "es": "Xabi Alonso compareció en la sala de prensa del MetLife Stadium tras el encuentro de semifinales del Mundial de Clubes entre el Real Madrid y el PSG. El técnico dijo: “Era una situación complicada después de los diez primeros minutos. El PSG es un proyecto hecho con tiempo y nosotros estamos empezando. No por querer ser más valiente es mejor. Fueron dos golpes duros y no nos encontrábamos en el campo. Había que templar un poco y la pena fue encajar el tercero antes del descanso. Hoy hemos sufrido a un equipo que está a un buen nivel y nosotros estamos empezando esta nueva etapa. Hay mucho margen. Hoy duele y nuestro nivel no ha sido lo suficientemente bueno. Este partido nos dirá cosas para el futuro para competir a un nivel mejor que el de hoy. Hasta aquí hemos llegado. Nos quedamos en la penúltima estación. Duele”.",
+    "zh": "哈维·阿隆索在MetLife体育场新闻厅出席皇马对巴黎圣日耳曼的世俱杯半决赛赛后发布会。这位教练表示：『开场前十分钟后局面很复杂。巴黎是一个用时间打造的项目，而我们才刚开始。不是想就能立刻做到。』",
+    "words": [
+     {
+      "w": "el encuentro",
+      "m": "比赛；对决",
+      "form": [
+       "el encuentro"
+      ]
+     },
+     {
+      "w": "el descanso",
+      "m": "中场休息",
+      "form": [
+       "el descanso"
+      ]
+     },
+     {
+      "w": "el campo",
+      "m": "球场",
+      "form": [
+       "el campo"
+      ]
+     },
+     {
+      "w": "nosotros",
+      "m": "我们",
+      "form": [
+       "nosotros"
+      ]
+     },
+     {
+      "w": "la pena",
+      "m": "球迷协会",
+      "form": [
+       "la pena"
+      ]
+     }
+    ]
+   },
+   {
+    "es": "“Condiciona empezar con 2-0. Queríamos hacer un partido trabajado y después de eso lo afrontas de otra manera. Más que la distancia entre ambos equipos es el margen que tenemos para mejorar. Es el final de esta temporada y no el inicio de la siguiente. De este periodo del Mundial sacaremos cosas positivas. Nos vamos siendo mejor equipo. Es un punto de partida para comenzar mejor la temporada que viene. Hablo del equipo y no de jugadores. Hoy hemos tenido ciertas carencias y a veces es bueno ver los errores para que sirvan para el futuro. Si repetimos el mismo error una y otra vez no seremos inteligentes”.",
+    "zh": "『0比2开局很不利。我们本想打一场扎实的比赛，之后只能用另一种方式应对。与其说是两队差距，不如说是我们还有很大的提升空间。这是本赛季的结尾，不是下赛季的开始。从世俱杯这段经历我们会收获积极的东西。』",
+    "words": [
+     {
+      "w": "la temporada",
+      "m": "赛季",
+      "form": [
+       "la temporada"
+      ]
+     },
+     {
+      "w": "el equipo",
+      "m": "球队",
+      "form": [
+       "el equipo"
+      ]
+     }
+    ]
+   },
+   {
+    "es": "El futuro “Me voy con certezas. Este campeonato me ha dicho muchas cosas de lo que somos y de lo que tenemos que mejorar. Me voy con una composición de lugar para el año que viene, en el que recuperamos jugadores y habrá cambios. La próxima temporada será diferente, pero me voy con certezas claras. Me quedo con toda la información que me ha dicho este campeonato. Queremos construir un equipo que juegue como una unidad y que estemos todos involucrados”.",
+    "zh": "关于未来 『我带着确定的结论离开。这项赛事告诉了我们很多关于我们是谁、需要改进什么的信息。我带着对明年的清晰构想离开，届时我们会迎回球员，也会有变化。下赛季会不同，但我带着明确的确定性离开。』",
+    "words": [
+     {
+      "w": "voy",
+      "m": "我去（ir）",
+      "form": [
+       "voy"
+      ]
+     }
+    ]
+   },
+   {
+    "es": "Los cambios “Creía que había que esperar porque en la segunda parte hemos cambiado la presión del 4-3-3 al 4-4-2 con Gonzalo en la izquierda. El análisis de las decisiones se mirará y soy autocrítico. Estamos todos juntos y que este final no nos marque demasiado para el principio de la siguiente temporada. Será un reinicio desde 0 no desde el 98 que hemos acabado hoy”.",
+    "zh": "关于调整 『下半场我们把4-3-3的逼抢改成了4-4-2，让冈萨洛打左边。我会复盘这些决定，也会自我批评。我们大家在一起，希望这个结尾不要太影响下赛季的开局。这将是一个新的开始。』",
+    "words": [
+     {
+      "w": "la segunda parte",
+      "m": "下半场",
+      "form": [
+       "la segunda parte"
+      ]
+     }
+    ]
+   }
+  ],
+  "quiz": [
+   {
+    "q": "文中「la pena」是什么意思？",
+    "options": [
+     "中场休息",
+     "比赛；对决",
+     "球迷协会"
+    ],
+    "answer": 2,
+    "explain": "la pena = 球迷协会"
+   }
+  ],
+  "real": true
+ },
+ {
+  "id": "PG-NS-CO010",
+  "cat": "coach",
+  "level": "B1",
+  "club": "皇马",
+  "title": "阿隆索满意对萨尔茨堡的整体表现",
+  "source": "皇家马德里官网 · 2025-06-27",
+  "url": "https://www.realmadrid.com/es-ES/noticias/futbol/primer-equipo/ruedas-de-prensa/xabi-alonso-27-06-2025",
+  "context": "皇马官网：哈维·阿隆索胜萨尔茨堡后发布会，谈体系与维尼修斯。",
+  "paras": [
+   {
+    "es": "Xabi Alonso compareció ante los medios de comunicación en la sala de prensa del Lincoln Financial Field de Filadelfia y analizó la victoria frente al Salzburgo: “Estoy satisfecho con el trabajo colectivo. Hay una jugada en la segunda parte en la que es espectacular el repliegue del equipo tras un córner y es importante el sacrificio de todos. Sin eso es imposible hoy en día”.",
+    "zh": "哈维·阿隆索在费城林肯金融球场新闻厅面对媒体，分析战胜萨尔茨堡：『我对球队整体表现满意。下半场有一次角球后全队的回防非常精彩，这很重要。』",
+    "words": [
+     {
+      "w": "la segunda parte",
+      "m": "下半场",
+      "form": [
+       "la segunda parte"
+      ]
+     },
+     {
+      "w": "la victoria",
+      "m": "胜利",
+      "form": [
+       "la victoria"
+      ]
+     },
+     {
+      "w": "el equipo",
+      "m": "球队",
+      "form": [
+       "el equipo"
+      ]
+     }
+    ]
+   },
+   {
+    "es": "“Queda mucho Mundial y sabemos que ahora nos toca la Juventus en octavos. La Juve es la Juve. Tengo pleno respeto y hay que prepararse bien para ese partido. O continúas o te vas a casa, así que hay que estar listos. Pese a ello, me quedo más contento con el partido de hoy que con la primera parte del encuentro ante el Al Hilal. Aún estamos en fase de comienzo y vamos con cautela. Queda todavía. Estamos comenzando una nueva era y estamos haciendo cambios en medio de una competición exigente. En este tiempo hemos sido claros con respecto a la estrategia, aunque aún hay mucho que mejorar”.",
+    "zh": "『世俱杯还有很多比赛，现在轮到我们在16强对尤文图斯。尤文就是尤文。我非常尊重他们，必须好好准备这场比赛。要么继续前进，要么回家，所以必须做好准备。尽管如此，相比对萨尔茨堡的上半场，我更满意今天的比赛。』",
+    "words": [
+     {
+      "w": "la primera parte",
+      "m": "上半场",
+      "form": [
+       "la primera parte"
+      ]
+     },
+     {
+      "w": "el encuentro",
+      "m": "比赛；对决",
+      "form": [
+       "el encuentro"
+      ]
+     },
+     {
+      "w": "el partido",
+      "m": "比赛",
+      "form": [
+       "el partido"
+      ]
+     },
+     {
+      "w": "tengo",
+      "m": "我有（tener）",
+      "form": [
+       "Tengo"
+      ]
+     }
+    ]
+   },
+   {
+    "es": "El sistema con tres centrales “En mi cabeza siempre ha estado ser flexible con los sistemas. Los jugadores ya tienen bastante inteligencia para saber lo positivo y lo negativo de este sistema. Nos ha dado estabilidad, madurez y control de juego. Te da salida de tres contra dos con Huijsen y Rüdiger abiertos y espacios intermedios con Jude y Arda . Esa flexibilidad me gusta para poder usarla cuando toque”.",
+    "zh": "关于三中卫体系 『在我脑子里一直想着保持体系灵活。球员们足够聪明，知道这个体系的好处和坏处。它给了我们稳定、成熟和对比赛的控制。怀森和吕迪格拉开时，能形成三打二的出球，还有空间……』",
+    "words": [
+     {
+      "w": "me gusta",
+      "m": "我喜欢",
+      "form": [
+       "me gusta"
+      ]
+     },
+     {
+      "w": "siempre",
+      "m": "总是",
+      "form": [
+       "siempre"
+      ]
+     },
+     {
+      "w": "juego",
+      "m": "我踢（jugar）",
+      "form": [
+       "juego"
+      ]
+     }
+    ]
+   },
+   {
+    "es": "Elogios al partido de Vini Jr. “ Vini Jr. ha hecho un gran partido. No solo me quedo con el gol y la asistencia sino también con su trabajo defensivo, saber juntarse, no quedarse descolgado… Eso nos ha permitido jugar muy juntos y en ataque tenía más libertad llegando bien al área y asociándose con Gonzalo , que desgasta a los centrales. Se va con buen feeling . Yo también me voy con ese feeling , pero hay que seguir porque aún queda mucho recorrido\".",
+    "zh": "称赞维尼修斯的表现 『维尼修斯踢了一场很棒的比赛。我不只看进球和助攻，还有他的防守工作、懂得和队友靠拢、不脱离位置……这让我们能紧密地一起比赛，在进攻端他有更多自由，很好地进入禁区并与冈萨洛配合。』",
+    "words": [
+     {
+      "w": "la asistencia",
+      "m": "助攻",
+      "form": [
+       "la asistencia"
+      ]
+     },
+     {
+      "w": "tambien",
+      "m": "也",
+      "form": [
+       "también"
+      ]
+     },
+     {
+      "w": "el gol",
+      "m": "进球；球门",
+      "form": [
+       "el gol"
+      ]
+     },
+     {
+      "w": "seguir",
+      "m": "继续",
+      "form": [
+       "seguir"
+      ]
+     },
+     {
+      "w": "voy",
+      "m": "我去（ir）",
+      "form": [
+       "voy"
+      ]
+     }
+    ]
+   }
+  ],
+  "quiz": [
+   {
+    "q": "文中「me gusta」是什么意思？",
+    "options": [
+     "上半场",
+     "我喜欢",
+     "下半场"
+    ],
+    "answer": 1,
+    "explain": "me gusta = 我喜欢"
+   }
+  ],
+  "real": true
+ },
+ {
+  "id": "PG-NS-TR016",
+  "cat": "transfer",
+  "level": "B1",
+  "club": "皇马",
+  "title": "怀森亮相皇马",
+  "source": "皇家马德里官网 · 2025-06-10",
+  "url": "https://www.realmadrid.com/es-ES/noticias/futbol/primer-equipo/actualidad/huijsen-presentado-como-nuevo-jugador-del-real-madrid-10-06-2025",
+  "context": "皇马官网刊载弗洛伦蒂诺在怀森亮相仪式上的致辞。",
+  "paras": [
+   {
+    "es": "Discurso íntegro de Florentino Pérez en el acto de presentación de Dean Huijsen",
+    "zh": "弗洛伦蒂诺·佩雷斯在迪恩·怀森亮相仪式上的致辞全文。",
+    "words": []
+   },
+   {
+    "es": "Dean Huijsen fue presentado como nuevo jugador del Real Madrid . El acto tuvo lugar en la Ciudad Real Madrid y arrancó con la proyección de un vídeo con la trayectoria del joven futbolista. A continuación, el presidente Florentino Pérez tomó la palabra: \"Hoy vuelve a ser un día de especial ilusión para el madridismo, cuando estamos ya cerca de emprender rumbo a Estados Unidos para disputar nuestro próximo gran reto: el Mundial de Clubes de FIFA\".",
+    "zh": "迪恩·怀森作为皇马新援亮相。仪式在皇马城举行，以播放这位年轻球员成长历程的视频开场。随后主席弗洛伦蒂诺发言：『今天又是一个充满特别期待的日子。』",
+    "words": []
+   },
+   {
+    "es": "\"Tenemos un gran equipo con jugadores que han marcado una época y que nos han permitido vivir momentos que ya forman parte de la historia de nuestro club y de la historia del fútbol. Y queremos seguir construyendo juntos este camino que heredamos de las grandes figuras del Real Madrid a lo largo de nuestra historia, con grandes talentos y con jugadores excepcionales que nos ayuden a seguir engrandeciendo la leyenda del club más querido, admirado y laureado del mundo. Por eso hoy los madridistas estamos muy felices. Porque llega a nuestro club uno de esos grandes jugadores que irrumpen en el mundo del fútbol con la fuerza necesaria para ilusionarnos durante muchos años. Hoy damos la bienvenida al Real Madrid a Dean Huijsen \".",
+    "zh": "『我们拥有一支伟大的球队，球员们开创了一个时代，让我们见证了已载入俱乐部和足球史册的时刻。我们要继续共同书写这条从皇马历代巨星手中继承的道路。』",
+    "words": [
+     {
+      "w": "los madridistas",
+      "m": "皇马球迷",
+      "form": [
+       "los madridistas"
+      ]
+     },
+     {
+      "w": "un gran equipo",
+      "m": "一支伟大的球队",
+      "form": [
+       "un gran equipo"
+      ]
+     },
+     {
+      "w": "la leyenda",
+      "m": "传奇",
+      "form": [
+       "la leyenda"
+      ]
+     },
+     {
+      "w": "seguir",
+      "m": "继续",
+      "form": [
+       "seguir"
+      ]
+     }
+    ]
+   }
+  ],
+  "quiz": [
+   {
+    "q": "文中「un gran equipo」是什么意思？",
+    "options": [
+     "皇马球迷",
+     "一支伟大的球队",
+     "表示惊讶的语气"
+    ],
+    "answer": 1,
+    "explain": "un gran equipo = 一支伟大的球队"
+   }
+  ],
+  "real": true
+ },
+ {
+  "id": "PG-NS-TR017",
+  "cat": "transfer",
+  "level": "B1",
+  "club": "皇马",
+  "title": "姆巴佩加盟特辑",
+  "source": "皇家马德里官网 · 2024-07-25",
+  "url": "https://www.realmadrid.com/es-ES/noticias/futbol/primer-equipo/especiales/especial-fichaje-de-mbappe-25-07-2024",
+  "context": "皇马官网回顾姆巴佩2024年7月16日亮相伯纳乌的历史性一天。",
+  "paras": [
+   {
+    "es": "El 16 de julio de 2024, Kylian Mbappé comenzó su historia como jugador del Real Madrid. El delantero francés fue presentado como madridista en un Santiago Bernabéu que se llenó para recibirle. El presidente Florentino Pérez ; el presidente de honor del Real Madrid, José Martínez Pirri; y Zidane fueron los encargados de darle la bienvenida en el escenario ubicado sobre el césped del estadio y presidido por las 15 Copas de Europa.",
+    "zh": "2024年7月16日，基利安·姆巴佩开启了他作为皇马球员的历史。这位法国前锋在座无虚席的圣地亚哥伯纳乌球场亮相，主席弗洛伦蒂诺、名誉主席皮里尔和齐达内等出席。",
+    "words": [
+     {
+      "w": "el delantero",
+      "m": "前锋",
+      "form": [
+       "El delantero"
+      ]
+     },
+     {
+      "w": "el estadio",
+      "m": "体育场",
+      "form": [
+       "el estadio"
+      ]
+     },
+     {
+      "w": "madridista",
+      "m": "皇马球迷",
+      "form": [
+       "madridista"
+      ]
+     },
+     {
+      "w": "el cesped",
+      "m": "草坪",
+      "form": [
+       "el césped"
+      ]
+     },
+     {
+      "w": "el es",
+      "m": "他是（ser）",
+      "form": [
+       "el es"
+      ]
+     }
+    ]
+   },
+   {
+    "es": "Florentino Pérez presentó así a Mbappé ante la afición: \"Ha llegado el momento de dar la bienvenida a un jugador excepcional que viene para ayudarnos a seguir ganando. Un jugador que hoy cumple el sueño de su vida”. El francés también se dirigió al madridismo: “Tengo el sueño de estar a la altura de este club, el más grande de la historia\".",
+    "zh": "弗洛伦蒂诺这样向球迷介绍姆巴佩：『是时候欢迎一位非凡的球员了，他来帮助我们继续赢下去。一位今天实现了人生梦想的球员。』法国人也向皇马球迷说：『我的梦想是配得上这份期待。』",
+    "words": [
+     {
+      "w": "estar a la altura de",
+      "m": "配得上、达到……水平",
+      "form": [
+       "estar a la altura de"
+      ]
+     },
+     {
+      "w": "excepcional",
+      "m": "出众的、例外的",
+      "form": [
+       "excepcional"
+      ]
+     },
+     {
+      "w": "la aficion",
+      "m": "球迷群体",
+      "form": [
+       "la afición"
+      ]
+     },
+     {
+      "w": "tambien",
+      "m": "也",
+      "form": [
+       "también"
+      ]
+     },
+     {
+      "w": "seguir",
+      "m": "继续",
+      "form": [
+       "seguir"
+      ]
+     },
+     {
+      "w": "tengo",
+      "m": "我有（tener）",
+      "form": [
+       "Tengo"
+      ]
+     }
+    ]
+   },
+   {
+    "es": "Antes del acto de presentación, Mbappé comenzó el día superando el reconocimiento médico en el Hospital Universitario Sanitas La Moraleja. Después, se dirigió a la Ciudad Real Madrid , donde firmó su contrato por el que queda vinculado al club durante las próximas cinco temporadas. A continuación, conoció a Ancelotti y a varios de sus compañeros de equipo antes de poner rumbo al Santiago Bernabéu .",
+    "zh": "在亮相仪式前，姆巴佩先在圣拉斯莫拉莱哈大学医院通过体检，随后前往皇马城签下未来五个赛季的合同。",
+    "words": []
+   }
+  ],
+  "quiz": [
+   {
+    "q": "文中「estar a la altura de」是什么意思？",
+    "options": [
+     "体育场",
+     "皇马球迷",
+     "配得上、达到……水平"
+    ],
+    "answer": 2,
+    "explain": "estar a la altura de = 配得上、达到……水平"
+   }
+  ],
+  "real": true
+ },
+ {
+  "id": "PG-NS-TR018",
+  "cat": "transfer",
+  "level": "B1",
+  "club": "皇马",
+  "title": "姆巴佩亮相伯纳乌",
+  "source": "皇家马德里官网 · 2024-07-16",
+  "url": "https://www.realmadrid.com/es-ES/noticias/futbol/primer-equipo/actualidad/mbappe-presentado-como-nuevo-jugador-del-real-madrid-16-07-2024",
+  "context": "皇马官网报道八万球迷见证姆巴佩亮相，刊载两人致辞全文。",
+  "paras": [
+   {
+    "es": "Discurso íntegro de Florentino Pérez en la presentación de Kylian Mbappé",
+    "zh": "弗洛伦蒂诺·佩雷斯在姆巴佩亮相仪式上的致辞全文。",
+    "words": []
+   },
+   {
+    "es": "Discurso íntegro de Kylian Mbappé en su presentación como jugador del Real Madrid",
+    "zh": "基利安·姆巴佩在圣地亚哥伯纳乌球场受到空前热烈的的欢迎。超过8万名球迷为这位前锋的皇马新援亮相欢呼。视频展示了俱乐部15座欧冠奖杯和他的精彩进球。",
+    "words": []
+   },
+   {
+    "es": "Kylian Mbappé vivió un recibimiento espectacular en el estadio Santiago Bernabéu . Más de 80.000 aficionados aclamaron al delantero en su puesta de largo como nuevo jugador madridista. Un vídeo con imágenes de las 15 Copas de Europa logradas por el club y otro con las mejores jugadas y goles del internacional francés sirvieron de introducción en el acto de presentación, al que además de Florentino Pérez asistieron miembros de la Junta Directiva; el presidente de honor del Real Madrid, José Martínez Pirri ; el director de Relaciones Institucionales, Emilio Butragueño ; y leyendas de nuestro club como Santamaría, Zidane, Raúl, Solari y Arbeloa , entre otros.",
+    "zh": "基利安·姆巴佩在加盟皇马仪式上的致辞全文。",
+    "words": [
+     {
+      "w": "el internacional",
+      "m": "国脚、国家队球员",
+      "form": [
+       "el internacional"
+      ]
+     },
+     {
+      "w": "el estadio",
+      "m": "体育场",
+      "form": [
+       "el estadio"
+      ]
+     },
+     {
+      "w": "madridista",
+      "m": "皇马球迷",
+      "form": [
+       "madridista"
+      ]
+     },
+     {
+      "w": "el es",
+      "m": "他是（ser）",
+      "form": [
+       "el es"
+      ]
+     }
+    ]
+   }
+  ],
+  "quiz": [
+   {
+    "q": "文中「madridista」是什么意思？",
+    "options": [
+     "体育场",
+     "国脚、国家队球员",
+     "皇马球迷"
+    ],
+    "answer": 2,
+    "explain": "madridista = 皇马球迷"
+   }
+  ],
+  "real": true
+ },
+ {
+  "id": "PG-NS-TR019",
+  "cat": "transfer",
+  "level": "B1",
+  "club": "皇马",
+  "title": "埃娃·纳瓦罗加盟皇马女足",
+  "source": "皇家马德里官网 · 2024-07-06",
+  "url": "https://www.realmadrid.com/es-ES/noticias/futbol/primer-equipo-femenino/actualidad/eva-navarro-quinto-fichaje-del-real-madrid-2024-25-06-07-2024",
+  "context": "皇马官网：西班牙前锋埃娃·纳瓦罗从马竞加盟，成为2024/25第五引援。",
+  "paras": [
+   {
+    "es": "Eva Navarro es nueva jugadora del Real Madrid . La delantera española, de 23 años, llega procedente del Atlético de Madrid, donde ha jugado las dos últimas temporadas. Antes defendió los colores del Levante, club en el que debutó como profesional en 2018.",
+    "zh": "埃娃·纳瓦罗成为皇马新球员。这位23岁的西班牙前锋来自马德里竞技，过去两个赛季效力于此。此前她代表莱万特征战，2018年在那里完成职业首秀。",
+    "words": []
+   },
+   {
+    "es": "Es internacional con España desde 2019 y fue campeona del mundo con la selección en 2023, además de campeona de Europa y del mundo con España sub-17. Su palmarés se completa con una Copa de la Reina.",
+    "zh": "她自2019年起是西班牙国脚，2023年随国家队夺得世界冠军，还随西班牙U17夺得欧洲和世界冠军。她的荣誉还包括一座女王杯。",
+    "words": [
+     {
+      "w": "la seleccion",
+      "m": "国家队",
+      "form": [
+       "la selección"
+      ]
+     }
+    ]
+   }
+  ],
+  "quiz": [
+   {
+    "q": "文中「la seleccion」是什么意思？",
+    "options": [
+     "表示惊讶的语气",
+     "表示惊讶的语气",
+     "国家队"
+    ],
+    "answer": 2,
+    "explain": "la seleccion = 国家队"
+   }
+  ],
+  "real": true
+ },
+ {
+  "id": "PG-NS-TR020",
+  "cat": "transfer",
+  "level": "B1",
+  "club": "皇马",
+  "title": "姆巴佩成为皇马新援",
+  "source": "皇家马德里官网 · 2024-06-03",
+  "url": "https://www.realmadrid.com/es-ES/noticias/futbol/primer-equipo/actualidad/mbappe-nuevo-jugador-del-real-madrid-03-06-2024",
+  "context": "皇马官网官方公告：25岁法国巨星姆巴佩加盟欧洲冠军。",
+  "paras": [
+   {
+    "es": "Kylian Mbappé (París, Francia; 20/12/1998) es nuevo jugador del Real Madrid. Llega al campeón de Europa una estrella mundial, que a sus 25 años acaba de firmar su temporada más goleadora con el París Saint-Germain (44 tantos), ha sido pichichi de la Liga francesa por sexta edición consecutiva (27 goles) y de la Champions League (8).",
+    "zh": "基利安·姆巴佩（法国巴黎出生，1998年12月20日）成为皇马新援。一位世界巨星加盟欧洲冠军，25岁的他刚在巴黎圣日耳曼打进44球，创下个人最进球赛季，并连续第六次荣膺法甲最佳射手。",
+    "words": [
+     {
+      "w": "la champions league",
+      "m": "欧冠联赛",
+      "form": [
+       "la Champions League"
+      ]
+     },
+     {
+      "w": "la liga",
+      "m": "联赛",
+      "form": [
+       "la Liga"
+      ]
+     },
+     {
+      "w": "firmar",
+      "m": "签约",
+      "form": [
+       "firmar"
+      ]
+     }
+    ]
+   },
+   {
+    "es": "Nuestro equipo se refuerza con un delantero espectacular, capitán de la selección francesa, con la que se proclamó campeón del mundo en 2018 y de la Liga de Naciones en 2021, en la que marcó el gol de la victoria. En el Mundial de Catar 2022, Mbappé fue Bota de Oro con 8 tantos y, tras su hat-trick en la final, se convirtió en el máximo goleador de la historia en finales mundialistas (4).",
+    "zh": "球队引进一位出色的前锋、法国国家队队长，他随队夺得2018年世界杯冠军和2021年欧国联冠军（决赛打入制胜球）。2022年卡塔尔世界杯，姆巴佩以8球获得金靴，并在决赛上演帽子戏法。",
+    "words": [
+     {
+      "w": "la seleccion",
+      "m": "国家队",
+      "form": [
+       "la selección"
+      ]
+     },
+     {
+      "w": "la victoria",
+      "m": "胜利",
+      "form": [
+       "la victoria"
+      ]
+     },
+     {
+      "w": "la final",
+      "m": "决赛",
+      "form": [
+       "la final"
+      ]
+     },
+     {
+      "w": "la liga",
+      "m": "联赛",
+      "form": [
+       "la Liga"
+      ]
+     },
+     {
+      "w": "el gol",
+      "m": "进球；球门",
+      "form": [
+       "el gol"
+      ]
+     }
+    ]
+   },
+   {
+    "es": "Máximo goleador histórico del París Saint-Germain con 256 tantos, Mbappé ha ganado esta temporada Liga, Copa y Supercopa de Francia. En siete años en el club galo, ha conquistado 17 títulos: 6 Ligas, 4 Copas de Francia, 5 Supercopas de Francia y 2 Copas de la Liga.",
+    "zh": "作为巴黎圣日耳曼队史最佳射手（256球），姆巴佩本赛季随队夺得法甲、法国杯和法国超级杯。在法国豪门七年，他赢得17座冠军：6座联赛、4座法国杯、5座法国超级杯和2座联赛杯。",
+    "words": [
+     {
+      "w": "historico",
+      "m": "历史性的",
+      "form": [
+       "histórico"
+      ]
+     },
+     {
+      "w": "la liga",
+      "m": "联赛",
+      "form": [
+       "la Liga"
+      ]
+     }
+    ]
+   }
+  ],
+  "quiz": [
+   {
+    "q": "文中「el gol」是什么意思？",
+    "options": [
+     "欧冠联赛",
+     "进球；球门",
+     "国家队"
+    ],
+    "answer": 1,
+    "explain": "el gol = 进球；球门"
+   }
+  ],
+  "real": true
+ },
+ {
+  "id": "PG-NS-TR021",
+  "cat": "transfer",
+  "level": "B1",
+  "club": "皇马",
+  "title": "凯帕亮相皇马",
+  "source": "皇家马德里官网",
+  "url": "https://www.realmadrid.com/es-ES/noticias/futbol/primer-equipo/actualidad/kepa-presentado-como-nuevo-jugador-del-real-madrid",
+  "context": "皇马官网：门将凯帕·阿里萨巴拉加作为新援亮相，并祝愿受伤队友早日康复。",
+  "paras": [
+   {
+    "es": "Kepa Arrizabalaga fue presentado como nuevo jugador del Real Madrid . El acto tuvo lugar en la Ciudad Real Madrid y arrancó con la proyección de un vídeo con las mejores imágenes del portero. A continuación, el presidente Florentino Pérez tomó la palabra para dar la bienvenida al guardameta, pero antes envió un mensaje de cariño y apoyo a Courtois , Militão y Arda Güler : \"Querido Thibaut Courtois, querido Éder Militão: desde aquí os quiero transmitir todas nuestras fuerzas y nuestro cariño. También quiero enviar un mensaje especial de fuerza y afecto a nuestro joven Arda Güler, al que deseamos todo lo mejor tras la operación. Le estamos esperando y sé que muy pronto va a volver con nosotros\". A continuación, el presidente del Real Madrid declaró: \"Querido Kepa , bienvenido a tu nueva casa. Sabemos muy bien lo que significa este momento para ti y todo lo que has luchado para poder defend",
+    "zh": "凯帕·阿里萨巴拉加作为皇马新援亮相。仪式在皇马城举行，以播放这位门将精彩画面的视频开场。随后主席弗洛伦蒂诺发言欢迎这位门将。",
+    "words": [
+     {
+      "w": "el portero",
+      "m": "守门员",
+      "form": [
+       "el portero"
+      ]
+     },
+     {
+      "w": "nosotros",
+      "m": "我们",
+      "form": [
+       "nosotros"
+      ]
+     },
+     {
+      "w": "tambien",
+      "m": "也",
+      "form": [
+       "También"
+      ]
+     },
+     {
+      "w": "quiero",
+      "m": "我想要（querer）",
+      "form": [
+       "quiero"
+      ]
+     }
+    ]
+   },
+   {
+    "es": "\"Nos sentimos muy felices de contar contigo porque eres uno de los mejores porteros del mundo y porque queremos seguir agrandando uno de los ciclos de mayor éxito de toda nuestra historia\". Esfuerzo \"Eres además uno de los grandes porteros del fútbol español. Este puede ser uno de los momentos más importantes de toda tu carrera profesional y esperamos que también de tu vida. Te han traído hasta aquí tu trabajo, tu talento, tu sacrificio, el apoyo incansable de tu familia y, por supuesto, el deseo de ser parte del mejor club del mundo\". La magia del Real Madrid \"A partir de ahora sentirás la emoción de jugar en el estadio Santiago Bernabéu , donde comprenderás su magia y donde vivirás la pasión del fútbol como un madridista más, arropado por una afición que es única y que lo da todo por el Real Madrid . No lo dudes, nuestros seguidores te ayudarán a afrontar este desafío que forma parte d",
+    "zh": "『我们非常高兴拥有你，因为你是世界上最好的门将之一，因为我们想继续扩大我们历史上最成功的周期之一。』努力 『你也是西班牙足球最伟大的门将之一。这可能是你人生中最重要的时刻之一。』",
+    "words": [
+     {
+      "w": "el estadio",
+      "m": "体育场",
+      "form": [
+       "el estadio"
+      ]
+     },
+     {
+      "w": "madridista",
+      "m": "皇马球迷",
+      "form": [
+       "madridista"
+      ]
+     },
+     {
+      "w": "tambien",
+      "m": "也",
+      "form": [
+       "también"
+      ]
+     },
+     {
+      "w": "seguir",
+      "m": "继续",
+      "form": [
+       "seguir"
+      ]
+     },
+     {
+      "w": "el es",
+      "m": "他是（ser）",
+      "form": [
+       "el es"
+      ]
+     }
+    ]
+   },
+   {
+    "es": "Kepa: \"Estoy muy orgulloso de formar parte del Real Madrid\" “Quiero enviar un mensaje de ánimo a Thibaut, Éder y Arda y les deseo una pronta recuperación porque las lesiones son lo más duro de nuestra carrera. Hoy es uno de los días más importantes y especiales de mi carrera deportiva y de mi vida. Estoy muy orgulloso de formar parte del Real Madrid . Trabajo, compromiso y esfuerzo no van a faltar por mi parte con esta camiseta en los entrenamientos y en los partidos. Espero que podamos aumentar el palmarés del Madrid y hacer aún más grande su leyenda. ¡Hala Madrid!”. Antes del acto de presentación, Kepa Arrizabalaga rubricó en la sala de juntas de la Ciudad Real Madrid su nuevo contrato acompañado por el presidente Florentino Pérez . Tras la firma, recibió un reloj, una réplica del Santiago Bernabéu y una camiseta con su nombre y el dorsal número 25.",
+    "zh": "凯帕：『能成为皇马的一员我非常自豪。』『我想向蒂博、埃德尔和阿尔达传递鼓励的信息，祝愿他们早日康复，因为伤病是我们职业生涯中最艰难的事。今天是我运动生涯和人生中最重要、最特别的日子之一。』",
+    "words": [
+     {
+      "w": "formar parte de",
+      "m": "成为……的一员",
+      "form": [
+       "formar parte de"
+      ]
+     },
+     {
+      "w": "hala madrid",
+      "m": "皇马助威口号",
+      "form": [
+       "Hala Madrid"
+      ]
+     },
+     {
+      "w": "quiero",
+      "m": "我想要（querer）",
+      "form": [
+       "Quiero"
+      ]
+     }
+    ]
+   }
+  ],
+  "quiz": [
+   {
+    "q": "文中「el es」是什么意思？",
+    "options": [
+     "我想要（querer）",
+     "守门员",
+     "他是（ser）"
+    ],
+    "answer": 2,
+    "explain": "el es = 他是（ser）"
+   }
+  ],
+  "real": true
+ },
+ {
+  "id": "PG-NS-AC015",
+  "cat": "academy",
+  "level": "B1",
+  "club": "皇马",
+  "title": "卡斯蒂亚备战第三场热身赛",
+  "source": "皇家马德里官网 · 2025-08-06",
+  "url": "https://www.realmadrid.com/es-ES/noticias/futbol/cantera-masculina/entrenamientos/el-castilla-prepara-el-tercer-amistoso-de-la-pretemporada-06-08-2025",
+  "context": "皇马官网：卡斯蒂亚备战对安道尔的季前热身。",
+  "paras": [
+   {
+    "es": "El Castilla se ejercitó en Ciudad Real Madrid y ya prepara su tercer amistoso de la pretemporada, que tendrá lugar este viernes en el Alfredo Di Stéfano contra el Andorra (10:15 h; Realmadrid TV), equipo recientemente ascendido a la Segunda División.",
+    "zh": "卡斯蒂亚在皇马城训练，备战本周五在阿尔弗雷多·迪·斯蒂法诺球场对安道尔的第三场季前热身（10:15，皇马TV）。安道尔是刚升入西乙的球队。前两场阿贝洛亚的球队击败马贝拉（0-4）和费罗尔竞技（2-1）。接下来的对手是瓦伦西亚梅斯塔利亚、伊维萨和阿尔科孔。",
+    "words": [
+     {
+      "w": "di stefano",
+      "m": "迪斯蒂法诺",
+      "form": [
+       "Di Stéfano"
+      ]
+     }
+    ]
+   }
+  ],
+  "quiz": [
+   {
+    "q": "文中「di stefano」是什么意思？",
+    "options": [
+     "表示惊讶的语气",
+     "表示惊讶的语气",
+     "迪斯蒂法诺"
+    ],
+    "answer": 2,
+    "explain": "di stefano = 迪斯蒂法诺"
+   }
+  ],
+  "real": true
+ },
+ {
+  "id": "PG-NS-AC016",
+  "cat": "academy",
+  "level": "B1",
+  "club": "皇马",
+  "title": "卡斯蒂亚1-1战平安道尔",
+  "source": "皇家马德里官网 · 2025-08-08",
+  "url": "https://www.realmadrid.com/es-ES/noticias/futbol/cantera-masculina/cronicas/castilla-andorra-cronica-08-08-2025",
+  "context": "皇马官网战报：卡斯蒂亚季前第三场对西乙安道尔战平。",
+  "paras": [
+   {
+    "es": "El Real Madrid Castilla no pudo conseguir la victoria en su tercer duelo de la pretemporada. El conjunto de Arbeloa tenía por delante un exigente enfrentamiento en el Di Stéfano ante el Andorra, equipo de Segunda división. Los visitantes se adelantaron en la primera parte pero Rachad marcó el empate para los nuestros en el 70’, su cuarto gol en tres partidos. El partido se decidió en los últimos instantes con dos tantos del Andorra.",
+    "zh": "皇马卡斯蒂亚在季前第三场未能取胜。阿贝洛亚的球队在迪·斯蒂法诺球场面对西乙球队安道尔。客队上半场领先，但卡斯蒂亚后来扳平。",
+    "words": [
+     {
+      "w": "la primera parte",
+      "m": "上半场",
+      "form": [
+       "la primera parte"
+      ]
+     },
+     {
+      "w": "por delante",
+      "m": "领先",
+      "form": [
+       "por delante"
+      ]
+     },
+     {
+      "w": "la victoria",
+      "m": "胜利",
+      "form": [
+       "la victoria"
+      ]
+     },
+     {
+      "w": "el partido",
+      "m": "比赛",
+      "form": [
+       "El partido"
+      ]
+     },
+     {
+      "w": "di stefano",
+      "m": "迪斯蒂法诺",
+      "form": [
+       "Di Stéfano"
+      ]
+     },
+     {
+      "w": "conseguir",
+      "m": "取得、获得",
+      "form": [
+       "conseguir"
+      ]
+     }
+    ]
+   },
+   {
+    "es": "Comenzaron atacando los visitantes en unos primeros minutos con protagonismo para Fran González , que realizó varias intervenciones clave para mantener su portería a cero. Sin embargo, en el 20’, De León abrió el marcador con un ajustado disparo desde dentro del área. Con el paso de los minutos, el Castilla fue tomando protagonismo. Bruno pudo firmar el empate con un disparo desde la frontal del área que fue desviado por Yaakobishvili. Nuestro equipo mantuvo el control del balón hasta el descanso, pero no logró igualar el marcador.",
+    "zh": "开场客队进攻，弗兰·冈萨雷斯多次关键扑救力保球门不失。但第20分钟德莱昂禁区内抽射破门。之后……",
+    "words": [
+     {
+      "w": "la frontal del area",
+      "m": "禁区前沿",
+      "form": [
+       "la frontal del área"
+      ]
+     },
+     {
+      "w": "el descanso",
+      "m": "中场休息",
+      "form": [
+       "el descanso"
+      ]
+     },
+     {
+      "w": "el marcador",
+      "m": "记分牌",
+      "form": [
+       "el marcador"
+      ]
+     },
+     {
+      "w": "el balon",
+      "m": "足球（球）",
+      "form": [
+       "el balón"
+      ]
+     },
+     {
+      "w": "mantener",
+      "m": "保持",
+      "form": [
+       "mantener"
+      ]
+     },
+     {
+      "w": "el area",
+      "m": "禁区",
+      "form": [
+       "el área"
+      ]
+     },
+     {
+      "w": "firmar",
+      "m": "签约",
+      "form": [
+       "firmar"
+      ]
+     }
+    ]
+   },
+   {
+    "es": "Ambos conjuntos buscaron el gol tras la reanudación. En el 49’, un remate de Loren Zúñiga se fue ligeramente desviado y, dos minutos después, Fran González paró un penalti señalado a favor del Andorra. El dominio siguió alternándose y, en el 70’, el Castilla consiguió el empate. Tras una recuperación en campo rival, Loren Zúñiga estrelló el balón en el palo y Rachad recogió el rechazo dentro del área para hacer el 1-1. A pesar del buen nivel del Castilla, que tuvo el segundo gol en el 84' con un disparo de G. Castrelo, el partido se decantó a favor del Andorra con los tantos de Doménech (87’) y de Alonso (89’).",
+    "zh": "下半场双方寻找进球。第49分钟洛伦·苏尼加射门稍偏，两分钟后弗兰·冈萨雷斯扑出安道尔的点球。双方交替掌控，第70分钟卡斯蒂亚扳平。",
+    "words": [
+     {
+      "w": "el partido",
+      "m": "比赛",
+      "form": [
+       "el partido"
+      ]
+     },
+     {
+      "w": "el rechazo",
+      "m": "反弹球",
+      "form": [
+       "el rechazo"
+      ]
+     },
+     {
+      "w": "el dominio",
+      "m": "掌控、主导",
+      "form": [
+       "El dominio"
+      ]
+     },
+     {
+      "w": "a pesar de",
+      "m": "尽管",
+      "form": [
+       "A pesar de"
+      ]
+     },
+     {
+      "w": "un penalti",
+      "m": "点球",
+      "form": [
+       "un penalti"
+      ]
+     },
+     {
+      "w": "el balon",
+      "m": "足球（球）",
+      "form": [
+       "el balón"
+      ]
+     },
+     {
+      "w": "el area",
+      "m": "禁区",
+      "form": [
+       "el área"
+      ]
+     },
+     {
+      "w": "el palo",
+      "m": "门柱",
+      "form": [
+       "el palo"
+      ]
+     },
+     {
+      "w": "el gol",
+      "m": "进球；球门",
+      "form": [
+       "el gol"
+      ]
+     }
+    ]
+   }
+  ],
+  "quiz": [
+   {
+    "q": "文中「el marcador」是什么意思？",
+    "options": [
+     "记分牌",
+     "迪斯蒂法诺",
+     "上半场"
+    ],
+    "answer": 0,
+    "explain": "el marcador = 记分牌"
+   }
+  ],
+  "real": true
+ },
+ {
+  "id": "PG-NS-AC017",
+  "cat": "academy",
+  "level": "B1",
+  "club": "皇马",
+  "title": "卡斯蒂亚夺路易斯·德卡洛斯纪念杯",
+  "source": "皇家马德里官网 · 2025-08-02",
+  "url": "https://www.realmadrid.com/es-ES/noticias/futbol/cantera-masculina/cronicas/cronica-racing-de-ferrol-castilla-02-08-2025",
+  "context": "皇马官网战报：卡斯蒂亚击败费罗尔竞技，夺得纪念杯。",
+  "paras": [
+   {
+    "es": "El Real Madrid Castilla conquistó el Memorial Luis de Carlos tras derrotar al Racing de Ferrol en el estadio Cantarrana Kiko Rey. El triunfo se fraguó en una gran primera mitad del equipo que entrena Arbeloa , que se puso 2-0 en apenas 18 minutos con los tantos de Yáñez y Rachad . Este último firmó su tercer gol en los dos partidos disputados en esta pretemporada.",
+    "zh": "皇马卡斯蒂亚在坎塔拉纳·基科·雷伊球场击败费罗尔竞技，夺得路易斯·德卡洛斯纪念杯。阿贝洛亚的球队上半场表现出色，18分钟内由亚涅斯和拉查德连入两球取得2-0领先。",
+    "words": [
+     {
+      "w": "el estadio",
+      "m": "体育场",
+      "form": [
+       "el estadio"
+      ]
+     },
+     {
+      "w": "el triunfo",
+      "m": "胜利",
+      "form": [
+       "El triunfo"
+      ]
+     },
+     {
+      "w": "el equipo",
+      "m": "球队",
+      "form": [
+       "el equipo"
+      ]
+     },
+     {
+      "w": "el es",
+      "m": "他是（ser）",
+      "form": [
+       "el es"
+      ]
+     }
+    ]
+   },
+   {
+    "es": "El Memorial Luis de Carlos se inició con un bonito homenaje a Kiko Rey , que jugó tanto en el Racing de Ferrol como en el Real Madrid C . El exfutbolista, que padece ELA, realizó el saque de honor y desde hoy pondrá también nombre a este estadio, que pasa a denominarse Cantarrana Kiko Rey. Y nada más comenzar el encuentro marcó nuestro filial. Recuperó Rachad el esférico a los tres minutos presionando en el área rival y, cuando parecía que iba a definir ante Parera, asistió para que Yáñez marcara a placer. Tercer gol de Rachad El conjunto entrenado por Arbeloa estaba siendo muy superior y a los 18 minutos volvió a plasmarlo en el marcador. Gran pase entre líneas de Bruno y aún mejor definición de Rachad , que superó a Parera en el mano a mano picando el esférico por encima del cuerpo del portero rival. Los minutos transcurrían y, mediada la primera mitad, nuestros jugadores pidieron pena",
+    "zh": "纪念杯以向基科·雷伊的致敬开场，他曾效力费罗尔竞技和皇马C队。这位患有渐冻症的前球员在开球仪式上开球，从今天起球场也以他的名字命名。",
+    "words": [
+     {
+      "w": "el encuentro",
+      "m": "比赛；对决",
+      "form": [
+       "el encuentro"
+      ]
+     },
+     {
+      "w": "el marcador",
+      "m": "记分牌",
+      "form": [
+       "el marcador"
+      ]
+     },
+     {
+      "w": "mano a mano",
+      "m": "单刀（一对一）",
+      "form": [
+       "mano a mano"
+      ]
+     },
+     {
+      "w": "el portero",
+      "m": "守门员",
+      "form": [
+       "el portero"
+      ]
+     },
+     {
+      "w": "el area",
+      "m": "禁区",
+      "form": [
+       "el área"
+      ]
+     },
+     {
+      "w": "tambien",
+      "m": "也",
+      "form": [
+       "también"
+      ]
+     },
+     {
+      "w": "el es",
+      "m": "他是（ser）",
+      "form": [
+       "el es"
+      ]
+     }
+    ]
+   }
+  ],
+  "quiz": [
+   {
+    "q": "文中「el marcador」是什么意思？",
+    "options": [
+     "记分牌",
+     "他是（ser）",
+     "体育场"
+    ],
+    "answer": 0,
+    "explain": "el marcador = 记分牌"
+   }
+  ],
+  "real": true
+ },
+ {
+  "id": "PG-NS-AC018",
+  "cat": "academy",
+  "level": "B1",
+  "club": "皇马",
+  "title": "青年队开启季前备战",
+  "source": "皇家马德里官网 · 2025-07-30",
+  "url": "https://www.realmadrid.com/es-ES/noticias/futbol/cantera-masculina/actualidad/el-juvenil-a-inicio-la-pretemporada-30-07-2025",
+  "context": "皇马官网：皇马青训三支青年队开始季前训练。",
+  "paras": [
+   {
+    "es": "Vuelta al trabajo para los tres equipos juveniles de la cantera del Real Madrid. Manu Fernández recibió a todos los jugadores y cuerpos técnicos para desearles suerte en la campaña 2025/26 antes de que diera comienzo el primer entrenamiento de la pretemporada. Julián López de Lerma estará al frente del Juvenil A, mientras que Marcos Jiménez será el técnico del Juvenil B y Álvaro López dirigirá al Juvenil C.",
+    "zh": "皇马青训三支青年队回归训练。马努·费尔南德斯迎接所有球员和教练组，祝愿他们2025/26赛季好运，随后季前首训开始。",
+    "words": []
+   },
+   {
+    "es": "El Juvenil A completó su primera sesión sobre el campo 5 de la Ciudad Real Madrid. El cuerpo técnico de Julián López de Lerma lo completará Miguel Barrio, como segundo entrenador, Marcos Chena, de preparador físico, y Nacho Triguero, que se encargará de la preparación de los porteros. El primer juvenil madridista arrancará la temporada oficial frente al Rayo Vallecano el fin de semana del 30-31 de agosto y, previamente, el 28 de agosto conocerá a sus rivales de la Fase Liga de la UEFA Youth League.",
+    "zh": "青年A队在皇马城5号场完成首训。胡利安·洛佩斯·德莱尔马的教练组包括助理教练米格尔·巴里奥、体能教练马科斯·切纳和门将教练纳乔·特里格罗。",
+    "words": [
+     {
+      "w": "la temporada",
+      "m": "赛季",
+      "form": [
+       "la temporada"
+      ]
+     },
+     {
+      "w": "madridista",
+      "m": "皇马球迷",
+      "form": [
+       "madridista"
+      ]
+     },
+     {
+      "w": "el campo",
+      "m": "球场",
+      "form": [
+       "el campo"
+      ]
+     },
+     {
+      "w": "oficial",
+      "m": "正版的、官方的",
+      "form": [
+       "oficial"
+      ]
+     },
+     {
+      "w": "el bar",
+      "m": "酒吧",
+      "form": [
+       "el Bar"
+      ]
+     }
+    ]
+   },
+   {
+    "es": "Primer entrenamiento de Juvenil B y Juvenil C El Juvenil B desarrolló su primer entrenamiento de la pretemporada en el campo 6 de la Ciudad Real Madrid. Junto a Marcos Jiménez estarán Víctor Pizarro, de segundo técnico, Sergio Sánchez, encargado de la preparación física, y Sergio Gómez, como entrenador de porteros.",
+    "zh": "青年B队和C队首训 青年B队在6号场进行季前首训，青年C队也同时开始。",
+    "words": [
+     {
+      "w": "el campo",
+      "m": "球场",
+      "form": [
+       "el campo"
+      ]
+     }
+    ]
+   }
+  ],
+  "quiz": [
+   {
+    "q": "文中「oficial」是什么意思？",
+    "options": [
+     "表示惊讶的语气",
+     "正版的、官方的",
+     "皇马球迷"
+    ],
+    "answer": 1,
+    "explain": "oficial = 正版的、官方的"
+   }
+  ],
+  "real": true
+ },
+ {
+  "id": "PG-NS-AC019",
+  "cat": "academy",
+  "level": "B1",
+  "club": "皇马",
+  "title": "主席与青训小将合影",
+  "source": "皇家马德里官网 · 2025-06-02",
+  "url": "https://www.realmadrid.com/es-ES/noticias/futbol/cantera-masculina/actualidad/el-presidente-con-la-cantera-02-06-2025",
+  "context": "皇马官网：弗洛伦蒂诺与男女足青训队员合影，庆祝青训历史性赛季。",
+  "paras": [
+   {
+    "es": "El presidente del Real Madrid mantuvo un encuentro con los equipos que conforman las categorías inferiores del club. Florentino Pérez participó en la Ciudad Real Madrid en una sesión fotográfica con la cantera masculina y femenina de fútbol.",
+    "zh": "皇马主席与俱乐部各级青训队会面。弗洛伦蒂诺·佩雷斯在皇马城与男女足青训球员合影。",
+    "words": []
+   },
+   {
+    "es": "Los capitanes de las plantillas posaron junto al presidente en esta temporada histórica para nuestra cantera, en la que 13 equipos han ganado la Liga: Juvenil A, Juvenil B, Juvenil C, Cadete A, Cadete B, Infantil A, Infantil B, Alevín B, Alevín C, Benjamín A, Benjamín B, Prebenjamín A y Prebenjamín B.",
+    "zh": "各队队长与主席合影，这是青训历史性的一季——13支球队夺得了联赛冠军：青年A、B、C队，少年A、B队，儿童A、B队，雏鹰B、C队，Benjamin A、B队和Prebenjamín等。",
+    "words": [
+     {
+      "w": "la liga",
+      "m": "联赛",
+      "form": [
+       "la Liga"
+      ]
+     }
+    ]
+   }
+  ],
+  "quiz": [],
+  "real": true
+ },
+ {
+  "id": "PG-NS-AC020",
+  "cat": "academy",
+  "level": "B1",
+  "club": "皇马",
+  "title": "青训创造俱乐部历史最佳赛季",
+  "source": "皇家马德里官网 · 2025-05-30",
+  "url": "https://www.realmadrid.com/es-ES/noticias/futbol/cantera-masculina/actualidad/nuestra-cantera-firma-la-mejor-temporada-en-la-historia-del-club-30-05-2025",
+  "context": "皇马官网：13支青训队本赛季夺冠，创历史纪录。",
+  "paras": [
+   {
+    "es": "Trece equipos de la cantera del Real Madrid se han proclamado campeones de sus respectivas Ligas esta temporada, superando el récord histórico alcanzado en la campaña 2022/23, cuando 12 filiales madridistas se hicieron con el título.",
+    "zh": "皇马青训13支球队本赛季夺得各自联赛冠军，超过2022/23赛季12支预备队夺冠的历史纪录。",
+    "words": [
+     {
+      "w": "el titulo",
+      "m": "冠军；头衔",
+      "form": [
+       "el título"
+      ]
+     },
+     {
+      "w": "el record",
+      "m": "纪录",
+      "form": [
+       "el récord"
+      ]
+     },
+     {
+      "w": "historico",
+      "m": "历史性的",
+      "form": [
+       "histórico"
+      ]
+     }
+    ]
+   },
+   {
+    "es": "El último en incorporarse a la lista de campeones ha sido el Infantil A , que se une a los tres juveniles, los dos cadetes, el Infantil B, el Alevín B, el Alevín C, los dos benjamines y los dos prebenjamines. Además, siete de ellos lo han hecho sin perder ningún partido. Nuestra cantera firma la mejor temporada en la historia del club.",
+    "zh": "最后加入冠军名单的是儿童A队，与三支青年队、两支少年队、儿童B队、雏鹰B、C队、两支Benjamin队和两支Prebenjamín队一道夺冠。其中7支还是不败夺冠。",
+    "words": [
+     {
+      "w": "la historia del club",
+      "m": "俱乐部历史",
+      "form": [
+       "la historia del club"
+      ]
+     },
+     {
+      "w": "ellos",
+      "m": "他们",
+      "form": [
+       "ellos"
+      ]
+     }
+    ]
+   }
+  ],
+  "quiz": [
+   {
+    "q": "文中「historico」是什么意思？",
+    "options": [
+     "历史性的",
+     "俱乐部历史",
+     "冠军；头衔"
+    ],
+    "answer": 0,
+    "explain": "historico = 历史性的"
+   }
+  ],
+  "real": true
+ },
+ {
+  "id": "PG-NS-CO011",
+  "cat": "coach",
+  "level": "B1",
+  "club": "皇马",
+  "title": "安切洛蒂追平穆尼奥斯欧战纪录",
+  "source": "皇家马德里官网 · 2025-01-29",
+  "url": "https://www.realmadrid.com/es-ES/noticias/futbol/primer-equipo/actualidad/ancelotti-iguala-a-miguel-munoz-como-el-entrenador-del-real-madrid-con-mas-partidos-en-la-copa-de-europa-29-01-2025",
+  "context": "皇马官网：安切洛蒂第72场欧冠执教，成队史欧战场次最多教练。",
+  "paras": [
+   {
+    "es": "Carlo Ancelotti dirigió ante el Manchester City su partido número 72 con el Real Madrid en la Copa de Europa . Esta cifra le convierte en el entrenador de nuestro club con más encuentros en la máxima competición europea, superando la marca de Miguel Muñoz (71). “Es un gran honor. Hay algunos partidos de estos 72 que han sido inolvidables, como las finales y las remontadas. Han sido 72 encuentros fantásticos y no olvido los buenos partidos que hemos sido capaces de hacer”, dijo el técnico tras posar con una camiseta conmemorativa.",
+    "zh": "卡洛·安切洛蒂在对曼城的比赛中完成执教皇马第72场欧洲赛事。这一数字让他成为俱乐部在欧洲最高级别赛事中执教场次最多的教练，超越米格尔·穆尼奥斯（71场）。『这是巨大的荣誉。』",
+    "words": [
+     {
+      "w": "el entrenador",
+      "m": "教练",
+      "form": [
+       "el entrenador"
+      ]
+     }
+    ]
+   },
+   {
+    "es": "De estos 72 partidos, 51 han sido victorias, 9 empates y 12 derrotas, un balance que le convierte en el técnico madridista que más triunfos ha logrado en esta competición. Ancelotti ha levantado la Copa de Europa tres veces en el Real Madrid (2014, 2022 y 2024).",
+    "zh": "这72场中，51胜9平12负，这一战绩让他成为皇马在这项赛事中获胜最多的教练。安切洛蒂三次在皇马捧起欧冠（2014、2022、2024）。",
+    "words": [
+     {
+      "w": "madridista",
+      "m": "皇马球迷",
+      "form": [
+       "madridista"
+      ]
+     }
+    ]
+   },
+   {
+    "es": "Una carrera de leyenda Nuestro entrenador es leyenda del fútbol europeo: es el técnico que más partidos acumula en la Copa de Europa (219), el que atesora más victorias (126) y el único que la ha ganado en 5 ocasiones (tres con el Real Madrid y dos con el Milan).",
+    "zh": "传奇生涯 我们的教练是欧洲足坛的传奇：他是欧洲冠军杯执教场次最多的教练（219场）、胜场最多（126场），也是唯一五次夺冠的教练（三次执教皇马、两次执教AC米兰）。",
+    "words": []
+   }
+  ],
+  "quiz": [
+   {
+    "q": "文中「madridista」是什么意思？",
+    "options": [
+     "表示惊讶的语气",
+     "表示惊讶的语气",
+     "皇马球迷"
+    ],
+    "answer": 2,
+    "explain": "madridista = 皇马球迷"
+   }
+  ],
+  "real": true
+ },
+ {
+  "id": "PG-NS-CO012",
+  "cat": "coach",
+  "level": "B1",
+  "club": "皇马",
+  "title": "安切洛蒂欧洲超级杯最多冠教练",
+  "source": "皇家马德里官网 · 2024-08-14",
+  "url": "https://www.realmadrid.com/es-ES/noticias/futbol/primer-equipo/actualidad/ancelotti-el-entrenador-con-mas-supercopas-de-europa-14-08-2024",
+  "context": "皇马官网：安切洛蒂凭欧洲超级杯夺冠，成为首位四夺该赛事的教练。",
+  "paras": [
+   {
+    "es": "Carlo Ancelotti domina el palmarés de la Supercopa de Europa. Gracias al triunfo ante el Atalanta, el italiano se ha convertido en el primer entrenador de la historia que gana cinco veces esta competición. Nuestro técnico mantiene su impecable estadística en la Supercopa de Europa, ya que la ha ganado las cinco veces que la ha disputado como entrenador.",
+    "zh": "卡洛·安切洛蒂凭借在赫尔辛基夺得的欧洲超级杯创造历史。在击败法兰克福后，他成为历史上首位四次赢得这项赛事的教练。这位意大利人保持着欧洲超级杯无可挑剔的战绩。",
+    "words": []
+   }
+  ],
+  "quiz": [],
+  "real": true
+ },
+ {
+  "id": "PG-NS-CO013",
+  "cat": "coach",
+  "level": "B1",
+  "club": "西甲",
+  "title": "奥尔特拉不再担任富恩拉夫拉达主帅",
+  "source": "西甲官网 · 西甲",
+  "url": "https://www.laliga.com/noticias/jose-luis-oltra-deja-de-ser-entrenador-del-cf-fuenlabrada",
+  "context": "西甲官网报道：富恩拉夫拉达在西乙失利、陷入降级区后解雇主帅奥尔特拉。",
+  "paras": [
+   {
+    "es": "El conjunto madrileño ha decidido destituir al técnico solo unos días después de caer ante el Burgos CF en LaLiga SmartBank, un resultado que ha dejado al equipo en puestos de descenso.",
+    "zh": "这支马德里球队在对布尔戈斯的西乙比赛失利几天后决定解雇主帅，这场失利让球队落入降级区。",
+    "words": []
+   },
+   {
+    "es": "El CF Fuenlabrada ha comunicado este martes la destitución de José Luis Oltra como entrenador.",
+    "zh": "富恩拉夫拉达本周二宣布，解除何塞·路易斯·奥尔特拉的主教练职务。",
+    "words": []
+   },
+   {
+    "es": "El técnico valenciano llegó al club en febrero de este año, y pese a que tenía contrato hasta el mes de junio, la mala racha de resultados de los madrileños en LaLiga SmartBank ha llevado finalmente a su destitución a pesar de que el Fuenlabrada alcanzó este martes los dieciseisavos de final de la Copa del Rey tras derrotar en los penaltis al UD San Sebastián de los Reyes.",
+    "zh": "这位瓦伦西亚教练今年2月加盟球队，尽管合同签到6月，但球队在西乙的糟糕战绩最终导致他被解雇——即便富恩拉夫拉达本周二刚晋级国王杯16强。",
+    "words": [
+     {
+      "w": "la copa del rey",
+      "m": "国王杯",
+      "form": [
+       "la Copa del Rey"
+      ]
+     },
+     {
+      "w": "a pesar de",
+      "m": "尽管",
+      "form": [
+       "a pesar de"
+      ]
+     },
+     {
+      "w": "la racha",
+      "m": "连胜；连续",
+      "form": [
+       "la racha"
+      ]
+     }
+    ]
+   },
+   {
+    "es": "El Fuenlabrada acumula una racha negativa de once partidos sin ganar en el campeonato liguero , lo que ha traído consigo que ahora se encuentren en puestos de descenso.",
+    "zh": "富恩拉夫拉达在联赛中已连续11场不胜，目前因此处于降级区。",
+    "words": [
+     {
+      "w": "el campeon",
+      "m": "冠军",
+      "form": [
+       "el campeon"
+      ]
+     },
+     {
+      "w": "ganar",
+      "m": "赢，获胜",
+      "form": [
+       "ganar"
+      ]
+     }
+    ]
+   }
+  ],
+  "quiz": [
+   {
+    "q": "文中「la racha」是什么意思？",
+    "options": [
+     "国王杯",
+     "赢，获胜",
+     "连胜；连续"
+    ],
+    "answer": 2,
+    "explain": "la racha = 连胜；连续"
+   }
+  ],
+  "real": true
+ },
+ {
+  "id": "PG-NS-CO014",
+  "cat": "coach",
+  "level": "B1",
+  "club": "西甲",
+  "title": "卡塞多不再担任伊维萨主帅",
+  "source": "西甲官网 · 西甲",
+  "url": "https://www.laliga.com/noticias/juan-carlos-carcedo-deja-de-ser-entrenador-de-la-ud-ibiza",
+  "context": "西甲官网报道：伊维萨俱乐部宣布解除一线队主帅胡安·卡洛斯·卡塞多职务。",
+  "paras": [
+   {
+    "es": "La UD Ibiza ha comunicado este sábado la destitución de Juan Carlos Carcedo como entrenador del primer equipo ibicenco.",
+    "zh": "伊维萨本周六宣布，解除胡安·卡洛斯·卡塞多一线队主教练的职务。",
+    "words": []
+   },
+   {
+    "es": "El club además no ha querido dejar pasar la oportunidad de desearle lo mejor al que fuera su técnico desde la temporada 20-21: \"Queremos agradecer su trabajo y compromiso desde su llegada. Le deseamos los mayores éxitos en su carrera profesional\".",
+    "zh": "俱乐部还不忘向这位自2020-21赛季起执教的主帅送上祝福：『感谢他上任以来的工作与投入。祝他职业生涯一切顺利。』",
+    "words": [
+     {
+      "w": "la temporada",
+      "m": "赛季",
+      "form": [
+       "la temporada"
+      ]
+     },
+     {
+      "w": "pasar",
+      "m": "传球",
+      "form": [
+       "pasar"
+      ]
+     }
+    ]
+   }
+  ],
+  "quiz": [],
+  "real": true
+ },
+ {
+  "id": "PG-NS-CO015",
+  "cat": "coach",
+  "level": "B1",
+  "club": "西甲",
+  "title": "帕科·赫梅斯出任伊维萨主帅",
+  "source": "西甲官网 · 西甲",
+  "url": "https://www.laliga.com/noticias/paco-jemez-nuevo-entrenador-del-ud-ibiza",
+  "context": "西甲官网报道：伊维萨在解雇卡塞多一周后，签下帕科·赫梅斯执教至赛季末。",
+  "paras": [
+   {
+    "es": "El andaluz dirigirá al equipo balear hasta el final de esta temporada, sustituyendo en el cargo a un Juan Carlos Carcedo que fue destituido hace unos días.",
+    "zh": "这位安达卢西亚教练将执教这支巴利阿里球队到本赛季结束，接替几天前被解雇的胡安·卡洛斯·卡塞多。",
+    "words": []
+   },
+   {
+    "es": "El UD Ibiza ya tiene nuevo entrenador. Una semana después de anunciar la salida de Juan Carlos Carcedo, el equipo ibicenco ha anunciado la contratación por lo que resta de temporada de Paco Jémez.",
+    "zh": "伊维萨有了新主帅。在宣布卡塞多离任一周后，这支伊维萨球队宣布签下帕科·赫梅斯，执教本赛季剩余赛程。",
+    "words": [
+     {
+      "w": "el equipo",
+      "m": "球队",
+      "form": [
+       "el equipo"
+      ]
+     },
+     {
+      "w": "anunciar",
+      "m": "宣布",
+      "form": [
+       "anunciar"
+      ]
+     }
+    ]
+   },
+   {
+    "es": "Jémez ha dirigido a lo largo de su carrera como técnico a Córdoba CF, FC Cartagena, UD Las Palmas, Rayo Vallecano, Granada CF y Cruz Azul de México y acumula una gran experiencia no solo en LaLiga Santander sino también en LaLiga SmartBank .",
+    "zh": "赫梅斯执教生涯先后带过科尔多瓦、卡塔赫纳、拉斯帕尔马斯、巴列卡诺、格拉纳达和墨西哥蓝十字，不仅西甲经验丰富，西乙也经验丰富。",
+    "words": [
+     {
+      "w": "tambien",
+      "m": "也",
+      "form": [
+       "también"
+      ]
+     }
+    ]
+   },
+   {
+    "es": "El UD Ibiza acumula seis partidos sin ganar en LaLiga SmartBank y marcha ahora mismo 16º en la clasificación, con cinco puntos de ventaja respecto a los puestos de descenso. Paco Jémez se estrenará como técnico en el duelo de la próxima jornada el domingo 2 de enero a domicilio ante el CF Fuenlabrada.",
+    "zh": "伊维萨在西乙已连续6场不胜，目前排名第16，领先降级区5分。赫梅斯将在1月2日周日客场对富恩拉夫拉达的比赛中首次执教。",
+    "words": [
+     {
+      "w": "la clasificacion",
+      "m": "排名",
+      "form": [
+       "la clasificación"
+      ]
+     },
+     {
+      "w": "ganar",
+      "m": "赢，获胜",
+      "form": [
+       "ganar"
+      ]
+     }
+    ]
+   }
+  ],
+  "quiz": [
+   {
+    "q": "文中「ganar」是什么意思？",
+    "options": [
+     "表示惊讶的语气",
+     "表示惊讶的语气",
+     "赢，获胜"
+    ],
+    "answer": 2,
+    "explain": "ganar = 赢，获胜"
+   }
+  ],
+  "real": true
+ },
+ {
+  "id": "PG-NS-CO016",
+  "cat": "coach",
+  "level": "B1",
+  "club": "西甲",
+  "title": "门迪利巴尔出任阿拉维斯主帅",
+  "source": "西甲官网 · 西甲",
+  "url": "https://www.laliga.com/noticias/mendilibar-nuevo-entrenador-del-deportivo-alaves",
+  "context": "西甲官网报道：巴斯克教练门迪利巴尔接替卡列哈，执教阿拉维斯至赛季末保级。",
+  "paras": [
+   {
+    "es": "El vasco dirigirá al conjunto vitoriano hasta el final de esta temporada, sustituyendo en el cargo a Javi Calleja que fue destituido hace unos días.",
+    "zh": "这位巴斯克教练将执教维多利亚的球队到本赛季结束，接替几天前被解雇的哈维·卡列哈。",
+    "words": []
+   },
+   {
+    "es": "El D. Alavés ya ha elegido a su nuevo técnico. Poco después de anunciar la salida de Javi Calleja, el equipo vitoriano ha anunciado la contratación de José Luis Mendilibar hasta el final de la presente temporada.",
+    "zh": "阿拉维斯已经选好新帅。在宣布卡列哈离任后不久，这支维多利亚球队宣布签下何塞·路易斯·门迪利巴尔，执教本赛季剩余赛程。",
+    "words": [
+     {
+      "w": "el equipo",
+      "m": "球队",
+      "form": [
+       "el equipo"
+      ]
+     },
+     {
+      "w": "anunciar",
+      "m": "宣布",
+      "form": [
+       "anunciar"
+      ]
+     }
+    ]
+   },
+   {
+    "es": "José Luis Mendilibar acumula una amplia experiencia como entrenador sumando más de 20 años en los banquillos. El de Zaldibar ha dirigido al Real Valladolid, al Athletic Club a la C.A Osasuna y a la SD Eibar, en dos ocasiones, entre otros. Precisamente, fue en el cuadro armero donde mejor mostró sus cualidades manteniendo al equipo seis años seguidos en LaLiga Santander.",
+    "zh": "门迪利巴尔执教经验超过20年。这位萨尔迪瓦尔人先后带过巴拉多利德、毕尔巴鄂竞技、奥萨苏纳和两次执教埃瓦尔。正是在埃瓦尔他最好地展现了自己的执教能力。",
+    "words": []
+   },
+   {
+    "es": "El D. Alavés ocupa la decimoctava posición de la tabla y tan solo ha sumado un punto en sus últimos cinco partidos. José Luis Mendilibar aterriza en Mendizorroza con el objetivo de revertir la situación y lograr la ansiada permanencia en LaLiga Santander.",
+    "zh": "阿拉维斯目前排名第18，最近5场只拿到1分。门迪利巴尔来到门迪索罗萨球场，目标是扭转局面，实现保级。",
+    "words": [
+     {
+      "w": "el objetivo",
+      "m": "目标",
+      "form": [
+       "el objetivo"
+      ]
+     }
+    ]
+   }
+  ],
+  "quiz": [],
+  "real": true
+ },
+ {
+  "id": "PG-NS-CO017",
+  "cat": "coach",
+  "level": "B1",
+  "club": "西甲",
+  "title": "加的斯结束塞尔韦拉执教时代",
+  "source": "西甲官网 · 西甲",
+  "url": "https://www.laliga.com/noticias/el-cadiz-cf-pone-fin-a-la-etapa-de-alvaro-cervera-en-el-banquillo",
+  "context": "西甲官网报道：加的斯解雇带领球队从西乙B升上西甲的功勋教练塞尔韦拉。",
+  "paras": [
+   {
+    "es": "Después de varias temporadas de éxitos y alegrías, el conjunto andaluz anunció este martes la destitución del técnico que llevó al equipo desde la Segunda División B a LaLiga Santander.",
+    "zh": "在经历了数个成功而喜悦的赛季后，这支安达卢西亚球队本周二宣布解雇那位带领球队从西乙B升上西甲的主帅。",
+    "words": []
+   },
+   {
+    "es": "El Cádiz CF tendrá nuevo entrenador hasta final de temporada tras dar este martes por finalizada la larga etapa de Álvaro Cervera al frente del primer equipo.",
+    "zh": "加的斯本周二结束了阿尔瓦罗·塞尔韦拉长期执教一线队的时代，本赛季剩余时间将启用新帅。",
+    "words": []
+   },
+   {
+    "es": "El técnico llegó al Cádiz en abril de 2016 a falta de cuatro partidos para final de la temporada regular y tras un play-off inmaculado consiguió el ascenso con el equipo a LaLiga SmartBank. Tras varias campañas destacando en la categoría, logró un nuevo ascenso, esta vez a LaLiga Santander. En la máxima categoría, Cervera logró la permanencia con el club andaluz en una terminada muy meritoria con victorias de prestigio.",
+    "zh": "这位教练2016年4月加盟加的斯，当时常规赛季只剩4轮。经过一系列完美的附加赛，他率队升入西乙；之后又在西乙表现出众，实现再次升级，这次升上西甲。",
+    "words": [
+     {
+      "w": "la temporada",
+      "m": "赛季",
+      "form": [
+       "la temporada"
+      ]
+     },
+     {
+      "w": "el equipo",
+      "m": "球队",
+      "form": [
+       "el equipo"
+      ]
+     },
+     {
+      "w": "regular",
+      "m": "一般的，平淡的",
+      "form": [
+       "regular"
+      ]
+     }
+    ]
+   },
+   {
+    "es": "Sin embargo, esta campaña las cosas no están yendo tan bien y el Cádiz marcha 19º en la clasificación y ocupa puestos de descenso después de 20 jornadas, lo que ha llevado a la destitución de Cervera solo dos días después de la derrota por 2-0 sufrida ante CA Osasuna .",
+    "zh": "但本赛季情况不佳，加的斯20轮后排名第19、落入降级区。在0比2负于奥萨苏纳仅两天后，俱乐部解雇了塞尔韦拉。",
+    "words": [
+     {
+      "w": "la clasificacion",
+      "m": "排名",
+      "form": [
+       "la clasificación"
+      ]
+     }
+    ]
+   }
+  ],
+  "quiz": [
+   {
+    "q": "文中「regular」是什么意思？",
+    "options": [
+     "表示惊讶的语气",
+     "一般的，平淡的",
+     "表示惊讶的语气"
+    ],
+    "answer": 1,
+    "explain": "regular = 一般的，平淡的"
+   }
+  ],
+  "real": true
+ },
+ {
+  "id": "PG-NS-CO018",
+  "cat": "coach",
+  "level": "B1",
+  "club": "西甲",
+  "title": "卢戈确认埃尔南·佩雷斯出任新帅",
+  "source": "西甲官网 · 西甲",
+  "url": "https://www.laliga.com/noticias/el-cd-lugo-confirma-a-hernan-perez-como-nuevo-tecnico",
+  "context": "西甲官网报道：曾执教皇马青年队的阿斯图里亚斯教练埃尔南·佩雷斯接手卢戈。",
+  "paras": [
+   {
+    "es": "El entrenador asturiano se hará cargo del primer equipo albivermello durante la temporada 2022/23.",
+    "zh": "这位阿斯图里亚斯教练将在2022/23赛季执教这支红白球队的一线队。",
+    "words": [
+     {
+      "w": "el entrenador",
+      "m": "教练",
+      "form": [
+       "El entrenador"
+      ]
+     },
+     {
+      "w": "la temporada",
+      "m": "赛季",
+      "form": [
+       "la temporada"
+      ]
+     }
+    ]
+   },
+   {
+    "es": "Hernán Pérez y el CD Lugo unen sus caminos. El preparador asturiano, que viene de realizar una gran campaña dirigiendo al juvenil A del Real Madrid , iniciará su primer reto en el fútbol profesional español tras una notable carrera en los banquillos.",
+    "zh": "埃尔南·佩雷斯与卢戈走到一起。这位阿斯图里亚斯教练此前执教皇马青年A队表现出色，这是他首次在西班牙职业足坛接受挑战，此前教练生涯颇为亮眼。",
+    "words": []
+   },
+   {
+    "es": "En un comunicado oficial del club gallego se afirman que \"el nuevo preparador del CD Lugo aúna juventud y experiencia, es garantía de compromiso y de trabajo, dejando un legado importante tras de sí de mejora continuada y crecimiento en todas las etapas desarrolladas hasta el momento\".",
+    "zh": "这家加利西亚俱乐部的官方声明称：『卢戈新帅兼具年轻与经验，是投入与工作的保证，他在此前各个阶段都留下了持续进步与成长的宝贵印记。』",
+    "words": [
+     {
+      "w": "oficial",
+      "m": "正版的、官方的",
+      "form": [
+       "oficial"
+      ]
+     }
+    ]
+   }
+  ],
+  "quiz": [
+   {
+    "q": "文中「oficial」是什么意思？",
+    "options": [
+     "表示惊讶的语气",
+     "正版的、官方的",
+     "表示惊讶的语气"
+    ],
+    "answer": 1,
+    "explain": "oficial = 正版的、官方的"
+   }
+  ],
+  "real": true
+ },
+ {
+  "id": "PG-NS-CO019",
+  "cat": "coach",
+  "level": "B1",
+  "club": "西甲",
+  "title": "巴尔韦德重返毕尔巴鄂竞技",
+  "source": "西甲官网 · 西甲",
+  "url": "https://www.laliga.com/noticias/ernesto-valverde-nuevo-entrenador-del-athletic-club",
+  "context": "西甲官网报道：毕尔巴鄂竞技官宣巴尔韦德第三次执教，他是队史执教场次最多的教练。",
+  "paras": [
+   {
+    "es": "El club vasco hace oficial la vuelta al banquillo de San Mamés del técnico con más partidos en la historia rojiblanca.",
+    "zh": "这家巴斯克俱乐部正式宣布队史执教场次最多的教练重返圣马梅斯球场帅位。",
+    "words": [
+     {
+      "w": "oficial",
+      "m": "正版的、官方的",
+      "form": [
+       "oficial"
+      ]
+     }
+    ]
+   },
+   {
+    "es": "El Athletic Club ha hecho oficial este jueves el regreso de Ernesto Valverde al banquillo de San Mamés, que afrontará su tercera etapa como entrenador después de las protagonizadas en las temporadas 2003-04 y 2004-05 y entre la 2013-14 y la 2016-17.",
+    "zh": "毕尔巴鄂竞技本周四正式宣布，埃内斯托·巴尔韦德重返圣马梅斯帅位，这是他第三次执教，此前分别在2003-04、2004-05赛季以及2013-14到2016-17期间执教。",
+    "words": [
+     {
+      "w": "el regreso",
+      "m": "回归",
+      "form": [
+       "el regreso"
+      ]
+     },
+     {
+      "w": "oficial",
+      "m": "正版的、官方的",
+      "form": [
+       "oficial"
+      ]
+     }
+    ]
+   },
+   {
+    "es": "El 'Txingurri' es el técnico que más partidos ha dirigido en la historia rojiblanca , con un total de 306 encuentros (140 victorias), y ha logrado cinco clasificaciones europeas en seis campañas. Además, rompió una sequía de 31 años sin títulos con el obtenido en la Supercopa de 2015, levantado en el Camp Nou tras un global de 5-1.",
+    "zh": "『Txingurri』是红白军团历史上执教场次最多的教练，共306场（140胜），六个赛季里五次取得欧战资格。他还以2015年超级杯终结了球队31年无冠，那座奖杯是在诺坎普捧起的。",
+    "words": []
+   },
+   {
+    "es": "El nuevo entrenador rojiblanco vistió la camiseta del Athletic durante seis temporadas (1990-96) , en las que anotó 50 goles. Se formó como entrenador en Lezama, dirigiendo dos años a cadetes, uno a juveniles y otro al Bilbao Athletic, hasta coger las riendas de la primera plantilla.",
+    "zh": "这位新帅曾在1990-96赛季为毕尔巴鄂竞技效力六个赛季，打进50球。他在莱萨马接受教练培训，先后执教青年队两年、少年队一年、毕尔巴鄂B队一年，直至执掌一线队。",
+    "words": [
+     {
+      "w": "la camiseta",
+      "m": "球衣",
+      "form": [
+       "la camiseta"
+      ]
+     },
+     {
+      "w": "rojiblanco",
+      "m": "红白军团的（马竞）",
+      "form": [
+       "rojiblanco"
+      ]
+     }
+    ]
+   }
+  ],
+  "quiz": [
+   {
+    "q": "文中「oficial」是什么意思？",
+    "options": [
+     "表示惊讶的语气",
+     "正版的、官方的",
+     "红白军团的（马竞）"
+    ],
+    "answer": 1,
+    "explain": "oficial = 正版的、官方的"
+   }
+  ],
+  "real": true
+ },
+ {
+  "id": "PG-NS-CO020",
+  "cat": "coach",
+  "level": "B1",
+  "club": "西甲",
+  "title": "博洛不再担任皇家奥维耶多主帅",
+  "source": "西甲官网 · 西甲",
+  "url": "https://www.laliga.com/noticias/jon-perez-bolo-deja-de-ser-entrenador-del-real-oviedo",
+  "context": "西甲官网报道：奥维耶多在连续8场不胜、陷入降级区后解雇教练乔恩·佩雷斯·博洛。",
+  "paras": [
+   {
+    "es": "El club asturiano ha anunciado la finalización de la vinculación que le unía con el técnico solo un día después de la derrota sufrida ante el Albacete BP.",
+    "zh": "这家阿斯图里亚斯俱乐部在负于阿尔巴塞特仅一天后宣布，结束与教练的合约。",
+    "words": [
+     {
+      "w": "la final",
+      "m": "决赛",
+      "form": [
+       "la final"
+      ]
+     }
+    ]
+   },
+   {
+    "es": "El Real Oviedo ha decidido dar un cambio en su parcela deportiva después de los resultados cosechados en las últimas jornadas de LaLiga SmartBank.",
+    "zh": "皇家奥维耶多决定在西乙最近几轮成绩不佳后，对体育部门做出调整。",
+    "words": []
+   },
+   {
+    "es": "El conjunto asturiano perdió este sábado por 1-0 ante el Albacete BP y acumula ocho partidos consecutivos sin conocer la victoria, lo que propiciado la destitución de Jon Pérez Bolo .",
+    "zh": "这支阿斯图里亚斯球队本周六0比1负于阿尔巴塞特，已连续8场不知胜利滋味，这促使俱乐部解雇乔恩·佩雷斯·博洛。",
+    "words": [
+     {
+      "w": "la victoria",
+      "m": "胜利",
+      "form": [
+       "la victoria"
+      ]
+     }
+    ]
+   },
+   {
+    "es": "El técnico vasco llegó al club al inicio de esta temporada, pero no ha conseguido tener un impacto destacado y el Oviedo ocupa actualmente posiciones de descenso en LaLiga SmartBank . El club asturiano todavía no ha anunciado quién será su sustituto en el banquillo.",
+    "zh": "这位巴斯克教练本赛季初加盟，但未能带来显著改变，奥维耶多目前在西乙处于降级区。俱乐部尚未宣布继任者。",
+    "words": [
+     {
+      "w": "el banquillo",
+      "m": "替补席",
+      "form": [
+       "el banquillo"
+      ]
+     }
+    ]
+   }
+  ],
+  "quiz": [
+   {
+    "q": "文中「el banquillo」是什么意思？",
+    "options": [
+     "表示惊讶的语气",
+     "表示惊讶的语气",
+     "替补席"
+    ],
+    "answer": 2,
+    "explain": "el banquillo = 替补席"
+   }
+  ],
+  "real": true
+ },
+ {
+  "id": "PG-NS-IN011",
+  "cat": "injury",
+  "level": "B1",
+  "club": "巴萨",
+  "title": "艾塔娜·邦马蒂手术顺利",
+  "source": "巴塞罗那官网",
+  "url": "https://www.fcbarcelona.es/es/futbol/primer-equipo/noticias/4412903/",
+  "context": "巴萨官网医疗公告：邦马蒂左腓骨骨折手术成功，预计休养五个月。",
+  "paras": [
+   {
+    "es": "La jugadora del primer equipo Aitana Bonmatí ha sido intervenida satisfactoriamente de la fractura transindesmal del peroné izquierdo . Esta cirugía ha corrido a cargo del doctor Antoni Dalmau, bajo la supervisión de los Servicios Médicos del Club, en el Hospital de Barcelona. El tiempo previsto de recuperación será de alrededor de cinco meses .",
+    "zh": "一线队球员艾塔娜·邦马蒂左腓骨关节间骨折手术顺利完成。手术由安东尼·达尔毛医生主刀，在俱乐部医疗服务部门监督下于巴塞罗那医院进行。预计恢复时间约五个月。",
+    "words": [
+     {
+      "w": "los servicios medicos",
+      "m": "医疗部门",
+      "form": [
+       "los Servicios Médicos"
+      ]
+     }
+    ]
+   },
+   {
+    "es": "La triple Balón de Oro había disputado 15 partidos esta temporada, saliendo como titular en 13 de ellos. Además, había firmado 6 goles y 3 asistencias , consolidándose como pieza fundamental del centro del campo culer una temporada más.",
+    "zh": "这位三度金球奖得主本赛季出场15次，其中13次首发，贡献6球3助攻，再次巩固了她作为红蓝中场核心的地位。",
+    "words": [
+     {
+      "w": "el centro del campo",
+      "m": "中场",
+      "form": [
+       "el centro del campo"
+      ]
+     },
+     {
+      "w": "el campo",
+      "m": "球场",
+      "form": [
+       "el campo"
+      ]
+     },
+     {
+      "w": "ellos",
+      "m": "他们",
+      "form": [
+       "ellos"
+      ]
+     }
+    ]
+   }
+  ],
+  "quiz": [
+   {
+    "q": "文中「los servicios medicos」是什么意思？",
+    "options": [
+     "医疗部门",
+     "表示惊讶的语气",
+     "表示惊讶的语气"
+    ],
+    "answer": 0,
+    "explain": "los servicios medicos = 医疗部门"
+   }
+  ],
+  "real": true
+ },
+ {
+  "id": "PG-NS-IN012",
+  "cat": "injury",
+  "level": "B1",
+  "club": "巴萨",
+  "title": "胡安·加西亚医疗公告",
+  "source": "巴塞罗那官网",
+  "url": "https://www.fcbarcelona.es/es/futbol/primer-equipo/noticias/4370110/",
+  "context": "巴萨官网医疗公告：门将胡安·加西亚左膝内侧半月板撕裂手术成功。",
+  "paras": [
+   {
+    "es": "El jugador Joan Garcia ha sido intervenido satisfactoriamente este sábado de la rotura del menisco interno de la rodilla izquierda. El Dr. Joan Carles Monllau le ha practicado una artroscopia en el Hospital de Barcelona y se confirma que el tiempo de recuperación será de entre 4 y 6 semanas, en función de su evolución.",
+    "zh": "球员胡安·加西亚本周六左膝内侧半月板撕裂手术顺利完成。琼·卡莱斯·蒙略医生在巴塞罗那医院为他做了关节镜检查，确认恢复时间为4到6周，视其进展而定。",
+    "words": [
+     {
+      "w": "el jugador",
+      "m": "球员",
+      "form": [
+       "El jugador"
+      ]
+     }
+    ]
+   },
+   {
+    "es": "Cabe recordar que Joan Garcia ha disputado siete partido este curso, habiendo encajado cinco goles hasta ahora. En estos choques, el de Sallent ha mantenido su portería a cero en tres ocasiones (Mallorca, Valencia Getafe).",
+    "zh": "值得一提的是，加西亚本赛季出场7次，至今失球5个。在这些比赛中，这位萨连特人3次零封对手（马略卡、瓦伦西亚和赫塔费）。",
+    "words": [
+     {
+      "w": "recordar",
+      "m": "记得",
+      "form": [
+       "recordar"
+      ]
+     }
+    ]
+   }
+  ],
+  "quiz": [],
+  "real": true
+ },
+ {
+  "id": "PG-NS-IN013",
+  "cat": "injury",
+  "level": "B1",
+  "club": "巴萨",
+  "title": "易卜拉欣·迪亚拉医疗公告",
+  "source": "巴塞罗那官网",
+  "url": "https://www.fcbarcelona.es/es/futbol/primer-equipo/noticias/4406777/",
+  "context": "巴萨官网医疗公告：巴萨竞技队球员迪亚拉右腿肌肉撕裂手术。",
+  "paras": [
+   {
+    "es": "El jugador del Barça Atlètic Ibrahim Diarra fue intervenido quirúrgicamente este jueves de una rotura en el recto anterior de la pierna derecha.",
+    "zh": "巴萨竞技队球员易卜拉欣·迪亚拉本周四接受手术，治疗右腿股直肌撕裂。",
+    "words": [
+     {
+      "w": "el jugador",
+      "m": "球员",
+      "form": [
+       "El jugador"
+      ]
+     },
+     {
+      "w": "el bar",
+      "m": "酒吧",
+      "form": [
+       "el Bar"
+      ]
+     }
+    ]
+   },
+   {
+    "es": "La operación se realizó en el Hospital de Barcelona y fue a cargo de los Doctores Jordi Puigdellívol y Marc Aguilar, de los Servicios Médicos del Club.",
+    "zh": "手术在巴塞罗那医院进行，由俱乐部医疗服务部门的霍尔迪·普伊格德尔利沃尔医生和方法·阿吉拉尔医生主刀。",
+    "words": [
+     {
+      "w": "los servicios medicos",
+      "m": "医疗部门",
+      "form": [
+       "los Servicios Médicos"
+      ]
+     }
+    ]
+   },
+   {
+    "es": "El tiempo de recuperación previsto será de cinco meses.",
+    "zh": "预计恢复时间为五个月。",
+    "words": []
+   }
+  ],
+  "quiz": [
+   {
+    "q": "文中「los servicios medicos」是什么意思？",
+    "options": [
+     "医疗部门",
+     "表示惊讶的语气",
+     "表示惊讶的语气"
+    ],
+    "answer": 0,
+    "explain": "los servicios medicos = 医疗部门"
+   }
+  ],
+  "real": true
+ },
+ {
+  "id": "PG-NS-IN014",
+  "cat": "injury",
+  "level": "B1",
+  "club": "巴萨",
+  "title": "艾塔娜与基卡医疗公告",
+  "source": "巴塞罗那官网",
+  "url": "https://www.fcbarcelona.es/es/futbol/primer-equipo/noticias/4412418/",
+  "context": "巴萨官网医疗公告：邦马蒂左脚踝腓骨骨折，基卡脚踝韧带扭伤。",
+  "paras": [
+   {
+    "es": "Las pruebas realizadas este lunes a la jugadora del primer equipo Aitana Bonmatí han confirmado que sufre una fractura transindesmal del peroné a la altura del tobillo izquierdo. El tratamiento será quirúrgico y se llevará a cabo mañana martes a cargo del doctor Antoni Dalmau en el Hospital de Barcelona, bajo la supervisión de los Servicios Médicos del Club. Al finalizar la intervención se facilitará un nuevo comunicado médico.",
+    "zh": "本周一为一线队球员艾塔娜·邦马蒂所做的检查确认，她左脚踝处腓骨关节间骨折。治疗方式为手术，将于本周二由安东尼·达尔毛医生在巴塞罗那医院进行，由俱乐部医疗服务部门监督。术后将发布新公告。",
+    "words": [
+     {
+      "w": "los servicios medicos",
+      "m": "医疗部门",
+      "form": [
+       "los Servicios Médicos"
+      ]
+     },
+     {
+      "w": "finalizar",
+      "m": "完成终结",
+      "form": [
+       "finalizar"
+      ]
+     }
+    ]
+   },
+   {
+    "es": "Hasta ahora, la jugadora catalana había disputado 15 partidos esta temporada, saliendo como titular en 13 de ellos. Además, había firmado 6 goles y 3 asistencias, consolidándose una temporada más como pieza fundamental del centro del campo azulgrana.",
+    "zh": "到目前为止，这位加泰罗尼亚球员本赛季出场15次，其中13次首发，贡献6球3助攻，再次成为红蓝中场不可或缺的核心。",
+    "words": [
+     {
+      "w": "el centro del campo",
+      "m": "中场",
+      "form": [
+       "el centro del campo"
+      ]
+     },
+     {
+      "w": "el campo",
+      "m": "球场",
+      "form": [
+       "el campo"
+      ]
+     },
+     {
+      "w": "ellos",
+      "m": "他们",
+      "form": [
+       "ellos"
+      ]
+     }
+    ]
+   },
+   {
+    "es": "La jugadora del primer equipo Kika Nazareth tiene un esguince del ligamento lateral interno del tobillo izquierdo producido durante el partido disputado con la selección de Portugal el pasado viernes. El tiempo de recuperación será de alrededor de tres semanas. La portuguesa ha disputado 13 partidos este curso con unas grandes cifras goleadoras, con cinco dianas y seis asistencias.",
+    "zh": "一线队球员基卡·纳萨雷斯上周五代表葡萄牙队比赛时左脚踝内侧韧带扭伤。预计恢复时间约三周。这位葡萄牙球员本赛季为巴萨女足出场13次，打进5球、助攻6次，数据亮眼。",
+    "words": [
+     {
+      "w": "la seleccion",
+      "m": "国家队",
+      "form": [
+       "la selección"
+      ]
+     },
+     {
+      "w": "el partido",
+      "m": "比赛",
+      "form": [
+       "el partido"
+      ]
+     }
+    ]
+   }
+  ],
+  "quiz": [
+   {
+    "q": "文中「finalizar」是什么意思？",
+    "options": [
+     "完成终结",
+     "国家队",
+     "医疗部门"
+    ],
+    "answer": 0,
+    "explain": "finalizar = 完成终结"
+   }
+  ],
+  "real": true
+ },
+ {
+  "id": "PG-NS-IN015",
+  "cat": "injury",
+  "level": "B1",
+  "club": "巴萨",
+  "title": "加维医疗公告",
+  "source": "巴塞罗那官网",
+  "url": "https://www.fcbarcelona.es/es/futbol/primer-equipo/noticias/4367303/",
+  "context": "巴萨官网医疗公告：加维右膝内侧半月板保守治疗结束后复查。",
+  "paras": [
+   {
+    "es": "El jugador del primer equipo Pablo Páez Gavira ( Gavi ) se sometió ayer a intensas pruebas de esfuerzo deportivo tras finalizar el tratamiento conservador por una lesión radial del menisco interno de la rodilla derecha.",
+    "zh": "一线队球员巴勃罗·帕埃斯·加维拉（加维）昨天在完成右膝内侧半月板放射状损伤的保守治疗后，接受了高强度运动负荷测试。",
+    "words": [
+     {
+      "w": "el jugador",
+      "m": "球员",
+      "form": [
+       "El jugador"
+      ]
+     },
+     {
+      "w": "finalizar",
+      "m": "完成终结",
+      "form": [
+       "finalizar"
+      ]
+     }
+    ]
+   },
+   {
+    "es": "Las conclusiones son que, para garantizar la mejor recuperación y regreso a la dinámica competitiva, Gavi se someterá este martes a una revisión artroscópica a cargo del Dr. Joan Carles Monllau, bajo la supervisión de los Servicios Médicos del Club. Una vez finalizada la intervención se emitirá un nuevo comunicado médico.",
+    "zh": "结论是，为确保最佳恢复并重返竞争节奏，加维本周二将接受关节镜复查，由琼·卡莱斯·蒙略医生主刀，俱乐部医疗服务部门监督。术后将发布新的医疗公告。",
+    "words": [
+     {
+      "w": "los servicios medicos",
+      "m": "医疗部门",
+      "form": [
+       "los Servicios Médicos"
+      ]
+     },
+     {
+      "w": "la dinamica",
+      "m": "节奏、状态",
+      "form": [
+       "la dinámica"
+      ]
+     }
+    ]
+   }
+  ],
+  "quiz": [
+   {
+    "q": "文中「los servicios medicos」是什么意思？",
+    "options": [
+     "医疗部门",
+     "完成终结",
+     "节奏、状态"
+    ],
+    "answer": 0,
+    "explain": "los servicios medicos = 医疗部门"
+   }
+  ],
+  "real": true
+ },
+ {
+  "id": "PG-NS-IN016",
+  "cat": "injury",
+  "level": "B1",
+  "club": "巴萨",
+  "title": "克里斯滕森医疗公告",
+  "source": "巴塞罗那官网",
+  "url": "https://www.fcbarcelona.es/es/futbol/primer-equipo/noticias/4422951/",
+  "context": "巴萨官网医疗公告：中卫克里斯滕森左膝前十字韧带部分撕裂。",
+  "paras": [
+   {
+    "es": "El jugador del primer equipo Andreas Christensen sufre una ruptura parcial del ligamento cruzado anterior de la rodilla izquierda, producida de forma fortuita a raíz de un mal gesto durante la sesión de entrenamiento de este sábado por la tarde.",
+    "zh": "一线队球员安德烈亚斯·克里斯滕森左膝前十字韧带部分撕裂，系本周六下午训练中一次不幸的扭转动作所致。",
+    "words": [
+     {
+      "w": "el jugador",
+      "m": "球员",
+      "form": [
+       "El jugador"
+      ]
+     }
+    ]
+   },
+   {
+    "es": "Tras las pruebas realizadas, se ha optado por un tratamiento conservador. El tiempo aproximado de recuperación dependerá de la evolución del jugador.",
+    "zh": "检查后决定采用保守治疗。大致恢复时间将取决于球员的进展。",
+    "words": [
+     {
+      "w": "la evolucion",
+      "m": "恢复进展、演变",
+      "form": [
+       "la evolución"
+      ]
+     },
+     {
+      "w": "el jugador",
+      "m": "球员",
+      "form": [
+       "el jugador"
+      ]
+     }
+    ]
+   },
+   {
+    "es": "Estamos contigo, Andreas ❤️‍🩹 pic.twitter.com/HQ9qXn7Fxf",
+    "zh": "我们与你同在，安德烈亚斯。",
+    "words": []
+   },
+   {
+    "es": "El central danés ha disputado hasta ahora 17 partidos oficiales, repartidos entre 12 de Liga, 4 de Champions League y 1 de Copa del Rey. De hecho, en el último duelo del combinado culer —correspondiente a los decimosextos de final de la Copa del Rey contra el Guadalajara— el defensa fue el encargado de abrir el marcador y encauzar la clasificación para la siguiente ronda.",
+    "zh": "这位丹麦中卫至今出场17次，其中联赛12场、欧冠4场、国王杯1场。事实上，在红蓝军团最近一场比赛（国王杯16强对瓜达拉哈拉）中，正是这位后卫首开纪录，帮助球队锁定晋级。",
+    "words": [
+     {
+      "w": "abrir el marcador",
+      "m": "首开纪录、改写比分",
+      "form": [
+       "abrir el marcador"
+      ]
+     },
+     {
+      "w": "la clasificacion",
+      "m": "排名",
+      "form": [
+       "la clasificación"
+      ]
+     },
+     {
+      "w": "la copa del rey",
+      "m": "国王杯",
+      "form": [
+       "la Copa del Rey"
+      ]
+     },
+     {
+      "w": "el marcador",
+      "m": "记分牌",
+      "form": [
+       "el marcador"
+      ]
+     },
+     {
+      "w": "el defensa",
+      "m": "后卫",
+      "form": [
+       "el defensa"
+      ]
+     },
+     {
+      "w": "el central",
+      "m": "中后卫",
+      "form": [
+       "El central"
+      ]
+     },
+     {
+      "w": "encauzar",
+      "m": "使步入正轨、打开局面",
+      "form": [
+       "encauzar"
+      ]
+     }
+    ]
+   },
+   {
+    "es": "Su temporada ha estado condicionada por algunos problemas físicos. El danés se perdió los enfrentamientos contra el Olympiacos, el Brujas, el Real Madrid y el Elche a causa de molestias en los gemelos, que frenaron de forma obligada su continuidad.",
+    "zh": "他的赛季受到一些身体问题影响。这位丹麦人此前因小腿不适缺席了对奥林匹亚科斯、布鲁日、皇马和埃尔切等比赛，被迫中断了连续出场。",
+    "words": []
+   }
+  ],
+  "quiz": [
+   {
+    "q": "文中「el marcador」是什么意思？",
+    "options": [
+     "记分牌",
+     "首开纪录、改写比分",
+     "恢复进展、演变"
+    ],
+    "answer": 0,
+    "explain": "el marcador = 记分牌"
+   }
+  ],
+  "real": true
+ },
+ {
+  "id": "PG-NS-IN017",
+  "cat": "injury",
+  "level": "B1",
+  "club": "巴萨",
+  "title": "费尔明医疗公告",
+  "source": "巴塞罗那官网",
+  "url": "https://www.fcbarcelona.es/es/futbol/primer-equipo/noticias/4409783/",
+  "context": "巴萨官网医疗公告：费尔明·洛佩斯右腿比目鱼肌小伤，休养约两周。",
+  "paras": [
+   {
+    "es": "El jugador del primer equipo Fermín López tiene una pequeña lesión en el sóleo de la pierna derecha y el tiempo de recuperación aproximado será de dos semanas.",
+    "zh": "一线队球员费尔明·洛佩斯右腿比目鱼肌有轻微损伤，预计恢复时间约两周。",
+    "words": [
+     {
+      "w": "el jugador",
+      "m": "球员",
+      "form": [
+       "El jugador"
+      ]
+     }
+    ]
+   },
+   {
+    "es": "Esta temporada, el '16' azulgrana se ha convertido en centenario con el primer equipo. Unos 100 partidos que ha llegado, en parte, gracias a los 15 que ha acumulado en sus botas esta temporada. Nueve han sido desde la titularidad. Ofreciendo siempre trabajo y energía en la presión y peligro ofensivo, el andaluz ha marcado un total de siete tantos esta temporada. El último fue en el Spotify Camp Nou, en la victoria contra el Athletic Club.",
+    "zh": "本赛季，这位红蓝16号在一线队达成百场里程碑。这100场部分归功于他本赛季出场的15次，其中9次首发。这位安达卢西亚球员始终在逼抢中贡献拼劲与能量，并带来进攻威胁，本赛季共打进7球，最后一球是在 Spotify 诺坎普对毕尔巴鄂竞技的胜利中取得的。",
+    "words": [
+     {
+      "w": "la victoria",
+      "m": "胜利",
+      "form": [
+       "la victoria"
+      ]
+     },
+     {
+      "w": "siempre",
+      "m": "总是",
+      "form": [
+       "siempre"
+      ]
+     }
+    ]
+   }
+  ],
+  "quiz": [],
+  "real": true
+ },
+ {
+  "id": "PG-NS-IN018",
+  "cat": "injury",
+  "level": "B1",
+  "club": "巴萨",
+  "title": "达尼·奥尔莫医疗公告",
+  "source": "巴塞罗那官网",
+  "url": "https://www.fcbarcelona.es/es/futbol/primer-equipo/noticias/4381108/",
+  "context": "巴萨官网医疗公告：奥尔莫左腿比目鱼肌肌肉损伤，无结缔组织受累。",
+  "paras": [
+   {
+    "es": "El jugador Dani Olmo sufre una lesión muscular en el sóleo de la pierna izquierda, sin afectación conectiva. El tiempo de recuperación dependerá de la evolución.",
+    "zh": "球员达尼·奥尔莫左腿比目鱼肌肌肉损伤，未累及结缔组织。恢复时间将视其进展而定。",
+    "words": [
+     {
+      "w": "una lesion muscular",
+      "m": "肌肉伤病",
+      "form": [
+       "una lesión muscular"
+      ]
+     },
+     {
+      "w": "la evolucion",
+      "m": "恢复进展、演变",
+      "form": [
+       "la evolución"
+      ]
+     },
+     {
+      "w": "el jugador",
+      "m": "球员",
+      "form": [
+       "El jugador"
+      ]
+     }
+    ]
+   },
+   {
+    "es": "Esta temporada, Dani Olmo ha jugado 10 partidos entre la Liga (8) y la Champions (2), en los que marcó en la victoria ante el Getafe. También ha realizado dos asistencias a la competición doméstica.",
+    "zh": "本赛季，达尼·奥尔莫在联赛（8场）和欧冠（2场）共出场10次，在对赫塔费的胜利中破门，还在国内联赛贡献两次助攻。",
+    "words": [
+     {
+      "w": "la victoria",
+      "m": "胜利",
+      "form": [
+       "la victoria"
+      ]
+     },
+     {
+      "w": "la liga",
+      "m": "联赛",
+      "form": [
+       "la Liga"
+      ]
+     },
+     {
+      "w": "tambien",
+      "m": "也",
+      "form": [
+       "También"
+      ]
+     }
+    ]
+   }
+  ],
+  "quiz": [
+   {
+    "q": "文中「la evolucion」是什么意思？",
+    "options": [
+     "表示惊讶的语气",
+     "肌肉伤病",
+     "恢复进展、演变"
+    ],
+    "answer": 2,
+    "explain": "la evolucion = 恢复进展、演变"
+   }
+  ],
+  "real": true
+ },
+ {
+  "id": "PG-NS-IN019",
+  "cat": "injury",
+  "level": "B1",
+  "club": "巴萨",
+  "title": "埃娃·帕约尔右膝后外侧损伤",
+  "source": "巴塞罗那官网",
+  "url": "https://www.fcbarcelona.es/es/futbol/primer-equipo/noticias/4381359/",
+  "context": "巴萨官网医疗公告：女足前锋帕约尔右膝后外侧损伤，保守治疗。",
+  "paras": [
+   {
+    "es": "La jugadora del primer equipo Ewa Pajor se ha sometido esta mañana a pruebas médicas complementarias en la Ciudad Deportiva Joan Gamper, que constatan una lesión en el complejo posterolateral de la rodilla derecha sin otras lesiones asociadas.",
+    "zh": "一线队球员埃娃·帕约尔今天上午在胡安·甘伯体育城接受了补充医学检查，确认右膝后外侧损伤，无其他伴随损伤。",
+    "words": []
+   },
+   {
+    "es": "El tratamiento será conservador con un tiempo estimado de recuperación de entre 4 y 6 semanas.",
+    "zh": "治疗方式为保守治疗，预计恢复时间4到6周。",
+    "words": []
+   }
+  ],
+  "quiz": [],
+  "real": true
+ },
+ {
+  "id": "PG-NS-IN020",
+  "cat": "injury",
+  "level": "B1",
+  "club": "巴萨",
+  "title": "拉明·亚马尔医疗公告",
+  "source": "巴塞罗那官网",
+  "url": "https://www.fcbarcelona.es/es/futbol/primer-equipo/noticias/4375425/",
+  "context": "巴萨官网医疗公告：亚马尔耻骨不适复发，缺席对塞维利亚比赛。",
+  "paras": [
+   {
+    "es": "Las molestias en el pubis que arrastra el jugador Lamine Yamal han reaparecido tras el partido contra el PSG. Es baja frente al Sevilla y el tiempo estimado de recuperación es de 2-3 semanas.",
+    "zh": "球员拉明·亚马尔的耻骨不适在对巴黎圣日耳曼的比赛后复发。他将缺席对塞维利亚的比赛，预计恢复时间2到3周。",
+    "words": [
+     {
+      "w": "las molestias",
+      "m": "不适、疼痛",
+      "form": [
+       "Las molestias"
+      ]
+     },
+     {
+      "w": "el jugador",
+      "m": "球员",
+      "form": [
+       "el jugador"
+      ]
+     },
+     {
+      "w": "el partido",
+      "m": "比赛",
+      "form": [
+       "el partido"
+      ]
+     }
+    ]
+   },
+   {
+    "es": "Esta temporada el 10 de La Masia acumula cinco apariciones con el FC Barcelona; cuatro de Liga y una de Champions League. Tres asistencias y dos goles son los registros de un delantero que concentra peligro y desequilibrio cuando tiene el balón en sus pies. Un talento con el que Hansi Flick ya no había podido contar a lo largo de cuatro partidos anteriores por estas molestias en el pubis.",
+    "zh": "本赛季这位拉玛西亚10号已为巴萨出场5次，联赛4场、欧冠1场，贡献3次助攻和2个进球。这位前锋拿球时总能制造危险和突破。由于耻骨不适，此前4场比赛弗利克都无法使用这位天才球员。",
+    "words": [
+     {
+      "w": "el balon",
+      "m": "足球（球）",
+      "form": [
+       "el balón"
+      ]
+     },
+     {
+      "w": "la masia",
+      "m": "拉玛西亚（巴萨青训营）",
+      "form": [
+       "La Masia"
+      ]
+     }
+    ]
+   }
+  ],
+  "quiz": [
+   {
+    "q": "文中「el balon」是什么意思？",
+    "options": [
+     "拉玛西亚（巴萨青训营）",
+     "足球（球）",
+     "不适、疼痛"
+    ],
+    "answer": 1,
+    "explain": "el balon = 足球（球）"
+   }
+  ],
+  "real": true
+ }
+]

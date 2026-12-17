@@ -1,0 +1,52 @@
+[
+ {
+  "cat": "transfer",
+  "club": "西甲",
+  "level": "B1",
+  "urls": [
+   "https://www.laliga.com/noticias/descubre-cuando-se-van-a-jugar-los-derbis-de-la-temporada-2022-23",
+   "https://www.laliga.com/noticias/sigue-el-minuto-a-minuto-de-los-fichajes-de-invierno",
+   "https://www.laliga.com/noticias/fichajes-del-real-madrid-y-el-fc-barcelona-2023-2024-laliga",
+   "https://www.laliga.com/noticias/asi-ha-sido-el-mercado-de-fichajes-de-invierno-de-laliga-ea-sports-23-24",
+   "https://www.laliga.com/noticias/repasa-el-mercado-de-fichajes-de-invierno-de-laliga-hypermotion-23-24"
+  ]
+ },
+ {
+  "cat": "injury",
+  "club": "西甲",
+  "level": "B1",
+  "urls": [
+   "https://www.laliga.com/noticias/celebracion-de-la-fiesta-de-los-valores-en-el-regreso-de-laliga-genuine-a-burgos",
+   "https://www.laliga.com/noticias/un-estudio-impulsado-desde-laliga-sobre-prevencion-de-lesiones-recibe-el-premio-internacional-al-mejor-articulo-cientifico-del-ano-en-medicina-del-deporte",
+   "https://www.laliga.com/noticias/operacion-judicial-bloquea-14-plataformas-de-streaming-ilegal-con-millones-de-usuarios-pagos-en-america-latina",
+   "https://www.laliga.com/noticias/laliga-respalda-la-lucha-contra-la-pirateria-audiovisual-en-latinoamerica-con-la-operacion-tarjeta-roja"
+  ]
+ },
+ {
+  "cat": "academy",
+  "club": "西甲",
+  "level": "B1",
+  "urls": [
+   "https://www.laliga.com/noticias/finaliza-el-primer-curso-de-la-academia-residencial-femenina-de-futbol-puesta-en-marcha-en-la-india-por-laliga-la-fundacion-laliga-y-la-fundacion-vicente-ferrer",
+   "https://www.laliga.com/noticias/laliga-y-el-comite-organizador-de-los-juegos-europeos-cracovia-malopolska-2023-colaboraran-para-promocionar-los-juegos",
+   "https://www.laliga.com/noticias/ano-uno-del-plan-de-canteras-de-laliga-resultados-por-encima-de-las-expectativas-con-mas-de-un-20percent-de-crecimiento",
+   "https://www.laliga.com/noticias/los-canteranos-de-laliga-tienen-el-mayor-valor-de-mercado-en-europa-1460-millones-de-euros",
+   "https://www.laliga.com/noticias/laliga-impulsa-la-profesionalizacion-de-las-areas-de-psicologia-de-cantera-con-la-celebracion-de-su-primer-foro-especializado"
+  ]
+ },
+ {
+  "cat": "coach",
+  "club": "西甲",
+  "level": "B1",
+  "urls": [
+   "https://www.laliga.com/noticias/jose-luis-oltra-deja-de-ser-entrenador-del-cf-fuenlabrada",
+   "https://www.laliga.com/noticias/juan-carlos-carcedo-deja-de-ser-entrenador-de-la-ud-ibiza",
+   "https://www.laliga.com/noticias/paco-jemez-nuevo-entrenador-del-ud-ibiza",
+   "https://www.laliga.com/noticias/mendilibar-nuevo-entrenador-del-deportivo-alaves",
+   "https://www.laliga.com/noticias/el-cadiz-cf-pone-fin-a-la-etapa-de-alvaro-cervera-en-el-banquillo",
+   "https://www.laliga.com/noticias/el-cd-lugo-confirma-a-hernan-perez-como-nuevo-tecnico",
+   "https://www.laliga.com/noticias/ernesto-valverde-nuevo-entrenador-del-athletic-club",
+   "https://www.laliga.com/noticias/jon-perez-bolo-deja-de-ser-entrenador-del-real-oviedo"
+  ]
+ }
+]

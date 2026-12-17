@@ -1,0 +1,186 @@
+{
+ "transfer": [
+  {
+   "cat": "transfer",
+   "club": "皇马",
+   "level": "B1",
+   "urls": [
+    "https://www.realmadrid.com/es-ES/noticias/futbol/primer-equipo/actualidad/protagonistas-en-la-sesion-de-firmas-en-pamplona-14-02-2025",
+    "https://www.realmadrid.com/es-ES/noticias/futbol/primer-equipo/actualidad/gonzalo-celebro-su-hat-trick-con-el-balon-firmado-por-sus-companeros-05-01-2026",
+    "https://www.realmadrid.com/es-ES/noticias/futbol/primer-equipo/actualidad/x-y-x-protagonistas-en-la-sesion-de-firmas-en-elche-23-11-2025",
+    "https://www.realmadrid.com/es-ES/noticias/futbol/primer-equipo/actualidad/modric-y-guler-protagonistas-en-la-sesion-de-firmas-en-gran-canaria-02-03-2024",
+    "https://www.realmadrid.com/es-ES/noticias/futbol/cantera-masculina/actualidad/presentacion-cadetes-a-y-b-19-08-2025",
+    "https://www.realmadrid.com/es-ES/noticias/futbol/primer-equipo/actualidad/x-y-x-protagonistas-en-la-sesion-de-firmas-en-vigo-06-03-2026",
+    "https://www.realmadrid.com/es-ES/noticias/futbol/cantera-masculina/actualidad/presentacion-real-madrid-castilla-16-07-2025",
+    "https://www.realmadrid.com/es-ES/noticias/futbol/primer-equipo/fichajes/asi-juega-camavinga",
+    "https://www.realmadrid.com/es-ES/noticias/futbol/primer-equipo/actualidad/endrick-firmo-su-contrato-con-el-real-madrid-27-07-2024",
+    "https://www.realmadrid.com/es-ES/noticias/futbol/primer-equipo/actualidad/rudiger-y-brahim-protagonistas-en-la-sesion-de-firmas-en-sevilla",
+    "https://www.realmadrid.com/es-ES/noticias/futbol/primer-equipo/actualidad/comunicado-oficial-presentacion-de-trent-alexander-arnold-11-06-2025"
+   ]
+  },
+  {
+   "cat": "transfer",
+   "club": "巴萨",
+   "level": "B1",
+   "urls": [
+    "https://www.fcbarcelona.es/es/club/noticias/4517823/el-fc-barcelona-y-la-ue-olot-firman-un-nuevo-convenio-de-colaboracion",
+    "https://www.fcbarcelona.es/es/club/noticias/4517823/el-fc-barcelona-y-la-ue-olot-firman-un-nuevo-convenio-de-colaboracion",
+    "https://www.fcbarcelona.es/es/club/noticias/4517823/el-fc-barcelona-y-la-ue-olot-firman-un-nuevo-convenio-de-colaboracion",
+    "https://www.fcbarcelona.es/es/club/noticias/4517823/el-fc-barcelona-y-la-ue-olot-firman-un-nuevo-convenio-de-colaboracion",
+    "https://www.fcbarcelona.es/es/club/noticias/4517823/el-fc-barcelona-y-la-ue-olot-firman-un-nuevo-convenio-de-colaboracion",
+    "https://www.fcbarcelona.es/es/club/noticias/4517823/el-fc-barcelona-y-la-ue-olot-firman-un-nuevo-convenio-de-colaboracion",
+    "https://www.fcbarcelona.es/es/club/noticias/4517823/el-fc-barcelona-y-la-ue-olot-firman-un-nuevo-convenio-de-colaboracion",
+    "https://www.fcbarcelona.es/es/club/noticias/4517823/el-fc-barcelona-y-la-ue-olot-firman-un-nuevo-convenio-de-colaboracion",
+    "https://www.fcbarcelona.es/es/club/noticias/4517823/el-fc-barcelona-y-la-ue-olot-firman-un-nuevo-convenio-de-colaboracion"
+   ]
+  },
+  {
+   "cat": "transfer",
+   "club": "西甲",
+   "level": "B1",
+   "urls": [
+    "https://www.laliga.com/noticias/la-sentencia-del-juzgado-de-madrid-no-avala-el-abandonado-proyecto-de-la-superliga-europea",
+    "https://www.laliga.com/noticias/laliga-y-vicente-del-bosque-football-academy-firman-un-convenio-para-impulsar-la-mallorca-international-football-cup",
+    "https://www.laliga.com/noticias/luis-helguera-director-deportivo-de-ud-las-palmas-revela-como-utilizan-trabajan-los-datos-de-beyond-stats-para-analizar-posibles-nuevos-fichajes",
+    "https://www.laliga.com/noticias/23-titulos-y-466-millones-en-traspasos-entre-otros-datos-un-analisis-de-laliga-demuestra-el-valor-de-apostar-por-la-cantera"
+   ]
+  }
+ ],
+ "injury": [
+  {
+   "cat": "injury",
+   "club": "皇马",
+   "level": "B1",
+   "urls": [
+    "https://www.realmadrid.com/es-ES/noticias/futbol/primer-equipo/actualidad/asi-llego-el-1-1-recuperacion-de-bellingham-y-definicion-de-vini-jr",
+    "https://www.realmadrid.com/es-ES/noticias/futbol/primer-equipo/actualidad/courtois-baja-de-ultima-hora-25-10-2026",
+    "https://www.realmadrid.com/es-ES/noticias/futbol/primer-equipo/actualidad/benzema-vamos-a-trabajar-y-a-continuar-para-ganar-titulos-esta-temporada",
+    "https://www.realmadrid.com/es-ES/noticias/futbol/primer-equipo/actualidad/vini-jr-estoy-muy-contento-por-los-goles-pero-triste-por-mis-companeros-lesionados-09-11-2024",
+    "https://www.realmadrid.com/es-ES/noticias/futbol/primer-equipo/personalidades/asensio-somos-muy-solidos-y-trabajamos-bien-como-equipo",
+    "https://www.realmadrid.com/es-ES/noticias/futbol/primer-equipo/actualidad/vini-jr-hay-que-seguir-trabajando-para-hacer-grandes-cosas-esta-temporada",
+    "https://www.realmadrid.com/es-ES/noticias/futbol/primer-equipo/actualidad/el-1-0-recuperacion-de-carreras-pase-de-brahim-y-definicion-de-gonzalo-14-05-2026",
+    "https://www.realmadrid.com/es-ES/noticias/futbol/primer-equipo/actualidad/modri-baja-de-ultima-hora-en-la-convocatoria",
+    "https://www.realmadrid.com/es-ES/noticias/futbol/primer-equipo/actualidad/militao-baja-de-ultima-hora-en-la-convocatoria",
+    "https://www.realmadrid.com/es-ES/noticias/futbol/primer-equipo/personalidades/vini-jr-baja-de-ultima-hora-en-la-convocatoria",
+    "https://www.realmadrid.com/es-ES/noticias/futbol/primer-equipo/actualidad/mourinho-visita-a-asencio-tras-la-operacion-01-10-2026"
+   ]
+  },
+  {
+   "cat": "injury",
+   "club": "巴萨",
+   "level": "B1",
+   "urls": [
+    "https://www.fcbarcelona.es/es/noticias/4517699/el-actual-10-azulgrana-lamine-yamal-nombrado-embajador-de-buena-voluntad-de-unicef",
+    "https://www.fcbarcelona.es/es/noticias/4513903/victoria-muy-trabajada-del-femenino-ante-la-fundacion-marianao",
+    "https://www.fcbarcelona.es/es/noticias/4513903/victoria-muy-trabajada-del-femenino-ante-la-fundacion-marianao",
+    "https://www.fcbarcelona.es/es/noticias/4517699/el-actual-10-azulgrana-lamine-yamal-nombrado-embajador-de-buena-voluntad-de-unicef",
+    "https://www.fcbarcelona.es/es/noticias/4517699/el-actual-10-azulgrana-lamine-yamal-nombrado-embajador-de-buena-voluntad-de-unicef",
+    "https://www.fcbarcelona.es/es/noticias/4517699/el-actual-10-azulgrana-lamine-yamal-nombrado-embajador-de-buena-voluntad-de-unicef",
+    "https://www.fcbarcelona.es/es/noticias/4517699/el-actual-10-azulgrana-lamine-yamal-nombrado-embajador-de-buena-voluntad-de-unicef",
+    "https://www.fcbarcelona.es/es/noticias/4517699/el-actual-10-azulgrana-lamine-yamal-nombrado-embajador-de-buena-voluntad-de-unicef",
+    "https://www.fcbarcelona.es/es/noticias/4513903/victoria-muy-trabajada-del-femenino-ante-la-fundacion-marianao"
+   ]
+  },
+  {
+   "cat": "injury",
+   "club": "西甲",
+   "level": "B1",
+   "urls": [
+    "https://www.laliga.com/noticias/nota-informativa-sobre-la-operacion-de-venta-de-barca-studios-por-parte-del-fc-barcelona",
+    "https://www.laliga.com/noticias/un-estudio-impulsado-desde-laliga-sobre-prevencion-de-lesiones-recibe-el-premio-internacional-al-mejor-articulo-cientifico-del-ano-en-medicina-del-deporte",
+    "https://www.laliga.com/noticias/declaracion-institucional-conjunta-de-laliga-y-la-embajada-de-brasil",
+    "https://www.laliga.com/noticias/laliga-se-personara-en-la-operacion-conifera"
+   ]
+  }
+ ],
+ "academy": [
+  {
+   "cat": "academy",
+   "club": "皇马",
+   "level": "B1",
+   "urls": [
+    "https://www.realmadrid.com/es-ES/noticias/futbol/cantera-femenina/actualidad/el-real-madrid-b-arranco-la-pretemporada-29-07-2025",
+    "https://www.realmadrid.com/es-ES/noticias/futbol/cantera-masculina/actualidad/fin-de-semana-de-la-cantera-21-02-2025",
+    "https://www.realmadrid.com/es-ES/noticias/futbol/cantera-masculina/actualidad/fin-de-semana-de-la-cantera-02-02-2024",
+    "https://www.realmadrid.com/es-ES/noticias/futbol/cantera-masculina/actualidad/el-cadete-b-campeon-del-grupo-1-de-la-division-de-honor-17-05-2025",
+    "https://www.realmadrid.com/es-ES/noticias/futbol/cantera-masculina/cronicas/cronica-villarreal-b-castilla-jornada-3-liga-07-09-2024",
+    "https://www.realmadrid.com/es-ES/noticias/futbol/cantera-masculina/actualidad/el-juvenil-a-se-medira-al-athletic-club-en-los-cuartos-de-final-de-la-copa-de-campeones-28-04-2026",
+    "https://www.realmadrid.com/es-ES/noticias/futbol/cantera-masculina/actualidad/once-inicial-del-castilla-frente-al-fuenlabrada-17-05-2025",
+    "https://www.realmadrid.com/es-ES/noticias/futbol/cantera-femenina/actualidad/fin-de-semana-de-la-cantera-femenina-14-02-2025",
+    "https://www.realmadrid.com/es-ES/noticias/futbol/cantera-masculina/malaga-castilla-exigente-salida-para-el-filial",
+    "https://www.realmadrid.com/es-ES/noticias/futbol/cantera-masculina/actualidad/carrillo-hemos-trabajado-muy-bien-esta-pretemporada",
+    "https://www.realmadrid.com/es-ES/noticias/futbol/cantera-masculina/actualidad/san-fernando-castilla-cuarta-salida-consecutiva"
+   ]
+  },
+  {
+   "cat": "academy",
+   "club": "巴萨",
+   "level": "B1",
+   "urls": [
+    "https://www.fcbarcelona.es/es/club/noticias/4512797/el-fc-barcelona-lanza-en-collectibol-la-generacion-de-oro-una-coleccion-digital-exclusiva-inspirada-en-la-masia-y-vinculada-a-piezas-fisicas-de-oro-de-18-quilates",
+    "https://www.fcbarcelona.es/es/club/noticias/4512797/el-fc-barcelona-lanza-en-collectibol-la-generacion-de-oro-una-coleccion-digital-exclusiva-inspirada-en-la-masia-y-vinculada-a-piezas-fisicas-de-oro-de-18-quilates",
+    "https://www.fcbarcelona.es/es/club/noticias/4512797/el-fc-barcelona-lanza-en-collectibol-la-generacion-de-oro-una-coleccion-digital-exclusiva-inspirada-en-la-masia-y-vinculada-a-piezas-fisicas-de-oro-de-18-quilates",
+    "https://www.fcbarcelona.es/es/club/noticias/4512797/el-fc-barcelona-lanza-en-collectibol-la-generacion-de-oro-una-coleccion-digital-exclusiva-inspirada-en-la-masia-y-vinculada-a-piezas-fisicas-de-oro-de-18-quilates",
+    "https://www.fcbarcelona.es/es/club/noticias/4512797/el-fc-barcelona-lanza-en-collectibol-la-generacion-de-oro-una-coleccion-digital-exclusiva-inspirada-en-la-masia-y-vinculada-a-piezas-fisicas-de-oro-de-18-quilates",
+    "https://www.fcbarcelona.es/es/club/noticias/4512797/el-fc-barcelona-lanza-en-collectibol-la-generacion-de-oro-una-coleccion-digital-exclusiva-inspirada-en-la-masia-y-vinculada-a-piezas-fisicas-de-oro-de-18-quilates",
+    "https://www.fcbarcelona.es/es/club/noticias/4512797/el-fc-barcelona-lanza-en-collectibol-la-generacion-de-oro-una-coleccion-digital-exclusiva-inspirada-en-la-masia-y-vinculada-a-piezas-fisicas-de-oro-de-18-quilates",
+    "https://www.fcbarcelona.es/es/club/noticias/4512797/el-fc-barcelona-lanza-en-collectibol-la-generacion-de-oro-una-coleccion-digital-exclusiva-inspirada-en-la-masia-y-vinculada-a-piezas-fisicas-de-oro-de-18-quilates",
+    "https://www.fcbarcelona.es/es/club/noticias/4512797/el-fc-barcelona-lanza-en-collectibol-la-generacion-de-oro-una-coleccion-digital-exclusiva-inspirada-en-la-masia-y-vinculada-a-piezas-fisicas-de-oro-de-18-quilates"
+   ]
+  },
+  {
+   "cat": "academy",
+   "club": "西甲",
+   "level": "B1",
+   "urls": [
+    "https://www.laliga.com/noticias/la-asociacion-del-deporte-espanol-y-laliga-impulsan-su-acuerdo-de-colaboracion-con-la-formacion-de-profesionales-de-las-federaciones",
+    "https://www.laliga.com/noticias/la-hkmu-firma-un-acuerdo-de-colaboracion-con-laliga-para-impulsar-la-formacion-ejecutiva-en-el-sector-deportivo",
+    "https://www.laliga.com/noticias/laliga-y-condepor-culminan-con-exito-el-programa-intensivo-de-formacion-de-entrenadores-en-honduras",
+    "https://www.laliga.com/noticias/laliga-y-la-mfl-colaboran-en-una-formacion-de-alto-nivel-para-entrenadores-de-futbol"
+   ]
+  }
+ ],
+ "coach": [
+  {
+   "cat": "coach",
+   "club": "皇马",
+   "level": "B1",
+   "urls": [
+    "https://www.realmadrid.com/es-ES/noticias/futbol/primer-equipo/actualidad/ancelotti-primer-entrenador-en-alcanzar-los-200-partidos-en-la-champions-07-04-2024",
+    "https://www.realmadrid.com/es-ES/noticias/futbol/primer-equipo/actualidad/florentino-perez-esto-es-fruto-de-los-jugadores-del-entrenador-y-de-los-aficionados",
+    "https://www.realmadrid.com/es-ES/noticias/futbol/cantera-masculina/actualidad/los-entrenadores-y-capitanes-del-juvenil-a-y-el-betis-posaron-con-la-copa-de-campeones",
+    "https://www.realmadrid.com/es-ES/noticias/futbol/primer-equipo/actualidad/inside-real-madrid-el-calentamiento-de-courtois-desde-los-ojos-del-entrenador-del-porteros-luis-llopis-27-06-2025",
+    "https://www.realmadrid.com/es-ES/noticias/futbol/primer-equipo/actualidad/ancelotti-recibe-el-premio-al-mejor-entrenador-italiano-de-la-temporada-pasada-24-03-2025",
+    "https://www.realmadrid.com/es-ES/noticias/futbol/primer-equipo/actualidad/ancelotti-el-entrenador-con-mas-supercopas-de-europa",
+    "https://www.realmadrid.com/es-ES/noticias/futbol/primer-equipo/actualidad/ancelotti-mejor-entrenador-del-mundo-en-2022-para-la-iffhs",
+    "https://www.realmadrid.com/es-ES/noticias/futbol/primer-equipo-femenino/actualidad/los-entrenadores-y-las-capitanas-posaron-con-la-supercopa-de-espana-25-01-2025",
+    "https://www.realmadrid.com/es-ES/noticias/futbol/primer-equipo/actualidad/mourinho-5o-entrenador-con-mas-partidos-en-el-real-madrid-28-11-2026"
+   ]
+  },
+  {
+   "cat": "coach",
+   "club": "巴萨",
+   "level": "B1",
+   "urls": [
+    "https://www.fcbarcelona.es/es/futbol/primer-equipo/noticias/4513881/hansi-flick-mejor-entrenador-de-la-liga",
+    "https://www.fcbarcelona.es/es/futbol/primer-equipo/noticias/4513881/hansi-flick-mejor-entrenador-de-la-liga",
+    "https://www.fcbarcelona.es/es/futbol/primer-equipo/noticias/4513881/hansi-flick-mejor-entrenador-de-la-liga",
+    "https://www.fcbarcelona.es/es/futbol/primer-equipo/noticias/4513881/hansi-flick-mejor-entrenador-de-la-liga",
+    "https://www.fcbarcelona.es/es/futbol/primer-equipo/noticias/4513881/hansi-flick-mejor-entrenador-de-la-liga",
+    "https://www.fcbarcelona.es/es/futbol/primer-equipo/noticias/4513881/hansi-flick-mejor-entrenador-de-la-liga",
+    "https://www.fcbarcelona.es/es/futbol/primer-equipo/noticias/4513881/hansi-flick-mejor-entrenador-de-la-liga"
+   ]
+  },
+  {
+   "cat": "coach",
+   "club": "西甲",
+   "level": "B1",
+   "urls": [
+    "https://www.laliga.com/noticias/manuel-pellegrini-mejor-entrenador-de-laliga-ea-sports-en-marzo",
+    "https://www.laliga.com/noticias/asier-garitano-nuevo-entrenador-del-cd-tenerife",
+    "https://www.laliga.com/noticias/ernesto-valverde-mejor-entrenador-de-laliga-ea-sports-en-febrero",
+    "https://www.laliga.com/noticias/laliga-consolida-su-liderazgo-en-innovacion-aplicada-al-futbol-con-su-proyecto-de-football-intelligence-para-entrenadores-de-elite-sin-equipo"
+   ]
+  }
+ ]
+}

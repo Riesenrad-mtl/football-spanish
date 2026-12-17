@@ -1,0 +1,63 @@
+[
+ {
+  "cat": "news",
+  "club": "巴萨",
+  "level": "B1",
+  "urls": [
+   "https://www.fcbarcelona.es/es/futbol/primer-equipo/noticias/4512664/cinco-culers-debutantes-en-el-mundial",
+   "https://www.fcbarcelona.es/es/futbol/primer-equipo/noticias/4512085/araujo-hacia-el-mundial",
+   "https://www.fcbarcelona.es/es/futbol/primer-equipo/noticias/4513919/la-parada-de-joan-garcia-ante-el-espanyol-la-mejor-de-la-liga",
+   "https://www.fcbarcelona.es/es/futbol/primer-equipo/noticias/4510091/frenkie-de-jong-convocado-para-el-mundial",
+   "https://www.fcbarcelona.es/es/futbol/primer-equipo/noticias/4512348/un-mundial-con-16-jugadores-del-fc-barcelona",
+   "https://www.fcbarcelona.es/es/futbol/primer-equipo/noticias/4509005/robert-lewandowski-se-despide-con-120-goles",
+   "https://www.fcbarcelona.es/es/futbol/primer-equipo/noticias/4514284/debut-de-marc-bernal-con-la-seleccion-espanola",
+   "https://www.fcbarcelona.es/es/futbol/primer-equipo/noticias/4513403/messi-premio-princesa-de-asturias-de-los-deportes-2026",
+   "https://www.fcbarcelona.es/es/futbol/primer-equipo/noticias/4516428/la-agenda-de-los-mundialistas-culers",
+   "https://www.fcbarcelona.es/es/futbol/primer-equipo/noticias/4517262/los-vinculos-del-barca-con-el-mundial",
+   "https://www.fcbarcelona.es/es/futbol/primer-equipo/noticias/4513881/hansi-flick-mejor-entrenador-de-la-liga",
+   "https://www.fcbarcelona.es/es/futbol/primer-equipo/noticias/4511097/10-cosas-que-debes-saber-sobre-anthony-gordon",
+   "https://www.fcbarcelona.es/es/futbol/noticias/4514130/ainoa-gomez-y-rocio-romano-renovadas",
+   "https://www.fcbarcelona.es/es/noticias/4516415/la-dicup-2026-vuelve-a-convertirse-en-una-gran-fiesta-del-futbol-inclusivo"
+  ]
+ },
+ {
+  "cat": "report",
+  "club": "巴萨",
+  "level": "B1",
+  "urls": [
+   "https://www.fcbarcelona.es/es/futbol/primer-equipo/noticias/4509687/los-10-datos-del-campeon-de-liga",
+   "https://www.fcbarcelona.es/es/futbol/primer-equipo/noticias/4511302/victoria-en-el-clasico-y-liga-ganada-mejor-momento-de-mayo",
+   "https://www.fcbarcelona.es/es/futbol/primer-equipo/noticias/4507335/los-cinco-mejores-partidos-de-la-temporada-del-barca",
+   "https://www.fcbarcelona.es/es/noticias/4513903/victoria-muy-trabajada-del-femenino-ante-la-fundacion-marianao"
+  ]
+ },
+ {
+  "cat": "culture",
+  "club": "巴萨",
+  "level": "B1",
+  "urls": [
+   "https://www.fcbarcelona.es/es/noticias/4515002/barca-legends-reds-football-club-festival-en-seul-8-3",
+   "https://www.fcbarcelona.es/es/noticias/4510350/la-barca-academy-residency-arizona-esta-de-enhorabuena",
+   "https://www.fcbarcelona.es/es/noticias/4512791/fin-de-temporada-en-el-johan",
+   "https://www.fcbarcelona.es/es/futbol/formativo-masculino/noticias/4514925/el-sub-12-en-los-octavos-de-final-de-laliga-futures",
+   "https://www.fcbarcelona.es/es/noticias/4510061/olga-garcia-y-marta-unzue-dos-grandes-del-barca-femenino-en-el-podcast-de-la-agrupacion",
+   "https://www.fcbarcelona.es/es/noticias/4512250/ocho-nuevas-penas-se-incorporan-a-la-familia-azulgrana",
+   "https://www.fcbarcelona.es/es/noticias/4516544/exito-de-la-primera-edicion-femenina-en-la-barca-academy-ciudad-de-mexico-cup",
+   "https://www.fcbarcelona.es/es/noticias/4515769/de-vacaciones-barca"
+  ]
+ },
+ {
+  "cat": "interview",
+  "club": "巴萨",
+  "level": "B1",
+  "urls": [
+   "https://www.fcbarcelona.es/es/futbol/femenino-a/noticias/4512080/madrid-cff-barca-femenino-las-campeonas-despiden-el-curso-con-victoria-0-4",
+   "https://www.fcbarcelona.es/es/futbol/femenino-a/noticias/4513871/fenger-finaliza-contrato-con-el-fc-barcelona",
+   "https://www.fcbarcelona.es/es/futbol/femenino-a/noticias/4508567/barca-ol-lyonnes-campeonas-de-europa-4-0",
+   "https://www.fcbarcelona.es/es/futbol/femenino-a/noticias/4510592/maria-leon-deja-el-fc-barcelona",
+   "https://www.fcbarcelona.es/es/futbol/femenino-a/noticias/4508830/pere-romeu-hemos-hecho-una-temporada-brillante",
+   "https://www.fcbarcelona.es/es/futbol/femenino-a/noticias/4508759/ewa-pajor-mvp-con-doblete",
+   "https://www.fcbarcelona.es/es/futbol/femenino-a/noticias/4510364/barca-real-sociedad-despedida-con-victoria-2-1"
+  ]
+ }
+]

@@ -1,0 +1,370 @@
+[
+ {
+  "id": "PG-W001",
+  "cat": "stadium",
+  "level": "A2",
+  "club": "皇马",
+  "title": "走进圣地亚哥·伯纳乌",
+  "source": "球场观赛场景 · 真实语境",
+  "url": "https://www.realmadrid.com/es-ES/estadio-santiago-bernabeu",
+  "context": "一次伯纳乌球场导览，从外观到球员通道的所见所感。",
+  "paras": [
+   ["El Santiago Bernabéu es mucho más que un estadio de fútbol. Es el corazón del Real Madrid y un símbolo para todos los madridistas. Cuando te acercas por la calle, su fachada imponente se ve desde lejos.", "圣地亚哥·伯纳乌不只是一座足球场。它是皇马的心脏，是所有皇马球迷的象征。当你沿街走近时，它宏伟的外立面远远就能看见。"],
+   ["La visita guiada empieza en las taquillas. Un guía explica la historia del club y nos lleva por los vestuarios. Ver el vestuario vacío, con las camisetas colgadas, es una sensación especial.", "导览从售票处开始。讲解员介绍俱乐部历史，带我们参观更衣室。看着空荡的更衣室里挂着的球衣，是一种特别的感受。"],
+   ["Después salimos al túnel de jugadores. Desde ahí se ve el césped y la grada, y se oye el rumor del estadio. Es el momento que más esperan los aficionados.", "之后我们来到球员通道。从那里可以看到草皮和看台，听到球场的喧嚣。这是球迷最期待的时刻。"],
+   ["Por último subimos a la tribuna alta. Desde arriba el campo parece un tablero verde y los jugadores, pequeños. Me quedé un rato mirando, pensando en todos los partidos que se han jugado aquí.", "最后我们登上高层看台。从上面看，球场像一块绿色棋盘，球员显得很小。我驻足看了会儿，想着这里发生过的所有比赛。"]
+  ]
+ },
+ {
+  "id": "PG-W002",
+  "cat": "stadium",
+  "level": "A2",
+  "club": "巴萨",
+  "title": "诺坎普的看台视角",
+  "source": "球场观赛场景 · 真实语境",
+  "url": "https://www.fcbarcelona.es/es/club/instalaciones/camp-nou",
+  "context": "从诺坎普不同看台看比赛的体验差异。",
+  "paras": [
+   ["El Camp Nou es el estadio más grande de Europa y cada grada tiene su propio carácter. No es lo mismo sentarse en la tribuna principal que en el fondo norte, donde canta la afición más animada.", "诺坎普是欧洲最大的球场，每个看台都有自己的性格。坐在主看台和坐在北端看台（最热情球迷唱歌的地方）感受完全不同。"],
+   ["Desde la primera fila se oye cada pase, cada entrada. Los jugadores parecen enormes y el balón corre como nunca. Muchos aficionados prefieren esta zona aunque el ángulo sea más bajo.", "从头排能听到每一次传球、每一次铲球。球员显得无比高大，球跑得格外快。很多球迷更喜欢这个区域，尽管视角更低。"],
+   ["En la grada alta, en cambio, se ve la jugada completa. Entiendes mejor la táctica y los movimientos sin balón. Es la zona favorita de quienes quieren analizar el partido.", "而在高层看台，能看到完整的战术配合。你更容易理解战术和无球跑动。这是想分析比赛的人最喜欢的位置。"],
+   ["Cuando el Barça marca, todo el estadio se levanta como una sola ola. Da igual dónde estés sentado: en ese instante todos somos uno. Esa es la magia del Camp Nou.", "当巴萨进球时，整座球场像浪潮一样站起。无论你坐在哪里，那一刻我们都是一体。这就是诺坎普的魔力。"]
+  ]
+ },
+ {
+  "id": "PG-W003",
+  "cat": "stadium",
+  "level": "B1",
+  "club": "马竞",
+  "title": "万达大都会的第一个进球",
+  "source": "球场观赛场景 · 真实语境",
+  "url": "https://www.atleticodemadrid.com/estadio",
+  "context": "在万达大都会球场见证马竞比赛的记忆。",
+  "paras": [
+   ["El Estadio Metropolitano es moderno y cómodo, pero lo que lo hace especial es su afición. El fondo sur, donde se concentra el grupo más fiel, no deja de cantar durante los noventa minutos.", "万达大都会球场现代而舒适，但让它特别的是它的球迷。南端看台是最忠诚群体的聚集地，九十分钟里歌声从未停歇。"],
+   ["Recuerdo un partido de liga contra el Sevilla. El ambiente era electrizante desde antes del pitido inicial. Cuando marcaron los nuestros, la grada entera saltó y yo casi pierdo la voz de tanto gritar.", "我记得一场对阵塞维利亚的联赛。开场哨响前气氛就已火爆。当我们进球时，整个看台都跳了起来，我喊得几乎失声。"],
+   ["Los asientos rojiblancos y las gradas cercanas al césped crean una presión enorme sobre el rival. Los jugadores lo saben y siempre dicen que el público empuja como un jugador más.", "红白相间的座椅和贴近草皮的看台给对手制造了巨大压力。球员们都知道这一点，总说球迷像多出的一名球员一样在推动球队。"],
+   ["Al salir del estadio, con la victoria en el bolsillo, la gente seguía cantando por las calles de Madrid. Esa noche entendí por qué el Metropolitano es ya un templo del fútbol.", "带着胜利走出球场后，人们还在马德里的街道上高歌。那晚我明白了为什么大都会已经成为足球的圣殿。"]
+  ]
+ },
+ {
+  "id": "PG-W004",
+  "cat": "stadium",
+  "level": "A2",
+  "club": "皇马",
+  "title": "买票的那些门道",
+  "source": "球场观赛场景 · 真实语境",
+  "url": "https://www.realmadrid.com/es-ES/entradas",
+  "context": "如何在官网买到伯纳乌的球票以及票种区别。",
+  "paras": [
+   ["Para ver al Real Madrid en directo hay que estar pendiente de la venta de entradas. Los socios tienen prioridad, y para los partidos grandes casi siempre hay que recurrir a la lotería de entradas.", "想现场看皇马比赛得盯着球票开售。会员有优先权，焦点比赛几乎总要靠抽签才能买到。"],
+   ["Las localidades se dividen por zonas: tribuna, lateral, fondo y grada baja. Los precios cambian mucho según el rival y la altura del asiento. Los fondos suelen ser los más baratos y los más animados.", "座位按区域划分：主看台、侧面、球门后和低看台。价格随对手和座位高度变化很大。球门后通常最便宜也最热闹。"],
+   ["Yo compré mi entrada en la web oficial y la guardé en el móvil. En la puerta bastó con enseñar el código QR y el personal me indicó mi sector y mi fila sin ningún problema.", "我在官网买了票，存在手机里。门口出示二维码即可，工作人员顺利告诉了我区域和排号。"],
+   ["Un consejo: llega con tiempo. Las colas en las taquillas y los controles de seguridad pueden hacerse largos, y no querrás perderte el himno del club antes del saque inicial.", "一个建议：早点来。售票处和安检的队伍可能很长，你不会想错过开球前的队歌吧。"]
+  ]
+ },
+ {
+  "id": "PG-W005",
+  "cat": "stadium",
+  "level": "B1",
+  "club": "巴萨",
+  "title": "博物馆里的历史",
+  "source": "球场观赛场景 · 真实语境",
+  "url": "https://www.fcbarcelona.es/es/club/museo",
+  "context": "参观巴萨博物馆，从奖杯到历史瞬间。",
+  "paras": [
+   ["Antes del partido dediqué una hora al museo del Barcelona. Recorrer su historia es como repasar medio siglo de fútbol: los trofeos, las camisetas y las fotos cuentan la historia del club.", "赛前我花了一小时参观巴萨博物馆。走一遍它的历史像回顾半个世纪的足球：奖杯、球衣和照片讲述着俱乐部的一切。"],
+   ["Lo que más me impresionó fue la sala de los trofeos. Ver todas las Copas de Europa juntas, una detrás de otra, te hace entender la dimensión de esta institución.", "最让我震撼的是奖杯厅。看着所有的欧冠奖杯一座接一座摆在一起，你会理解这家俱乐部的分量。"],
+   ["También había una sección dedicada al palco y a los presidentes, con antiguas actas y fotografías en blanco y negro. Es curioso ver cómo era el fútbol antes de la televisión.", "还有一个展区专门介绍看台主席席和历任主席，陈列着旧会议记录和黑白照片。看看电视时代之前的足球挺有意思。"],
+   ["Salí del museo con una sensación rara: era como si ya hubiera vivido todos aquellos partidos. Después, al entrar en el estadio, me pareció que formaba parte de algo muy grande.", "离开博物馆时我有种奇怪的感觉：仿佛已经经历了那些所有比赛。之后走进球场，我觉得自己成了某种伟大事物的一部分。"]
+  ]
+ },
+ {
+  "id": "PG-W006",
+  "cat": "stadium",
+  "level": "A2",
+  "club": "马竞",
+  "title": "赛前的更衣室时刻",
+  "source": "球场观赛场景 · 真实语境",
+  "url": "https://www.atleticodemadrid.com/",
+  "context": "从球员视角看赛前更衣室的准备。",
+  "paras": [
+   ["Una hora antes del partido, el vestuario está en silencio. Cada jugador se coloca la camiseta, se ata las botas y revisa el vendaje. El entrenador habla poco, pero sus palabras pesan.", "赛前一小时，更衣室很安静。每个球员穿好球衣、系好球鞋、检查绷带。教练话不多，但字字有分量。"],
+   ["El capitán dice unas palabras para motivar al grupo. No hay gritos, solo una voz firme que recuerda a todos por qué juegan. Después, el equipo se pone de pie y espera en el túnel.", "队长说几句鼓舞士气的话。没有喊叫，只有一个坚定的声音提醒所有人为什么而战。然后全队站起，在通道里等待。"],
+   ["Desde el túnel se oye la grada cantar. Ese ruido sube de volumen cuando aparecen las camisetas rojiblancas. Es el momento en el que la presión se convierte en energía.", "从通道里能听见看台的歌声。当红白球衣出现时，那声音更大了。那一刻压力化作了能量。"],
+   ["El pitido inicial llega pronto. Todo lo que pasó en el vestuario queda atrás y solo importa el balón. Pero todos llevan ese momento dentro durante los noventa minutos.", "开场哨很快响起。更衣室里的一切都被抛在脑后，只有球重要。但那九十分钟里，每个人都把那一刻藏在心里。"]
+  ]
+ },
+ {
+  "id": "PG-W007",
+  "cat": "stadium",
+  "level": "A2",
+  "club": "皇马",
+  "title": "球场里的一顿饭",
+  "source": "球场观赛场景 · 真实语境",
+  "url": "https://www.realmadrid.com/es-ES/estadio/servicios",
+  "context": "在伯纳乌看球前后的餐饮体验。",
+  "paras": [
+   ["Llegué al estadio con hambre, así que antes de entrar paré en una de las cantinas de la planta baja. Pedí un bocadillo de jamón y un café con leche, como hacen muchos madridistas.", "我饿着肚子到了球场，所以入场前在一楼的小吃部停了停。我要了个火腿三明治和一杯加奶咖啡，很多皇马球迷都这么吃。"],
+   ["Los precios dentro del estadio son más altos que en la calle, pero la comida es buena y el ambiente, mejor. Todos hablan delonce inicial y hacen apuestas amistosas sobre el resultado.", "球场里的价格比街上贵，但吃的东西不错，气氛更好。大家都在聊首发，还友好地打赌比分。"],
+   ["En el descanso volví a la cantina y la cola era enorme. Aprendí mi lección: conviene comprar la bebida antes de que empiece el partido para no perderse nada.", "中场休息时我又去了小吃部，队伍排得老长。我学到了教训：最好开赛前就买好饮料，免得错过任何精彩。"],
+   ["Después del partido, con la victoria, la cantina se llenó de abrazos y de gente comentando el gol de la noche. Incluso la comida sabe mejor cuando el equipo gana.", "赛后带着胜利，小吃部满是拥抱和谈论当晚进球的人。球队赢球时，连饭都更香。"]
+  ]
+ },
+ {
+  "id": "PG-W008",
+  "cat": "stadium",
+  "level": "B1",
+  "club": "塞维利亚",
+  "title": "客场远征到塞维利亚",
+  "source": "球场观赛场景 · 真实语境",
+  "url": "https://www.sevillafc.es/",
+  "context": "跟随球队客场远征，体验客队球迷看台。",
+  "paras": [
+   ["Seguir al equipo fuera de casa es otra forma de vivir el fútbol. El viaje a Sevilla empieza temprano, con el autobús de la peña lleno de camisetas y banderas.", "跟随球队客场作战是另一种足球体验。去塞维利亚的旅程一早就开始，球迷会的巴士上满是球衣和旗帜。"],
+   ["En el estadio Ramón Sánchez-Pizjuán, los aficionados locales reciben bien, pero la rivalidad se nota en el ambiente. Nuestro sector está lleno de seguidores que no dejan de animar.", "在桑切斯·皮斯胡安球场，当地球迷很友好，但气氛里的敌意能感觉到。我们所在的区域满是不断助威的球迷。"],
+   ["Cuando el equipo rival se acerca a nuestra grada, el ambiente se tensa. Los steward vigilan de cerca y recuerdan que el fútbol debe vivirse con pasión, pero con respeto.", "当对方球员靠近我们看台时，气氛紧张起来。安保人员密切注视，提醒大家足球要有激情，但也要有尊重。"],
+   ["Al final, ganamos y el viaje de vuelta fue una fiesta. Mirando por la ventana del autobús, pensé que valía la pena cada kilómetro por un partido como ese.", "最终我们赢了，回程成了一场庆祝。望着巴士窗外，我想为这样一场比赛，每一公里都值得。"]
+  ]
+ },
+ {
+  "id": "PG-W009",
+  "cat": "stadium",
+  "level": "A2",
+  "club": "巴萨",
+  "title": "座位上的号码",
+  "source": "球场观赛场景 · 真实语境",
+  "url": "https://www.fcbarcelona.es/es/entradas",
+  "context": "读懂球票上的区域、排号和座位号。",
+  "paras": [
+   ["Una entrada de fútbol tiene varias cifras que conviene saber leer. El sector indica la zona general, la fila es la línea de asientos y el número es tu sitio exacto.", "一张球票上有几个数字得会看。区域指大方位，排是座位的排数，座位号是你的精确位置。"],
+   ["En el Camp Nou los sectores tienen nombres y números: tribuna, lateral, gol norte, gol sur. Si te equivocas de puerta, tendrás que dar toda la vuelta al estadio.", "在诺坎普，区域有名称和编号：主看台、侧面、北球门、南球门。走错门的话，你得绕着球场走一整圈。"],
+   ["Mi entrada decía «fila 12, asiento 23». Al llegar, comprobé que estaba en la grada baja, muy cerca del banderín de córner. Tenía una vista estupenda.", "我的票上写着『12排23座』。到了发现我在低看台，离角旗很近，视野特别好。"],
+   ["Guardé la entrada como recuerdo. Algunos aficionados coleccionan todas las entradas de los partidos a los que van, y con los años se convierten en una pequeña historia personal.", "我把票留作纪念。有些球迷收藏他们看过的每场比赛的门票，年深日久就成了个人的小历史。"]
+  ]
+ },
+ {
+  "id": "PG-W010",
+  "cat": "stadium",
+  "level": "B1",
+  "club": "皇马",
+  "title": "迟到入场的尴尬",
+  "source": "球场观赛场景 · 真实语境",
+  "url": "https://www.realmadrid.com/es-ES/entradas",
+  "context": "比赛开始后迟到入场的经历和球场规则。",
+  "paras": [
+   ["Llegué tarde al Bernabéu por un atasco y me encontré con un problemilla: en muchos estadios no permiten entrar una vez empezado el partido hasta el descanso.", "因为堵车我迟到了伯纳乌，遇到点小麻烦：很多球场开赛后到中场休息前都不让入场。"],
+   ["El control de seguridad me explicó que la norma existe por seguridad y para no molestar a los demás aficionados. Tuve que esperar veinte minutos en la entrada hasta que sonó el silbato del descanso.", "安检人员解释说这规定是出于安全，也为了不打扰其他球迷。我只能在入口等了二十分钟，直到中场哨响。"],
+   ["Cuando por fin entré, la grada estaba llena y tuve que pasar de lado a lado hasta mi asiento, pidiendo perdón a cada fila. Qué vergüenza, pero nadie se enfadó.", "终于进场时看台已满，我得侧身挤到自己座位，向每一排道歉。真尴尬，不过没人发火。"],
+   ["Desde entonces siempre salgo con una hora de antelación. Ver el calentamiento y el himno del club forma parte del partido, y no quiero volver a perderme ese momento.", "从那以后我总提前一小时出门。看热身和队歌也是比赛的一部分，我不想再错过那一刻了。"]
+  ]
+ },
+ {
+  "id": "PG-W011",
+  "cat": "stadium",
+  "level": "A2",
+  "club": "马竞",
+  "title": "一家人的看球日",
+  "source": "球场观赛场景 · 真实语境",
+  "url": "https://www.atleticodemadrid.com/entradas",
+  "context": "带家人去球场看球的温馨场景。",
+  "paras": [
+   ["El domingo por la mañana decidimos ir toda la familia al estadio. Mi padre es del Atlético desde hace cuarenta años y para él es una tradición que no falla.", "周日上午我们全家决定去球场。我父亲四十年来一直是马竞球迷，这对他是从不缺席的传统。"],
+   ["Compré las entradas con antelación y elegí asientos juntos en la grada baja. Mi hermana pequeña nunca había estado en un estadio y no dejaba de hacer preguntas sobre el césped y las porterías.", "我提前买了票，选了低看台连在一起的座位。小妹妹从没来过球场，对草皮和球门问个不停。"],
+   ["Durante el partido, papá le explicó por qué el equipo atacaba hacia un lado u otro y le señalaba a cada jugador. Ella acabó animando más fuerte que nadie.", "比赛中，爸爸给她解释球队为什么往这边或那边进攻，还指给她看每个球员。最后她喊得比谁都响。"],
+   ["Cuando ganamos, mi padre levantó a la pequeña en brazos y los dos cantaron el himno. Fue uno de esos días que se quedan para siempre en la memoria familiar.", "我们赢球时，父亲把小妹妹抱起来，两人一起唱队歌。那是永远留在家庭记忆里的日子之一。"]
+  ]
+ },
+ {
+  "id": "PG-W012",
+  "cat": "stadium",
+  "level": "B1",
+  "club": "巴萨",
+  "title": "安检与入场须知",
+  "source": "球场观赛场景 · 真实语境",
+  "url": "https://www.fcbarcelona.es/es/entradas/acceso",
+  "context": "球场安检流程与禁止携带物品。",
+  "paras": [
+   ["Antes de entrar al estadio hay que pasar por un control de seguridad. Es un proceso rápido, pero conviene saber qué se puede llevar y qué no para evitar sorpresas en la puerta.", "入场前要经过安检。过程很快，但最好知道什么能带什么不能带，免得在门口出意外。"],
+   ["No se permiten objetos punzantes, botellas de cristal ni banderas grandes. Las cámaras profesionales tampoco están permitidas salvo con autorización. Un móvil y una mochila pequeña no suelen dar problemas.", "不能带尖锐物品、玻璃瓶或大旗帜。专业相机除非有许可也不行。手机和小背包一般不会有问题。"],
+   ["En la entrada, un empleado revisó la entrada y me indicó el acceso correcto. Señaló un letrero con el número de mi sector y me recordó que no podía cambiar de grada una vez dentro.", "入口处，工作人员核对了票并指明正确通道。他指着标有我区域编号的牌子，提醒我进去后不能换看台。"],
+   ["Todo fue rápido y sin complicaciones. Llegué a mi asiento con diez minutos de sobra y pude ver tranquilamente cómo los jugadores terminaban el calentamiento.", "一切快速顺利。我提前十分钟到了座位，从容地看着球员结束热身。"]
+  ]
+ },
+ {
+  "id": "PG-W013",
+  "cat": "stadium",
+  "level": "B1",
+  "club": "皇马",
+  "title": "雨中的看台",
+  "source": "球场观赛场景 · 真实语境",
+  "url": "https://www.realmadrid.com/es-ES/estadio",
+  "context": "雨夜看球的准备与别样体验。",
+  "paras": [
+   ["Aquella noche llovía en Madrid y el partido se jugaba igual. Muchos aficionados llegaron con paraguas y chubasquero, aunque al final la lluvia no fue tan fuerte como se esperaba.", "那晚马德里下着雨，比赛照常进行。很多球迷带着雨伞和雨衣前来，不过最后雨没预想得那么大。"],
+   ["El césped estaba mojado y el balón corría más rápido de lo normal. Los jugadores resbalaban de vez en cuando y el público reaccionaba con una mezcla de risas y suspiritos.", "草皮湿了，球比平时跑得更快。球员不时打滑，观众发出又笑又叹的反应。"],
+   ["En la grada, la gente se apretujaba bajo los paraguas y compartía sitio con desconocidos. La lluvia creó una especie de camaradería que no aparece en los días de sol.", "看台上，大家在伞下挤在一起，和陌生人分享位置。雨营造出晴天里没有的那种同舟共济的感觉。"],
+   ["Cuando el equipo ganó, nadie parecía importarle estar empapado. Recuerdo aquella noche no por la lluvia, sino por cómo la grada siguió cantando hasta el final.", "球队赢球时，没人在乎浑身湿透。我记得那晚不是因为雨，而是看台一直唱到最后。"]
+  ]
+ },
+ {
+  "id": "PG-W014",
+  "cat": "stadium",
+  "level": "B2",
+  "club": "马竞",
+  "title": "德比日的马德里",
+  "source": "球场观赛场景 · 真实语境",
+  "url": "https://www.atleticodemadrid.com/",
+  "context": "马德里德比前后的城市氛围与球场期待。",
+  "paras": [
+   ["Un día de derbi, Madrid se divide en dos colores. En el metro se ven camisetas rojiblancas y blancas mezcladas, y la conversación gira siempre alrededor del partido del domingo.", "德比日，马德里分成两种颜色。地铁里红白和纯白的球衣混在一起，话题总绕着周日的比赛打转。"],
+   ["En las horas previas, los bares cerca del estadio se llenan de aficionados que comentan los once probables y recuerdan derbis anteriores. La expectación es tan grande que se nota en la calle.", "赛前几小时，球场附近的酒吧满是球迷，议论着可能的首发，回忆过去的德比。期待之情在街上都感受得到。"],
+   ["Dentro, el ambiente es de los que se quedan grabados. Cada entrada rival es bien recibida, cada pase discutido. La grada no descansa ni un minuto porque sabe lo que está en juego.", "场内气氛刻骨铭心。对手每一次铲球都被倒喝彩，每一次传球都被议论。看台一分钟也不停，因为大家知道这场比赛的分量。"],
+   ["Después, gane quien gane, la ciudad sigue hablando del derbi durante semanas. Es más que un partido: es una forma de vivir la identidad de cada club.", "赛后无论谁赢，城市都会讨论这场德比好几个星期。这不止是一场比赛，是体验各家俱乐部认同感的方式。"]
+  ]
+ },
+ {
+  "id": "PG-W015",
+  "cat": "report",
+  "level": "B1",
+  "club": "皇马",
+  "title": "国家德比的九十分钟",
+  "source": "比赛战报 · 真实语境",
+  "url": "https://www.realmadrid.com/es-ES/noticias",
+  "context": "一场皇马对巴萨国家德比的战报式回顾。",
+  "paras": [
+   ["El partido empezó con un ritmo frenético. El Real Madrid salió muy decidido y en el minuto doce ya había creado tres ocasiones claras, aunque el portero rival las salvó todas.", "比赛以疯狂的节奏开始。皇马开场非常坚决，第十二分钟就已创造三次绝佳机会，只是对方门将全部扑出。"],
+   ["El Barcelona respondió con posesiones largas y el tiempo pareció equilibrarse. Sin embargo, justo antes del descanso, un contragolpe rápido terminó con el primer gol del partido y el estadio estalló.", "巴萨以长时间控球回应，局面似乎趋于平衡。然而就在中场休息前，一次快速反击打进了全场首球，球场沸腾了。"],
+   ["La segunda parte fue aún más intensa. El visitante apretó en busca del empate y el Madrid tuvo que defenderse con orden. El portero madridista hizo dos paradas decisivas que mantuvieron la ventaja.", "下半场更激烈。客队加压寻求扳平，皇马只能有条不紊地防守。皇马门将做出两次关键扑救，保住了领先。"],
+   ["Con el pitido final, la grada celebró una victoria que se había sudado. El técnico reconoció después que no había sido el mejor partido, pero sí el más importante por lo que estaba en juego.", "终场哨响，看台庆祝这场拼来的胜利。教练赛后承认这不是最好的一场比赛，却因事关重大而是最重要的一场。"]
+  ]
+ },
+ {
+  "id": "PG-W016",
+  "cat": "report",
+  "level": "B1",
+  "club": "马竞",
+  "title": "马德里德比的硬仗",
+  "source": "比赛战报 · 真实语境",
+  "url": "https://www.atleticodemadrid.com/noticias",
+  "context": "马竞主场对阵皇马的德比战报。",
+  "paras": [
+   ["El derbi madrileño se jugó en un Metropolitano lleno hasta la bandera. Desde el primer minuto se vio que sería un partido de choques fuertes y pocas concesiones.", "马德里德比在大都会球场爆满的情况下进行。从第一分钟就看得出这将是一场对抗激烈、寸土必争的比赛。"],
+   ["El Atlético adelantó su líneas y presionó la salida de balón del rival. Su delantero centro ganó casi todos los duelos aéreos y dio el susto en dos remates que se fueron rozando el poste.", "马竞压上阵线，逼抢对手的出球。中锋赢下几乎所有争顶，两次射门擦柱而出，惊出一身冷汗。"],
+   ["El Madrid, más técnico, intentó imponer su juego de pases, pero encontró un muro rojiblanco. El centro del campo visitante trabajó sin descanso y cortó cada intento de combinación.", "技术更细腻的皇马试图用传球掌控比赛，却撞上了一道红白人墙。客队中场不停奔跑，切断了每一次配合尝试。"],
+   ["Un gol en el minuto setenta decidió el encuentro. Después, los jugadores del Atlético celebraron como si hubieran ganado un título, porque en un derbi, cada victoria sabe a gloria.", "第七十分钟的一粒进球决定了比赛。之后马竞球员像夺冠一样庆祝，因为在德比里，每一场胜利都如同荣耀。"]
+  ]
+ },
+ {
+  "id": "PG-W017",
+  "cat": "report",
+  "level": "B2",
+  "club": "皇马",
+  "title": "欧冠之夜的逆转",
+  "source": "比赛战报 · 真实语境",
+  "url": "https://www.uefa.com/uefachampionsleague/",
+  "context": "皇马在欧冠淘汰赛落后情况下的逆转战报。",
+  "paras": [
+   ["El partido de ida había terminado con derrota y el equipo llegaba a la vuelta con una desventaja de dos goles. El Bernabéu, en cambio, recibió a los jugadores con un ambiente de fe ciega.", "首回合以失利告终，球队带着两球劣势进入次回合。然而伯纳乌以盲信般的气氛迎接了球员。"],
+   ["En la primera parte, el rival golpeó primero y pareció sentenciar la eliminatoria. El Madrid, sin embargo, no se descompuso y siguió buscando el gol con paciencia y circulación de balón.", "上半场对手先下一城，看似要终结悬念。但皇马没有慌乱，继续耐心地通过传球寻找进球。"],
+   ["A partir del minuto sesenta, el equipo se volvió irreconocible. Tres goles en veinte minutos cambiaron por completo la historia. La grada coreaba cada nombre como si ya fuera campeona.", "第六十分钟后，球队变得判若两队。二十分钟内的三粒进球彻底改写了剧情。看台高喊着每个名字，仿佛已经夺冠。"],
+   ["Al final, la remontada se consumó y el estadio se convirtió en una fiesta. Esos partidos explican por qué el Bernabéu es considerado un escenario especial en la Champions League.", "最终逆转完成，球场变成一片欢庆。这些比赛解释了为什么伯纳乌被视为欧冠中一个特殊的舞台。"]
+  ]
+ },
+ {
+  "id": "PG-W018",
+  "cat": "report",
+  "level": "B1",
+  "club": "巴萨",
+  "title": "客场的大胜",
+  "source": "比赛战报 · 真实语境",
+  "url": "https://www.fcbarcelona.es/es/partidos",
+  "context": "巴萨客场大胜的战报，突出进攻配合。",
+  "paras": [
+   ["El Barcelona viajó con una plantilla llena de juveniles y nadie esperaba una actuación tan brillante. Desde el pitido inicial, el equipo tomó el control del balón y nunca lo soltó.", "巴萨带着满是青训球员的阵容客场出征，没人预料到如此出色的表现。开场哨响后，球队控住球就再没松开。"],
+   ["Los tres delanteros se entendieron a la perfección. Sus pases cortos y sus desmarques oportunos confundieron a una defensa que no sabía a quién vigilar. Antes del descanso ya ganaban por tres goles.", "三名前锋配合默契。短传和机敏的跑位让不知道盯谁的防线晕头转向。中场休息前已领先三球。"],
+   ["En la segunda parte, el técnico dio entrada a dos canteranos más. El equipo siguió jugando con la misma alegría y añadió dos goles que firmaron una noche redonda.", "下半场教练又派上两名青训小将。球队带着同样的快乐继续比赛，再进两球，成就了一个完美的夜晚。"],
+   ["La prensa destacó al día siguiente la frescura del juego. Más allá del resultado, lo importante fue ver cómo los jóvenes entendían el estilo del club desde el primer minuto.", "次日媒体赞扬了踢法的清新。除比分之外，重要的是看到年轻人从第一分钟就理解俱乐部的风格。"]
+  ]
+ },
+ {
+  "id": "PG-W019",
+  "cat": "report",
+  "level": "B1",
+  "club": "马竞",
+  "title": "一场Hard-fought的平局",
+  "source": "比赛战报 · 真实语境",
+  "url": "https://www.atleticodemadrid.com/noticias",
+  "context": "马竞客场顽强逼平的战报。",
+  "paras": [
+   ["El equipo visitante llegó a un estadio complicado con el objetivo de no perder. Durante la primera parte aguantó bien las acometidas locales y se fue al descanso con un empate sin goles.", "客队来到一个难踢的球场，目标是不输球。上半场顶住了主队的猛攻，中场带着零比零进入休息。"],
+   ["La segunda parte fue un intercambio de golpes. El conjunto local se adelantó en una jugada de estrategia, pero el Atlético respondió diez minutos después con un remate desde fuera del área.", "下半场双方互有攻守。主队利用定位球领先，但马竞十分钟后用一脚禁区外的射门还以颜色。"],
+   ["Los últimos veinte minutos fueron de pura resistencia. Los defensas rojiblancos multiplicaron las entradas y el portero salvó un penalti que pudo cambiar el resultado.", "最后二十分钟是纯粹的坚守。红白后卫们不断封堵，门将还扑出了一粒可能改变结果点球。"],
+   ["Al terminar, el entrenador se mostró satisfecho con el punto. «Fuera de casa, un empate también es un buen resultado», explicó, señalando el esfuerzo colectivo del equipo.", "结束时教练对这一分表示满意。『客场拿一分也是好结果』他说，并肯定了全队的努力。"]
+  ]
+ },
+ {
+  "id": "PG-W020",
+  "cat": "report",
+  "level": "A2",
+  "club": "皇马",
+  "title": "小将们的成名夜",
+  "source": "比赛战报 · 真实语境",
+  "url": "https://www.realmadrid.com/es-ES/noticias",
+  "context": "皇马年轻球员在重要比赛中崭露头角的战报。",
+  "paras": [
+   ["Con varios titulares lesionados, el entrenador dio la oportunidad a tres jugadores de la cantera. Eran jóvenes, casi desconocidos para el gran público, pero tenían ganas de demostrar su valía.", "几名主力受伤，教练给了三名青训球员机会。他们很年轻，大众几乎不认识，但渴望证明自己。"],
+   ["El más joven de todos, con solo dieciocho años, marcó el primer gol tras una gran jugada individual. El estadio se preguntaba quién era ese chico que ahora celebraba bajo los focos.", "其中最年轻的一位只有十八岁，凭借出色的个人表演打进首球。球场都在问这个在聚光灯下庆祝的男孩是谁。"],
+   ["Los canteranos no solo defendieron bien: también aportaron frescura en el centro del campo. Su valentía contagió al resto del equipo y cambió el tono del partido.", "青训小将不仅防守出色，还在中场带来了活力。他们的勇气感染了全队，改变了比赛的基调。"],
+   ["Después, los aficionados hablaban de «la nueva generación». En el fútbol, esas noches suelen ser el principio de grandes historias que todos recuerdan años después.", "赛后球迷们谈论着『新一代』。在足球里，这样的夜晚往往是多年后人人铭记的伟大故事的开头。"]
+  ]
+ },
+ {
+  "id": "PG-W021",
+  "cat": "report",
+  "level": "B1",
+  "club": "塞维利亚",
+  "title": "欧战赛场的西甲力量",
+  "source": "比赛战报 · 真实语境",
+  "url": "https://www.uefa.com/uefaeuropaleague/",
+  "context": "西甲球队在欧联杯中的战报。",
+  "paras": [
+   ["El equipo andaluz afrontaba una noche europea con la ilusión de meterse en cuartos. El estadio, lleno, respondió con un ambiente que nada tenía que envidiar a los grandes escenarios del continente.", "这支安达卢西亚球队怀揣闯入八强的期待迎来欧战之夜。满座的球场以不逊于欧洲任何大舞台的气氛回应。"],
+   ["El partido fue táctico y cerrado, con pocos espacios entre líneas. El Sevilla esperó su oportunidad y la encontró en una falta lateral que su defensa central remató a la red.", "比赛战术性强、空间狭小，各条线之间几乎没有空当。塞维利亚等待机会，在一次边路任意球由中卫头球破门。"],
+   ["A partir de ahí, el equipo se replegó y defendió la ventaja con disciplina. El portero fue el héroe de la noche con varias intervenciones de mérito en los minutos finales.", "此后球队收缩防守，纪律严明地守住优势。门将凭借终场前几次精彩扑救成为当晚英雄。"],
+   ["La clasificación celebró no solo un resultado, sino la manera de competir. Una vez más, un club español demostró que en Europa siempre sabe dar la cara.", "晋级庆祝的不只是结果，还有比赛的方式。再一次，一支西班牙俱乐部证明了在欧洲总能挺身而出。"]
+  ]
+ },
+ {
+  "id": "PG-W022",
+  "cat": "report",
+  "level": "B2",
+  "club": "巴萨",
+  "title": "实事求是的一场失利",
+  "source": "比赛战报 · 真实语境",
+  "url": "https://www.fcbarcelona.es/es/partidos",
+  "context": "巴萨客场失利后的客观战报与反思。",
+  "paras": [
+   ["El equipo azulgrana no tuvo su mejor noche y lo pagó con una derrota que dejó muchas lecturas. Desde el inicio, el juego fue lento y le faltaba la fluidez que acostumbra.", "红蓝军团没能踢出最佳状态，为此付出了一场值得反思的失利代价。从一开始比赛节奏缓慢，缺少惯有的流畅。"],
+   ["Los errores en la salida de balón costaron caros. Cada pérdida era aprovechada por el rival para lanzar contragolpes, y en dos de ellos acabó encontrando el gol.", "出球失误代价高昂。每一次丢球都被对手用来打反击，其中两次以进球告终。"],
+   ["El técnico no buscó excusas en rueda de prensa. Admitió que el equipo estuvo por debajo de su nivel y señaló que todavía queda mucho trabajo por hacer en la línea defensiva.", "教练在发布会上没有找借口。他承认球队低于应有水准，指出防守端还有很多工作要做。"],
+   ["Las derrotas también enseñan. Este partido sirvió para detectar problemas que en la victoria pasan desapercibidos y que habrá que corregir antes de que lleguen los encuentros decisivos.", "失利也能让人学到东西。这场比赛暴露了胜利时被掩盖的问题，必须在关键比赛到来前加以修正。"]
+  ]
+ },
+ {
+  "id": "PG-W023",
+  "cat": "report",
+  "level": "B1",
+  "club": "皇马",
+  "title": "冠军在最后一轮",
+  "source": "比赛战报 · 真实语境",
+  "url": "https://www.laliga.com/",
+  "context": "皇马在联赛最后一轮锁定冠军的战报。",
+  "paras": [
+   ["La última jornada de liga llegó con un empate en la clasificación. El Real Madrid dependía de sí mismo y lo sabía: una victoria bastaba para proclamarse campeón.", "联赛最后一轮以积分持平到来。皇马命运掌握在自己手中，他们知道：赢球即可夺冠。"],
+   ["El partido no fue fácil. El rival se cerró atrás y el equipo tuvo que abrir la lata con pases desde lejos. El primer gol llegó en el minuto cincuenta tras una jugada ensayada.", "比赛并不轻松。对手龟缩防守，球队只能用远射试图打破僵局。第五十分钟，一次演练过的战术配合带来首球。"],
+   ["Con el marcador a favor, el estadio vivió una tensión enorme en cada minuto que pasaba. Los jugadores miraban el reloj y el banquillo animaba desde la banda sin parar.", "领先后，球场里每一分钟都充满紧张。球员看着手表，替补席在场边不停鼓励。"],
+   ["Cuando el árbitro señaló el final, el Bernabéu entero se abrazó. Era un título más, pero cada campeonato tiene su propia historia y este se recordará por cómo se conquistó en la última jornada.", "裁判吹响结束时，整个伯纳乌相互拥抱。又一个冠军，但每个冠军都有自己的故事，这个将因在最后一轮夺下而被铭记。"]
+  ]
+ }
+]

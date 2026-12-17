@@ -1,0 +1,46 @@
+[
+ {
+  "cat": "transfer",
+  "club": "西甲",
+  "level": "B1",
+  "urls": [
+   "https://www.laliga.com/noticias/la-sentencia-del-juzgado-de-madrid-no-avala-el-abandonado-proyecto-de-la-superliga-europea",
+   "https://www.laliga.com/noticias/laliga-y-vicente-del-bosque-football-academy-firman-un-convenio-para-impulsar-la-mallorca-international-football-cup",
+   "https://www.laliga.com/noticias/luis-helguera-director-deportivo-de-ud-las-palmas-revela-como-utilizan-trabajan-los-datos-de-beyond-stats-para-analizar-posibles-nuevos-fichajes",
+   "https://www.laliga.com/noticias/23-titulos-y-466-millones-en-traspasos-entre-otros-datos-un-analisis-de-laliga-demuestra-el-valor-de-apostar-por-la-cantera"
+  ]
+ },
+ {
+  "cat": "injury",
+  "club": "西甲",
+  "level": "B1",
+  "urls": [
+   "https://www.laliga.com/noticias/nota-informativa-sobre-la-operacion-de-venta-de-barca-studios-por-parte-del-fc-barcelona",
+   "https://www.laliga.com/noticias/un-estudio-impulsado-desde-laliga-sobre-prevencion-de-lesiones-recibe-el-premio-internacional-al-mejor-articulo-cientifico-del-ano-en-medicina-del-deporte",
+   "https://www.laliga.com/noticias/declaracion-institucional-conjunta-de-laliga-y-la-embajada-de-brasil",
+   "https://www.laliga.com/noticias/laliga-se-personara-en-la-operacion-conifera"
+  ]
+ },
+ {
+  "cat": "academy",
+  "club": "西甲",
+  "level": "B1",
+  "urls": [
+   "https://www.laliga.com/noticias/la-asociacion-del-deporte-espanol-y-laliga-impulsan-su-acuerdo-de-colaboracion-con-la-formacion-de-profesionales-de-las-federaciones",
+   "https://www.laliga.com/noticias/la-hkmu-firma-un-acuerdo-de-colaboracion-con-laliga-para-impulsar-la-formacion-ejecutiva-en-el-sector-deportivo",
+   "https://www.laliga.com/noticias/laliga-y-condepor-culminan-con-exito-el-programa-intensivo-de-formacion-de-entrenadores-en-honduras",
+   "https://www.laliga.com/noticias/laliga-y-la-mfl-colaboran-en-una-formacion-de-alto-nivel-para-entrenadores-de-futbol"
+  ]
+ },
+ {
+  "cat": "coach",
+  "club": "西甲",
+  "level": "B1",
+  "urls": [
+   "https://www.laliga.com/noticias/manuel-pellegrini-mejor-entrenador-de-laliga-ea-sports-en-marzo",
+   "https://www.laliga.com/noticias/asier-garitano-nuevo-entrenador-del-cd-tenerife",
+   "https://www.laliga.com/noticias/ernesto-valverde-mejor-entrenador-de-laliga-ea-sports-en-febrero",
+   "https://www.laliga.com/noticias/laliga-consolida-su-liderazgo-en-innovacion-aplicada-al-futbol-con-su-proyecto-de-football-intelligence-para-entrenadores-de-elite-sin-equipo"
+  ]
+ }
+]

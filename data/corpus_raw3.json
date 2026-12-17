@@ -1,0 +1,674 @@
+[
+ {
+  "id": "PG-Z001",
+  "cat": "grammar",
+  "level": "A2",
+  "club": "综合",
+  "title": "ser 和 estar 怎么说球队状态",
+  "source": "足球场景语法 · 真实语境",
+  "url": "",
+  "context": "两个'是'的区别，用球队场景一次搞懂。",
+  "paras": [
+   [
+    "El Madrid es un club grande. Aquí usamos «es» porque hablamos de una característica permanente, de lo que el club es.",
+    "皇马是一家大俱乐部。这里用 es，因为我们说的是永久特征、俱乐部是什么。"
+   ],
+   [
+    "Hoy el equipo está contento porque ganó el partido. Usamos «está» para un estado temporal, algo que cambia.",
+    "今天球队很开心，因为赢了比赛。我们用 está 表示暂时的状态、会变的东西。"
+   ],
+   [
+    "El estadio está lleno y la grada está muy animada. Son momentos del partido, no rasgos fijos del lugar.",
+    "球场满座，看台气氛热烈。这些是比赛的时刻，不是场所的固定特征。"
+   ],
+   [
+    "En resumen: «es» para lo que algo es, «está» para cómo está en un momento dado.",
+    "总结：es 表示'是什么'，está 表示'此刻怎么样'。"
+   ]
+  ]
+ },
+ {
+  "id": "PG-Z002",
+  "cat": "grammar",
+  "level": "A2",
+  "club": "综合",
+  "title": "过去时讲一场比赛",
+  "source": "足球场景语法 · 真实语境",
+  "url": "",
+  "context": "战报里大量使用过去时，学会它就读懂比赛。",
+  "paras": [
+   [
+    "Ayer jugamos un partido muy bonito. Ganamos por dos a uno y marcamos en la segunda parte.",
+    "昨天我们踢了一场很棒的比赛。我们二比一获胜，在下半场进了球。"
+   ],
+   [
+    "El delantero corrió, recibió el pase y disparó. El balón entró en la red y la grada gritó de alegría.",
+    "前锋奔跑、接球、射门。球进了网，看台欢呼。"
+   ],
+   [
+    "El portero hizo una gran parada, pero no pudo evitar el gol. El árbitro pitó el final del partido.",
+    "门将做出精彩扑救，但没能阻止进球。裁判吹响比赛结束的哨声。"
+   ],
+   [
+    "Después celebramos la victoria con los amigos. Fue un día inolvidable para todos.",
+    "之后我们和朋友庆祝胜利。对大家来说那是难忘的一天。"
+   ]
+  ]
+ },
+ {
+  "id": "PG-Z003",
+  "cat": "grammar",
+  "level": "A2",
+  "club": "综合",
+  "title": "将来时聊下一场比赛",
+  "source": "足球场景语法 · 真实语境",
+  "url": "",
+  "context": "预测比赛时常用的将来时表达。",
+  "paras": [
+   [
+    "Mañana jugaremos contra un equipo difícil. Será un partido muy intenso desde el primer minuto.",
+    "明天我们将对阵一支强队。从第一分钟起就会是一场激烈的比赛。"
+   ],
+   [
+    "El entrenador preparará la alineación y los jugadores descansarán bien antes del encuentro.",
+    "教练会准备首发阵容，球员们赛前会好好休息。"
+   ],
+   [
+    "Creo que ganaremos, pero el rival también tiene buenos jugadores. Veremos qué pasa en el campo.",
+    "我认为我们会赢，但对手也有好球员。场上会发生什么，我们拭目以待。"
+   ],
+   [
+    "Después del partido, analizaremos el resultado y pensaremos en la siguiente jornada.",
+    "赛后我们会分析结果，考虑下一轮比赛。"
+   ]
+  ]
+ },
+ {
+  "id": "PG-Z004",
+  "cat": "grammar",
+  "level": "B1",
+  "club": "综合",
+  "title": "条件句：如果赢了会怎样",
+  "source": "足球场景语法 · 真实语境",
+  "url": "",
+  "context": "'如果……就……'在足球评论里很常见。",
+  "paras": [
+   [
+    "Si el equipo gana hoy, subirá al primer puesto de la clasificación. Todo depende del resultado.",
+    "如果球队今天赢球，就会升到积分榜首位。一切取决于结果。"
+   ],
+   [
+    "Si marcamos pronto, el partido será más fácil. Pero si el rival se adelanta, tendremos que reaccionar.",
+    "如果我们早进球，比赛会更容易。但如果对手领先，我们就得反击。"
+   ],
+   [
+    "Si tuviera más tiempo, el entrenador cambiaría la táctica. Pero el partido ya está casi terminado.",
+    "如果有更多时间，教练会改变战术。但比赛快结束了。"
+   ],
+   [
+    "En fútbol, si trabajas bien cada día, los resultados llegan tarde o temprano.",
+    "足球里，如果每天好好训练，结果迟早会到来。"
+   ]
+  ]
+ },
+ {
+  "id": "PG-Z005",
+  "cat": "grammar",
+  "level": "B1",
+  "club": "综合",
+  "title": "比较级：谁更强",
+  "source": "足球场景语法 · 真实语境",
+  "url": "",
+  "context": "比较两队、两名球员时的表达。",
+  "paras": [
+   [
+    "Este equipo juega mejor que el anterior. Tiene más posesión y crea más ocasiones de gol.",
+    "这支球队比上一支踢得更好。控球更多，创造的机会也更多。"
+   ],
+   [
+    "El delantero es más rápido que el defensa, pero el defensa es más fuerte en el juego aéreo.",
+    "前锋比后卫更快，但后卫在争顶时更强。"
+   ],
+   [
+    "El partido fue más difícil de lo que esperábamos. El rival defendió muy bien.",
+    "比赛比我们预想的更难。对手防守得很好。"
+   ],
+   [
+    "Al final, ganó el equipo que jugó con más intensidad y precisión.",
+    "最终，踢得更有强度和精准的球队赢了。"
+   ]
+  ]
+ },
+ {
+  "id": "PG-Z006",
+  "cat": "grammar",
+  "level": "B1",
+  "club": "综合",
+  "title": "代词 lo / la / los 在球场",
+  "source": "足球场景语法 · 真实语境",
+  "url": "",
+  "context": "直接宾语代词让句子更地道。",
+  "paras": [
+   [
+    "¿Viste el partido? Sí, lo vi ayer por la noche. Fue muy emocionante.",
+    "你看比赛了吗？是的，我昨晚看了。非常激动人心。"
+   ],
+   [
+    "El balón estaba en el área y el delantero lo mandó a la red. Todos lo celebraron.",
+    "球在禁区里，前锋把它送进球门。大家都庆祝了它。"
+   ],
+   [
+    "A la portera la felicitaron después del partido. Hizo una actuación increíble.",
+    "赛后大家向女门将表示祝贺。她表现惊人。"
+   ],
+   [
+    "Los goles los marcó el mismo jugador. Fue su mejor partido de la temporada.",
+    "进球都是同一名球员打进的。那是他赛季最佳一战。"
+   ]
+  ]
+ },
+ {
+  "id": "PG-Z007",
+  "cat": "stadium",
+  "level": "A2",
+  "club": "综合",
+  "title": "球场里的各种位置",
+  "source": "球场观赛场景 · 真实语境",
+  "url": "",
+  "context": "球场设施的常用词。",
+  "paras": [
+   [
+    "El estadio tiene varias zonas: la grada, el césped, los vestuarios y la cantina.",
+    "球场有几个区域：看台、草皮、更衣室和小卖部。"
+   ],
+   [
+    "Los jugadores entran por el túnel y salen al terreno de juego antes del partido.",
+    "球员从球员通道进入，赛前走上球场。"
+   ],
+   [
+    "En la banda está el banquillo, donde se sientan los suplentes y el entrenador.",
+    "边线旁是替补席，替补球员和教练坐在那里。"
+   ],
+   [
+    "Después del partido, los aficionados se quedan en la grada cantando el himno.",
+    "赛后球迷留在看台唱队歌。"
+   ]
+  ]
+ },
+ {
+  "id": "PG-Z008",
+  "cat": "report",
+  "level": "B2",
+  "club": "皇马",
+  "title": "半场战报",
+  "source": "媒体战报 · 真实语境",
+  "url": "https://www.realmadrid.com/es-ES/noticias",
+  "context": "中场休息时战报怎么写？",
+  "paras": [
+   [
+    "Llegamos al descanso con ventaja mínima. El partido ha sido equilibrado y muy táctico.",
+    "我们以微弱优势进入中场休息。比赛势均力敌，战术性强。"
+   ],
+   [
+    "El equipo ha tenido la posesión, pero el rival ha defendido con orden y ha esperado su momento.",
+    "球队控制了球，但对手防守有序，等待时机。"
+   ],
+   [
+    "El portero ha hecho dos paradas importantes que mantienen el marcador.",
+    "门将做出两次关键扑救，保住了比分。"
+   ],
+   [
+    "En la segunda parte, todo puede cambiar. El entrenador ajustará la táctica en el vestuario.",
+    "下半场一切都会变。教练会在更衣室调整战术。"
+   ]
+  ]
+ },
+ {
+  "id": "PG-Z009",
+  "cat": "interview",
+  "level": "B1",
+  "club": "皇马",
+  "title": "球员谈失利",
+  "source": "球员专访 · 真实语境",
+  "url": "https://www.realmadrid.com/es-ES/noticias",
+  "context": "输球后球员怎么接受采访？",
+  "paras": [
+   [
+    "Pregunta: ¿Qué pasó en el partido? Respuesta: No jugamos bien y el rival fue mejor. Hay que aceptarlo.",
+    "问：比赛发生了什么？答：我们踢得不好，对手更强。必须接受。"
+   ],
+   [
+    "Pregunta: ¿Fue un error táctico? Respuesta: Quizá, pero sobre todo nos faltó intensidad en el centro del campo.",
+    "问：是战术失误吗？答：也许，但主要是中场强度不够。"
+   ],
+   [
+    "Pregunta: ¿Cómo se levantan después de una derrota? Respuesta: Trabajando y mirando hacia delante. No hay otra.",
+    "问：输球后如何振作？答：靠工作和向前看。别无他法。"
+   ],
+   [
+    "Pregunta: ¿Mensaje a la afición? Respuesta: Pedimos disculpas. Vamos a corregir los errores.",
+    "问：给球迷的话？答：我们道歉。我们会改正错误。"
+   ]
+  ]
+ },
+ {
+  "id": "PG-Z010",
+  "cat": "press",
+  "level": "B2",
+  "club": "皇马",
+  "title": "发布会谈年轻球员",
+  "source": "教练发布会 · 真实语境",
+  "url": "https://www.realmadrid.com/es-ES/noticias",
+  "context": "记者问青训球员时教练怎么答。",
+  "paras": [
+   [
+    "Pregunta: Un jugador joven está destacando. ¿Qué opinión le merece? Respuesta: Nos alegra mucho su progreso. Trabaja cada día.",
+    "问：一名年轻球员表现突出，您怎么看？答：他的进步让我们很高兴。他每天努力训练。"
+   ],
+   [
+    "Pregunta: ¿Tendrá minutos? Respuesta: Si sigue así, tendrá oportunidades. Se lo ha ganado.",
+    "问：他会获得上场时间吗？答：如果他继续这样，会有机会。这是他自己争取来的。"
+   ],
+   [
+    "Pregunta: ¿Es el futuro del equipo? Respuesta: Es parte del presente y del futuro. Por eso cuidamos la cantera.",
+    "问：他是球队的未来吗？答：他既是现在也是未来。所以我们重视青训。"
+   ],
+   [
+    "Pregunta: ¿Qué le falta? Respuesta: Experiencia, pero la irá ganando partido a partido.",
+    "问：他还缺什么？答：经验，但会在一场场比赛中积累。"
+   ]
+  ]
+ },
+ {
+  "id": "PG-Z011",
+  "cat": "news",
+  "level": "B1",
+  "club": "巴萨",
+  "title": "续约公告",
+  "source": "球队新闻 · 真实语境",
+  "url": "https://www.fcbarcelona.es/es/futbol/primer-equipo/noticias",
+  "context": "读懂球员续约新闻。",
+  "paras": [
+   [
+    "El club ha anunciado la renovación de un jugador clave. Ha ampliado su contrato por dos temporadas más.",
+    "俱乐部宣布续约一名关键球员。他把合同延长了两个赛季。"
+   ],
+   [
+    "El acuerdo se cerró después de varias semanas de negociaciones. Ambas partes están satisfechas.",
+    "协议经过数周谈判后达成。双方都很满意。"
+   ],
+   [
+    "El jugador ha declarado que está feliz en el club y que quiere seguir aportando al equipo.",
+    "球员表示他在俱乐部很开心，希望继续为球队做贡献。"
+   ],
+   [
+    "La directiva destaca su compromiso y su papel importante dentro y fuera del campo.",
+    "管理层赞扬他的承诺以及场内场外的重要作用。"
+   ]
+  ]
+ },
+ {
+  "id": "PG-Z012",
+  "cat": "champions",
+  "level": "B2",
+  "club": "皇马",
+  "title": "抽签后的发布会",
+  "source": "欧冠赛场 · 真实语境",
+  "url": "https://www.realmadrid.com/es-ES/noticias",
+  "context": "欧冠抽签后教练怎么说。",
+  "paras": [
+   [
+    "Tras el sorteo, el equipo conoce a su rival en octavos. Será un cruce exigente.",
+    "抽签后，球队知道了八分之一决赛的对手。这将是一次艰难的对决。"
+   ],
+   [
+    "El entrenador prefiere no hablar todavía del rival. Ahora solo piensa en la liga.",
+    "教练暂时不想谈对手。现在他只想联赛。"
+   ],
+   [
+    "La Champions es una competición especial y el club la respeta mucho. Cada partido es una final.",
+    "欧冠是一项特殊赛事，俱乐部非常尊重。每场比赛都是决赛。"
+   ],
+   [
+    "Los aficionados ya sueñan con otra noche europea en el Bernabéu.",
+    "球迷们已经梦想着伯纳乌的又一个欧战之夜。"
+   ]
+  ]
+ },
+ {
+  "id": "PG-Z013",
+  "cat": "culture",
+  "level": "B1",
+  "club": "皇马",
+  "title": "传奇球员的故事",
+  "source": "球队文化 · 真实语境",
+  "url": "https://www.realmadrid.com/es-ES/club/historia",
+  "context": "俱乐部如何讲述自己的传奇。",
+  "paras": [
+   [
+    "En la historia del club hay muchos jugadores que se convirtieron en leyendas. Sus nombres se recuerdan siempre.",
+    "俱乐部历史上许多球员成了传奇。他们的名字永远被铭记。"
+   ],
+   [
+    "Algunos llegaron muy jóvenes y se quedaron durante más de una década. Su dedicación es un ejemplo.",
+    "有些人很年轻就来到这里，一待就是十多年。他们的奉献是榜样。"
+   ],
+   [
+    "Los aficionados les recuerdan con cariño y sus camisetas siguen siendo populares hoy en día.",
+    "球迷亲切地记得他们，他们的球衣至今仍然流行。"
+   ],
+   [
+    "Estas historias forman la identidad del club y se transmiten a las nuevas generaciones.",
+    "这些故事构成俱乐部的特性，并传承给新一代。"
+   ]
+  ]
+ },
+ {
+  "id": "PG-Z014",
+  "cat": "fifa",
+  "level": "A2",
+  "club": "综合",
+  "title": "和外国球迷聊天",
+  "source": "球迷生活 · 真实语境",
+  "url": "",
+  "context": "在球场认识外国球迷时的对话。",
+  "paras": [
+   [
+    "En el estadio conocí a un aficionado de otro país. Hablamos de fútbol aunque no compartíamos equipo.",
+    "在球场我认识了一名外国球迷。虽然我们支持的球队不同，但还是聊了足球。"
+   ],
+   [
+    "Le expliqué que soy seguidor de mi club desde hace muchos años. Él también vive el fútbol con pasión.",
+    "我告诉他我支持我的球队很多年了。他也充满热情地热爱足球。"
+   ],
+   [
+    "Intercambiamos bufandas y nos prometimos volver a encontrarnos en otro partido.",
+    "我们交换了围巾，约定在另一场比赛再见面。"
+   ],
+   [
+    "El fútbol es un idioma universal que une a personas de lugares muy distintos.",
+    "足球是一种通用语言，把来自不同地方的人连在一起。"
+   ]
+  ]
+ },
+ {
+  "id": "PG-Z015",
+  "cat": "narration",
+  "level": "B1",
+  "club": "综合",
+  "title": "解说一场雨战",
+  "source": "足球解说语言 · 真实语境",
+  "url": "",
+  "context": "恶劣天气下的比赛解说。",
+  "paras": [
+   [
+    "El campo está mojado por la lluvia y el balón corre más rápido. Los jugadores resbalan al girar.",
+    "雨水打湿了场地，球滚得更快。球员转身时会打滑。"
+   ],
+   [
+    "El árbitro ha revisado el césped antes de empezar. El partido se juega con normalidad.",
+    "裁判赛前检查了草皮。比赛正常进行。"
+   ],
+   [
+    "El portero tiene dificultades para blocar... para atrapar el balón resbaladizo. La defensa está nerviosa.",
+    "门将很难抓住湿滑的球。后防线很紧张。"
+   ],
+   [
+    "A pesar de la lluvia, la grada canta sin parar. El ambiente es increíble.",
+    "尽管下着雨，看台歌声不停。气氛不可思议。"
+   ]
+  ]
+ },
+ {
+  "id": "PG-Z016",
+  "cat": "report",
+  "level": "B2",
+  "club": "巴萨",
+  "title": "青年军的胜利",
+  "source": "媒体战报 · 真实语境",
+  "url": "https://www.fcbarcelona.es/es/futbol/primer-equipo/noticias",
+  "context": "年轻球员担纲主角的战报。",
+  "paras": [
+   [
+    "El equipo apostó por la juventud y los canteranos respondieron con una gran actuación.",
+    "球队启用年轻球员，青训小将用出色表现回应了信任。"
+   ],
+   [
+    "Los más jóvenes aportaron frescura y velocidad en el ataque. El banquillo fue decisivo.",
+    "年轻球员在进攻中带来活力和速度。替补席起了决定性作用。"
+   ],
+   [
+    "El técnico destacó la madurez de sus jugadores pese a su corta edad.",
+    "教练赞扬了球员们虽年轻却成熟的表现。"
+   ],
+   [
+    "Esta victoria confirma que el futuro del club está en buenas manos.",
+    "这场胜利证明俱乐部的未来掌握在可靠的人手中。"
+   ]
+  ]
+ },
+ {
+  "id": "PG-Z017",
+  "cat": "press",
+  "level": "B2",
+  "club": "马竞",
+  "title": "发布会谈对手",
+  "source": "教练发布会 · 真实语境",
+  "url": "https://www.atleticodemadrid.com/noticias",
+  "context": "赛前如何评价下一个对手。",
+  "paras": [
+   [
+    "Pregunta: ¿Cómo es el rival? Respuesta: Es un equipo fuerte, muy ordenado y con jugadores de calidad.",
+    "问：对手怎么样？答：是一支强队，很有条理，球员素质高。"
+   ],
+   [
+    "Pregunta: ¿Les preocupa? Respuesta: Respetamos al rival, pero confiamos en nuestro plan de partido.",
+    "问：你们担心吗？答：我们尊重对手，但相信自己的比赛计划。"
+   ],
+   [
+    "Pregunta: ¿Cuál es su punto débil? Respuesta: No buscamos debilidades. Nos centramos en jugar nuestro fútbol.",
+    "问：他们的弱点是什么？答：我们不找弱点。专注于踢自己的足球。"
+   ],
+   [
+    "Pregunta: ¿Objetivo para el partido? Respuesta: Competir al máximo y llevarnos los tres puntos.",
+    "问：比赛目标？答：全力以赴，拿下三分。"
+   ]
+  ]
+ },
+ {
+  "id": "PG-Z018",
+  "cat": "interview",
+  "level": "B1",
+  "club": "马竞",
+  "title": "后卫谈防守",
+  "source": "球员专访 · 真实语境",
+  "url": "https://www.atleticodemadrid.com/noticias",
+  "context": "后卫如何看待自己的位置。",
+  "paras": [
+   [
+    "Pregunta: ¿Qué es lo más importante para un defensa? Respuesta: La concentración y anticiparse al delantero.",
+    "问：后卫最重要的是什么？答：专注和预判前锋。"
+   ],
+   [
+    "Pregunta: ¿Cómo se para a un gran atacante? Respuesta: No hay que dejarle espacio y hay que presionarle pronto.",
+    "问：如何防住顶级攻击手？答：不给他空间，尽早逼抢。"
+   ],
+   [
+    "Pregunta: ¿Te gusta subir al ataque? Respuesta: Sí, pero primero debo asegurar mi zona.",
+    "问：你喜欢进攻上前吗？答：喜欢，但首先要确保自己的区域。"
+   ],
+   [
+    "Pregunta: ¿Mensaje a los compañeros? Respuesta: Que confíen en la defensa. Estamos ahí para ayudar.",
+    "问：给队友的话？答：相信后防线。我们在那里提供帮助。"
+   ]
+  ]
+ },
+ {
+  "id": "PG-Z019",
+  "cat": "champions",
+  "level": "B2",
+  "club": "巴萨",
+  "title": "欧战客场平局",
+  "source": "欧冠赛场 · 真实语境",
+  "url": "https://www.fcbarcelona.es/es/futbol/primer-equipo/noticias",
+  "context": "客场平局后的媒体解读。",
+  "paras": [
+   [
+    "El equipo empató fuera de casa en un partido cerrado. El resultado deja la eliminatoria abierta.",
+    "球队在客场一场胶着的比赛中打平。这个结果让淘汰赛悬念仍在。"
+   ],
+   [
+    "La defensa aguantó bien y el portero evitó varios goles del rival. No hubo ocasiones claras en contra.",
+    "后防顶得不错，门将扑出对手几个进球。没有被打出明显机会。"
+   ],
+   [
+    "El ataque no encontró el camino del gol en un campo difícil. La vuelta será en casa.",
+    "进攻在艰难的客场没能找到进球路径。次回合将在主场进行。"
+   ],
+   [
+    "El técnico confía en que en el Camp Nou el equipo será mucho más fuerte.",
+    "教练相信在诺坎普球队会强大得多。"
+   ]
+  ]
+ },
+ {
+  "id": "PG-Z020",
+  "cat": "news",
+  "level": "B1",
+  "club": "皇马",
+  "title": "官方宣布换帅",
+  "source": "球队新闻 · 真实语境",
+  "url": "https://www.realmadrid.com/es-ES/noticias",
+  "context": "俱乐部换帅公告的常见写法。",
+  "paras": [
+   [
+    "El club ha anunciado un cambio en el banquillo. El nuevo entrenador firmó un contrato por dos años.",
+    "俱乐部宣布换帅。新教练签下两年合同。"
+   ],
+   [
+    "El técnico saliente agradeció el trabajo de todos y deseó suerte al club.",
+    "离任教练感谢了大家的工作，并祝愿俱乐部好运。"
+   ],
+   [
+    "El nuevo entrenador se presentó en rueda de prensa y habló de su proyecto deportivo.",
+    "新教练在发布会上亮相，谈了他的体育计划。"
+   ],
+   [
+    "Los aficionados esperan que el cambio traiga buenos resultados desde el primer partido.",
+    "球迷期待换帅能从第一场比赛就带来好成绩。"
+   ]
+  ]
+ },
+ {
+  "id": "PG-Z021",
+  "cat": "culture",
+  "level": "B1",
+  "club": "巴萨",
+  "title": "队歌里的情感",
+  "source": "球队文化 · 真实语境",
+  "url": "https://www.fcbarcelona.es/es/club",
+  "context": "队歌对球迷意味着什么。",
+  "paras": [
+   [
+    "El himno del club es mucho más que una canción. Resume la historia y los sentimientos de una afición.",
+    "队歌远不只一首歌。它概括了一支球迷群体的历史和情感。"
+   ],
+   [
+    "Cuando suena antes del partido, todos los aficionados se ponen de pie y cantan con emoción.",
+    "赛前响起时，所有球迷起立，激动地歌唱。"
+   ],
+   [
+    "Algunas palabras del himno se han convertido en consignas que se corean en cada estadio.",
+    "队歌里的一些词成了每个球场都在喊的口号。"
+   ],
+   [
+    "Para muchos, cantar el himno es una forma de sentir que forman parte del club.",
+    "对许多人来说，唱队歌是一种感觉自己属于俱乐部的方式。"
+   ]
+  ]
+ },
+ {
+  "id": "PG-Z022",
+  "cat": "fifa",
+  "level": "A2",
+  "club": "综合",
+  "title": "带家人看球",
+  "source": "球迷生活 · 真实语境",
+  "url": "",
+  "context": "带孩子第一次看球的体验。",
+  "paras": [
+   [
+    "Llevé a mi hijo al estadio por primera vez. Estaba muy ilusionado con ver a su equipo favorito.",
+    "我第一次带儿子去球场。他非常期待看到自己喜欢的球队。"
+   ],
+   [
+    "Le compré una camiseta pequeña y le expliqué las reglas básicas antes de entrar.",
+    "我给他买了件小号球衣，进场前给他讲了基本规则。"
+   ],
+   [
+    "Durante el partido, saltaba y gritaba con todos. Su alegría era contagiosa.",
+    "比赛中他和大家一起跳着喊着。他的快乐很有感染力。"
+   ],
+   [
+    "Al salir, me dijo que quería volver el próximo fin de semana. El fútbol ya le había ganado.",
+    "出来时他说下周还想再来。足球已经征服了他。"
+   ]
+  ]
+ },
+ {
+  "id": "PG-Z023",
+  "cat": "grammar",
+  "level": "B1",
+  "club": "综合",
+  "title": "祈使句：球场上的指令",
+  "source": "足球场景语法 · 真实语境",
+  "url": "",
+  "context": "教练和队友常喊的祈使句。",
+  "paras": [
+   [
+    "«Pasa el balón», «corre», «defiende»: el campo está lleno de órdenes cortas en forma de imperativo.",
+    "“传球”“跑”“防守”：球场上充满祈使句形式的简短指令。"
+   ],
+   [
+    "El entrenador grita: «¡Concentraos! ¡No perdáis el balón!» para motivar a sus jugadores.",
+    "教练大喊：“集中注意力！别丢球！”来激励球员。"
+   ],
+   [
+    "Los compañeros animan: «¡Vamos! ¡Tú puedes!» cuando un jugador va a rematar.",
+    "队友鼓励道：“加油！你能行！”当一名球员要射门时。"
+   ],
+   [
+    "El imperativo es directo y breve, perfecto para comunicarse en medio de un partido rápido.",
+    "祈使句直接简短，非常适合在快节奏比赛中交流。"
+   ]
+  ]
+ },
+ {
+  "id": "PG-Z024",
+  "cat": "grammar",
+  "level": "B1",
+  "club": "综合",
+  "title": "用副词描述表现",
+  "source": "足球场景语法 · 真实语境",
+  "url": "",
+  "context": "副词让描述更生动。",
+  "paras": [
+   [
+    "El equipo jugó muy bien en la primera parte y bastante mal en la segunda. Los cambios fueron claros.",
+    "球队上半场踢得很好，下半场相当糟糕。变化很明显。"
+   ],
+   [
+    "El delantero remató con precisión y el portero respondió con rapidez. Ambos estuvieron excelentes.",
+    "前锋精准射门，门将迅速反应。两人都表现出色。"
+   ],
+   [
+    "El centrocampista distribuyó el balón inteligentemente y controló el ritmo del partido con paciencia.",
+    "中场球员聪明地分球，耐心控制比赛节奏。"
+   ],
+   [
+    "Al final, ganó el equipo que jugó más seriamente y cometió menos errores.",
+    "最终，踢得更认真、犯错更少的球队赢了。"
+   ]
+  ]
+ }
+]

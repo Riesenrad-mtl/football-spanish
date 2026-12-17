@@ -1,0 +1,57 @@
+[
+ {
+  "cat": "transfer",
+  "club": "皇马",
+  "level": "B1",
+  "urls": [
+   "https://www.realmadrid.com/es-ES/noticias/futbol/primer-equipo/especiales/especial-fichajes-2025-2026-20-07-2025",
+   "https://www.realmadrid.com/es-ES/noticias/futbol/cantera-masculina/actualidad/presentacion-real-madrid-c-16-07-2025",
+   "https://www.realmadrid.com/es-ES/noticias/futbol/primer-equipo/actualidad/mastantuono-firmo-su-contrato-con-el-real-madrid-14-08-2025",
+   "https://www.realmadrid.com/es-ES/noticias/futbol/primer-equipo/actualidad/mastantuono-presentado-como-nuevo-jugador-del-real-madrid-14-08-2025",
+   "https://www.realmadrid.com/es-ES/noticias/futbol/primer-equipo/actualidad/mastantuono-nuevo-jugador-del-real-madrid-13-06-2025",
+   "https://www.realmadrid.com/es-ES/noticias/futbol/primer-equipo/actualidad/huijsen-nuevo-jugador-del-real-madrid-17-05-2025",
+   "https://www.realmadrid.com/es-ES/noticias/futbol/primer-equipo/actualidad/rueda-de-prensa-presentacion-alexander-arnold-11-06-2025",
+   "https://www.realmadrid.com/es-ES/noticias/futbol/primer-equipo/actualidad/alexander-arnold-presentado-como-nuevo-jugador-del-real-madrid-12-06-2025",
+   "https://www.realmadrid.com/es-ES/noticias/futbol/primer-equipo-femenino/actualidad/especial-los-fichajes-del-real-madrid-2025-26-05-08-2025",
+   "https://www.realmadrid.com/es-ES/noticias/futbol/primer-equipo/actualidad/carreras-presentado-como-nuevo-jugador-del-real-madrid-15-07-2025",
+   "https://www.realmadrid.com/es-ES/noticias/futbol/primer-equipo/actualidad/carreras-firmo-su-contrato-con-el-real-madrid-15-07-2025",
+   "https://www.realmadrid.com/es-ES/noticias/futbol/primer-equipo/actualidad/alvaro-carreras-nuevo-jugador-del-real-madrid-14-07-2025"
+  ]
+ },
+ {
+  "cat": "academy",
+  "club": "皇马",
+  "level": "B1",
+  "urls": [
+   "https://www.realmadrid.com/es-ES/noticias/futbol/primer-equipo/cronicas/cronica-castilla-ibiza-17-08-2025",
+   "https://www.realmadrid.com/es-ES/noticias/futbol/cantera-masculina/actualidad/asi-queda-el-calendario-del-castilla-para-la-liga-2025-26-01-07-2025",
+   "https://www.realmadrid.com/es-ES/noticias/futbol/cantera-masculina/actualidad/el-castilla-ya-conoce-sus-rivales-para-la-fase-de-grupos-de-la-premier-league-international-cup-08-08-2025",
+   "https://www.realmadrid.com/es-ES/noticias/futbol/cantera-masculina/actualidad/presentacion-real-madrid-c-16-07-2025",
+   "https://www.realmadrid.com/es-ES/noticias/futbol/cantera-masculina/previas/previa-castilla-ibiza-17-08-2025",
+   "https://www.realmadrid.com/es-ES/noticias/futbol/cantera-femenina/actualidad/el-juvenil-empieza-a-preparar-la-temporada-2025-2026-12-08-2025",
+   "https://www.realmadrid.com/es-ES/noticias/futbol/cantera-masculina/cronicas/cronica-castilla-vs-valencia-mestalla-13-08-2025",
+   "https://www.realmadrid.com/es-ES/noticias/futbol/cantera-masculina/previas/previa-castilla-valencia-mestalla-13-08-2025",
+   "https://www.realmadrid.com/es-ES/noticias/futbol/cantera-masculina/actualidad/thiago-y-roberto-martin-debutan-con-el-real-madrid-12-08-2025",
+   "https://www.realmadrid.com/es-ES/noticias/futbol/primer-equipo/actualidad/alvaro-carreras-debuta-con-el-real-madrid-12-08-2025"
+  ]
+ },
+ {
+  "cat": "coach",
+  "club": "皇马",
+  "level": "B1",
+  "urls": [
+   "https://www.realmadrid.com/es-ES/noticias/futbol/primer-equipo/ruedas-de-prensa/rueda-de-prensa-xabi-alonso-18-08-2025",
+   "https://www.realmadrid.com/es-ES/noticias/futbol/primer-equipo/ruedas-de-prensa/xabi-alonso-09-07-2025",
+   "https://www.realmadrid.com/es-ES/noticias/futbol/primer-equipo/actualidad/xabi-alonso-comparecera-esta-noche-en-rueda-de-prensa-08-07-2025",
+   "https://www.realmadrid.com/es-ES/noticias/futbol/primer-equipo/ruedas-de-prensa/xabi-alonso-05-07-2025",
+   "https://www.realmadrid.com/es-ES/noticias/futbol/primer-equipo/ruedas-de-prensa/xabi-alonso-03-07-2025",
+   "https://www.realmadrid.com/es-ES/noticias/futbol/primer-equipo/actualidad/xabi-alonso-comparecera-esta-noche-en-rueda-de-prensa-04-07-2025",
+   "https://www.realmadrid.com/es-ES/noticias/futbol/primer-equipo/ruedas-de-prensa/rueda-prensa-xabi-alonso-01-07-2025",
+   "https://www.realmadrid.com/es-ES/noticias/futbol/primer-equipo/ruedas-de-prensa/xabi-alonso-30-06-2025",
+   "https://www.realmadrid.com/es-ES/noticias/futbol/primer-equipo/actualidad/xabi-alonso-comparecera-esta-noche-en-rueda-de-prensa-30-06-2025",
+   "https://www.realmadrid.com/es-ES/noticias/futbol/primer-equipo/ruedas-de-prensa/xabi-alonso-27-06-2025",
+   "https://www.realmadrid.com/es-ES/noticias/futbol/primer-equipo/actualidad/inside-real-madrid-el-calentamiento-de-courtois-desde-los-ojos-del-entrenador-del-porteros-luis-llopis-27-06-2025",
+   "https://www.realmadrid.com/es-ES/noticias/futbol/primer-equipo/ruedas-de-prensa/rueda-de-prensa-de-xabi-alonso-26-06-2025"
+  ]
+ }
+]

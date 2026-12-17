@@ -1,0 +1,110 @@
+[
+ {
+  "cat": "culture",
+  "club": "马竞",
+  "level": "B1",
+  "urls": [
+   "https://www.laliga.com/noticias/elderbi-de-madrid-comienza-en-legends",
+   "https://www.laliga.com/noticias/descubre-cuando-se-van-a-jugar-los-derbis-de-la-temporada-2022-23",
+   "https://www.laliga.com/noticias/el-atletico-de-madrid-conquista-laliga-promises-en-orlando",
+   "https://www.laliga.com/noticias/elgran-derbi-a-history-of-real-betis-vs-sevilla-fc",
+   "https://www.laliga.com/noticias/beyond-stats-y-mediacoach-desvelan-las-metricas-claves-de-elderbi-de-madrid"
+  ]
+ },
+ {
+  "cat": "news",
+  "club": "马竞",
+  "level": "B1",
+  "urls": [
+   "https://www.laliga.com/noticias/griezmann-vuelve-a-su-mejor-nivel"
+  ]
+ },
+ {
+  "cat": "culture",
+  "club": "塞维利亚",
+  "level": "B1",
+  "urls": [
+   "https://www.laliga.com/noticias/laliga-investigara-y-denunciara-los-hechos-alrededor-de-la-pancarta-colgada-en-sevilla",
+   "https://www.laliga.com/noticias/curiosidades-y-datos-entre-sevilla-fc-y-real-betis",
+   "https://www.laliga.com/noticias/los-jugadores-del-sevilla-fc-se-divierten-con-una-clase-de-coreano"
+  ]
+ },
+ {
+  "cat": "interview",
+  "club": "塞维利亚",
+  "level": "B1",
+  "urls": [
+   "https://www.laliga.com/noticias/el-sevilla-fc-recupera-la-forma-al-son-del-rugido-del-estadio-ramon-sanchez-pizjuan"
+  ]
+ },
+ {
+  "cat": "report",
+  "club": "塞维利亚",
+  "level": "B1",
+  "urls": [
+   "https://www.laliga.com/noticias/sevilla-acoge-la-iii-edicion-de-laliga-de-las-mascotas-en-una-jornada-llena-de-diversion-para-familias"
+  ]
+ },
+ {
+  "cat": "culture",
+  "club": "瓦伦西亚",
+  "level": "B1",
+  "urls": [
+   "https://www.laliga.com/noticias/nota-informativa-sobre-los-aplazamientos-del-granada-cf-valencia-cf-y-levante-ud-fc-andorra",
+   "https://www.laliga.com/noticias/dias-de-emociones-con-el-valencia-cf-en-laliga-experience",
+   "https://www.laliga.com/noticias/proxima-parada-laliga-experience-visita-valencia-para-vivir-un-partidazo"
+  ]
+ },
+ {
+  "cat": "news",
+  "club": "瓦伦西亚",
+  "level": "B1",
+  "urls": [
+   "https://www.laliga.com/noticias/ruben-baraja-nuevo-tecnico-del-valencia-cf"
+  ]
+ },
+ {
+  "cat": "culture",
+  "club": "贝蒂斯",
+  "level": "B1",
+  "urls": [
+   "https://www.laliga.com/noticias/el-real-betis-un-anfitrion-perfecto-para-un-episodio-inolvidable-de-laliga-experience",
+   "https://www.laliga.com/noticias/laliga-y-motorpress-iberica-lanzan-en-sevilla-el-curso-el-making-of-del-evento-deportivo-de-la-mano-de-real-betis-el-sevilla-fc-y-la-junta-de-andalucia",
+   "https://www.laliga.com/noticias/isco-continues-to-lead-real-betis-revival"
+  ]
+ },
+ {
+  "cat": "news",
+  "club": "贝蒂斯",
+  "level": "B1",
+  "urls": [
+   "https://www.laliga.com/noticias/manuel-pellegrini-mejor-entrenador-de-laliga-ea-sports-en-marzo"
+  ]
+ },
+ {
+  "cat": "culture",
+  "club": "毕尔巴鄂",
+  "level": "B1",
+  "urls": [
+   "https://www.laliga.com/noticias/laliga-experience-vivio-toda-la-emocion-del-athletic-club",
+   "https://www.laliga.com/noticias/atletico-de-madrid-vs-athletic-club-laligas-longest-running-sibling-rivalry"
+  ]
+ },
+ {
+  "cat": "news",
+  "club": "毕尔巴鄂",
+  "level": "B1",
+  "urls": [
+   "https://www.laliga.com/noticias/asier-garitano-nuevo-entrenador-del-cd-tenerife"
+  ]
+ },
+ {
+  "cat": "interview",
+  "club": "皇家社会",
+  "level": "B1",
+  "urls": [
+   "https://www.laliga.com/noticias/evolucion-historia-escudo-real-sociedad",
+   "https://www.laliga.com/noticias/historia-reale-arena-estadio-real-sociedad"
+  ]
+ }
+]

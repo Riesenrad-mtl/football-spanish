@@ -1,0 +1,1896 @@
+[
+ {
+  "id": "PG-REAL3-C001",
+  "cat": "culture",
+  "level": "B1",
+  "club": "马竞",
+  "title": "马德里德比从传奇展馆开启",
+  "source": "西甲官网 · 马竞",
+  "url": "https://www.laliga.com/noticias/elderbi-de-madrid-comienza-en-legends",
+  "context": "西甲传奇人物舒斯特尔和潘蒂奇在LEGEND展馆解析这场让马德里全城沸腾的德比。",
+  "paras": [
+   {
+    "es": "Las leyendas de LALIGA Bernd Schuster y Milinko Pantic analizan el partido que paralizará a la capital el domingo.",
+    "zh": "西甲传奇贝恩德·舒斯特尔和米林科·潘蒂奇解析了这场周日让马德里全城为之停摆的比赛。",
+    "words": [
+     {
+      "w": "el partido",
+      "m": "比赛",
+      "form": [
+       "el partido"
+      ]
+     }
+    ]
+   },
+   {
+    "es": "LEGENDS , la mayor colección de objetos y reliquias de la historia del fútbol ha acogido hoy el pistoletazo de salida de ElDerbi de Madrid, que tendrá lugar el domingo en el estadio Civitas Metropolitano a partir de las 21:00 horas. En el acto, las leyendas de LALIGA Milinko Pantic , ex jugador del Atlético de Madrid, y Bernd Schuster , que militó en el Real Madrid y en el club colchonero, han hecho un repaso por la historia de este icónico partido de la mano de Marcelo Ordás, presidente de LEGENDS y Óscar Mayo, director general ejecutivo de LALIGA.",
+    "zh": "LEGEND——这座收藏足球历史珍品与遗物最多的展馆，今天迎来马德里德比的揭幕活动。这场德比将于周日21:00在西维塔斯大都会球场打响。活动中，西甲传奇、前马竞球员米林科·潘蒂奇，以及曾效力皇马和马竞的贝恩德·舒斯特尔，在LEGEND主席马塞洛·奥尔达斯和西甲执行董事总经理奥斯卡·马约的陪同下，回顾了这场标志性比赛的历史。",
+    "words": [
+     {
+      "w": "el estadio",
+      "m": "体育场",
+      "form": [
+       "el estadio"
+      ]
+     },
+     {
+      "w": "la mano",
+      "m": "手球",
+      "form": [
+       "la mano"
+      ]
+     },
+     {
+      "w": "el es",
+      "m": "他是（ser）",
+      "form": [
+       "el es"
+      ]
+     }
+    ]
+   },
+   {
+    "es": "El primero en tomar la palabra ha sido Marcelo Ordás, el alma mater de LEGENDS, que explicó la importancia de ElDerbi madrileño: “Este Derbi es una de las grandes motivaciones que tuvimos en LEGENDS a la hora de establecernos en esta ciudad. Es uno de los Derbis más pasionales y se vive aquí, en la capital mundial del fútbol”.",
+    "zh": "第一个发言的是LEGEND的灵魂人物马塞洛·奥尔达斯，他解释了马德里德比的重要性：“这场德比是我们在LEGEND选择扎根这座城市的最大动力之一。它是最富激情的德比之一，而它就在这里——这座世界的足球之都上演。”",
+    "words": [
+     {
+      "w": "la importancia",
+      "m": "重要性",
+      "form": [
+       "la importancia"
+      ]
+     }
+    ]
+   },
+   {
+    "es": "Por su parte, Milinko Pantic, ha asegurado sobre el encuentro: “En un derbi como este nunca hay un claro favorito, ambos equipos llegan bien y necesitan la victoria para afianzarse. El Madrid, para alejarse del FCB y el Atlético, para acortar distancias con el Real Madrid”.",
+    "zh": "另一方面，米林科·潘蒂奇谈到这场比赛时说：“像这样的德比从来没有明确的热门，两支球队状态都很好，都需要一场胜利来稳固位置。皇马想拉开与巴萨的差距，而马竞想缩小与皇马的距离。”",
+    "words": [
+     {
+      "w": "el encuentro",
+      "m": "比赛；对决",
+      "form": [
+       "el encuentro"
+      ]
+     },
+     {
+      "w": "la victoria",
+      "m": "胜利",
+      "form": [
+       "la victoria"
+      ]
+     },
+     {
+      "w": "nunca",
+      "m": "从不",
+      "form": [
+       "nunca"
+      ]
+     }
+    ]
+   }
+  ],
+  "quiz": [
+   {
+    "q": "文中「la importancia」是什么意思？",
+    "options": [
+     "他是（ser）",
+     "重要性",
+     "体育场"
+    ],
+    "answer": 1,
+    "explain": "la importancia = 重要性"
+   },
+   {
+    "q": "这篇文章主要讲什么？",
+    "options": [
+     "足球相关的内容",
+     "做饭的步骤",
+     "天气预报"
+    ],
+    "answer": 0,
+    "explain": "本文是足球场景的西语阅读语料。"
+   }
+  ],
+  "real": true
+ },
+ {
+  "id": "PG-REAL3-C002",
+  "cat": "culture",
+  "level": "B1",
+  "club": "马竞",
+  "title": "2022/23赛季德比战何时上演",
+  "source": "西甲官网 · 马竞",
+  "url": "https://www.laliga.com/noticias/descubre-cuando-se-van-a-jugar-los-derbis-de-la-temporada-2022-23",
+  "context": "西甲官网介绍同城或同地区球队之间那些格外特别的德比战的赛程安排。",
+  "paras": [
+   {
+    "es": "Los duelos entre equipos de la misma ciudad o de la misma Comunidad Autónoma siempre tienen un componente especial. Descubre cuándo se disputarán lo derbis más señalados del campeonato.",
+    "zh": "同城或同一自治区球队之间的对决总有一种特别的味道。来看看本赛季最引人注目的德比战何时上演。",
+    "words": [
+     {
+      "w": "el campeon",
+      "m": "冠军",
+      "form": [
+       "el campeon"
+      ]
+     },
+     {
+      "w": "siempre",
+      "m": "总是",
+      "form": [
+       "siempre"
+      ]
+     }
+    ]
+   },
+   {
+    "es": "Si hay partidos emocionantes, vibrantes y trepidantes, y que destacan por su importancia dada la competitividad de dos equipos bien de la misma ciudad o de la misma zona geográfica, esos son los derbis. Estos partidos se viven de una manera diferente y siempre tienen un componente especial, por eso hay que marcarlos por una X en al calendario.",
+    "zh": "如果要说激动人心、扣人心弦、因两支同城或同地区球队的竞争力而格外重要的比赛，那就是德比。这些比赛的感受与众不同，总带着特殊的成分，所以一定要在日历上用红笔圈出来。",
+    "words": [
+     {
+      "w": "siempre",
+      "m": "总是",
+      "form": [
+       "siempre"
+      ]
+     }
+    ]
+   },
+   {
+    "es": "Una vez sorteado el calendario del curso 2022/23 de LaLiga Santander, estas son las fechas de los derbis más señalados:",
+    "zh": "在2022/23赛季西甲赛程抽签确定后，以下是最值得关注的德比战日期：",
+    "words": [
+     {
+      "w": "el calendario",
+      "m": "日历",
+      "form": [
+       "el calendario"
+      ]
+     }
+    ]
+   },
+   {
+    "es": "Real Betis - Sevilla FC El primer duelo sevillano llegará en el Benito Villamarín en la jornada 13 el fin de semana del 6 de noviembre de 2022. Ya en la jornada 35, el fin de semana del 21 de mayo de 2023 llegará una nueva edición de 'El Gran Derbi' en el Ramón Sánchez Pizjuán.",
+    "zh": "皇家贝蒂斯 - 塞维利亚：首场塞维利亚德比将于2022年11月6日那个周末在第13轮贝尼托·比利亚马林球场打响。到第35轮，2023年5月21日周末，将在拉蒙·桑切斯·皮斯胡安球场再次上演“大德比”。",
+    "words": [
+     {
+      "w": "la jornada",
+      "m": "比赛轮次",
+      "form": [
+       "la jornada"
+      ]
+     }
+    ]
+   }
+  ],
+  "quiz": [
+   {
+    "q": "文中「la jornada」是什么意思？",
+    "options": [
+     "表示惊讶的语气",
+     "表示惊讶的语气",
+     "比赛轮次"
+    ],
+    "answer": 2,
+    "explain": "la jornada = 比赛轮次"
+   },
+   {
+    "q": "这篇文章主要讲什么？",
+    "options": [
+     "足球相关的内容",
+     "做饭的步骤",
+     "天气预报"
+    ],
+    "answer": 0,
+    "explain": "本文是足球场景的西语阅读语料。"
+   }
+  ],
+  "real": true
+ },
+ {
+  "id": "PG-REAL3-C003",
+  "cat": "culture",
+  "level": "B1",
+  "club": "马竞",
+  "title": "超越数据与Mediacoach揭示德比关键指标",
+  "source": "西甲官网 · 马竞",
+  "url": "https://www.laliga.com/noticias/beyond-stats-y-mediacoach-desvelan-las-metricas-claves-de-elderbi-de-madrid",
+  "context": "西甲与微软合作的Beyond Stats项目发布马德里德比赛前报告中的关键数据。",
+  "paras": [
+   {
+    "es": "El proyecto de LALIGA con Microsoft de estadísticas avanzadas Beyond Stats ha publicado algunos de los datos destacados de los informes prepartido del esperado Atlético de Madrid- Real Madrid que se jugará en el Civitas Metropolitano esta jornada.",
+    "zh": "西甲与微软合作的高级统计项目Beyond Stats发布了本轮马竞主场对阵皇马这场万众期待之战的赛前报告中的部分亮点数据。",
+    "words": [
+     {
+      "w": "el es",
+      "m": "他是（ser）",
+      "form": [
+       "el es"
+      ]
+     }
+    ]
+   },
+   {
+    "es": "Entre ellas, se ha destacado que el Real Madrid es el primero de LALIGA EA SPORTS en la métrica de posesiones peligrosas y el segundo en conducciones de alto impacto. Además, es el equipo con más éxito de pases en último tercio (85,2%). El Atlético de Madrid, por su parte, es el segundo equipo de la competición que necesita menos remates para anotar gol: anota cada 4,7 remates. Comparando sus datos, son los dos únicos equipos de LALIGA que no han encajado gol a balón parado. Además, están recibiendo los mismos remates por partido y ambos están en el TOP 5 de equipos con menos acciones en contra.",
+    "zh": "其中特别指出，皇马在西甲EA SPORTS的“危险控球”指标上排名第一，在“高冲击力带球”上排名第二。此外，它是最后一传区域传球成功率最高的球队（85.2%）。而马竞则是联盟中进球所需射门次数第二少的球队：平均每4.7次射门进一球。对比两队数据，他们是西甲唯一两支没有定位球失球的球队。而且，他们每场被射门的次数相同，都位列防守动作最少的五支球队之中。",
+    "words": [
+     {
+      "w": "el equipo",
+      "m": "球队",
+      "form": [
+       "el equipo"
+      ]
+     }
+    ]
+   },
+   {
+    "es": "El portal Beyond Stats es parte del proyecto conjunto de estadísticas avanzadas de LALIGA y Microsoft. Las métricas se obtienen gracias a la plataforma Mediacoach, apoyada por la tecnología de Machine Learning e inteligencia artificial de Microsoft Azure, que recoge los más de 3,5 millones de datos obtenidos por partido gracias a las 16 cámaras de tracking óptico y 3 cámaras tácticas que hay en cada estadio de LALIGA.",
+    "zh": "Beyond Stats门户是西甲与微软联合高级统计项目的一部分。这些指标得益于Mediacoach平台，该平台依托微软Azure的机器学习和人工智能技术，通过西甲每座球场的16个光学追踪摄像头和3个战术摄像头，每场比赛采集超过350万个数据点。",
+    "words": []
+   },
+   {
+    "es": "¿En qué destacan ambos equipos? ¿Cuáles son sus jugadores clave? Los analistas del equipo de Mediacoach de LALIGA desvelan, en el marco del proyecto de estadísticas avanzadas, las claves de cada equipo de ElDerbi de Madrid en este momento del campeonato:",
+    "zh": "两队的强项分别在哪里？谁是他们的关键球员？西甲Mediacoach团队的分析师在这个赛季的这个节点，揭示了马德里德比双方各自的关键所在。",
+    "words": [
+     {
+      "w": "el campeon",
+      "m": "冠军",
+      "form": [
+       "el campeon"
+      ]
+     },
+     {
+      "w": "el equipo",
+      "m": "球队",
+      "form": [
+       "el equipo"
+      ]
+     }
+    ]
+   }
+  ],
+  "quiz": [
+   {
+    "q": "文中「el es」是什么意思？",
+    "options": [
+     "表示惊讶的语气",
+     "表示惊讶的语气",
+     "他是（ser）"
+    ],
+    "answer": 2,
+    "explain": "el es = 他是（ser）"
+   },
+   {
+    "q": "这篇文章主要讲什么？",
+    "options": [
+     "足球相关的内容",
+     "做饭的步骤",
+     "天气预报"
+    ],
+    "answer": 0,
+    "explain": "本文是足球场景的西语阅读语料。"
+   }
+  ],
+  "real": true
+ },
+ {
+  "id": "PG-REAL3-N001",
+  "cat": "news",
+  "level": "B1",
+  "club": "马竞",
+  "title": "格列兹曼重回最佳状态",
+  "source": "西甲官网 · 马竞",
+  "url": "https://www.laliga.com/noticias/griezmann-vuelve-a-su-mejor-nivel",
+  "context": "西甲官网解析法国前锋格列兹曼为马竞带来的清晰思路、创造力、进球与防守贡献。",
+  "paras": [
+   {
+    "es": "El atacante francés está recuperando su versión más sólida y brillante, aportando clarividencia, creatividad, gol y buen hacer defensivo al Atlético de Madrid.",
+    "zh": "这位法国前锋正在找回他最扎实、最闪耀的状态，为马竞贡献着清晰的思路、创造力、进球和出色的防守表现。",
+    "words": [
+     {
+      "w": "brillante",
+      "m": "出色的",
+      "form": [
+       "brillante"
+      ]
+     }
+    ]
+   },
+   {
+    "es": "Los fans del Atleti vuelven a disfrutar del mejor Antoine Griezmann . Su actuación en el Benito Villamarín este pasado domingo fue sobresaliente , liderando a los suyos con una personalidad abrumadora .",
+    "zh": "马竞球迷们重新享受到最好的安东万·格列兹曼。上周日在贝尼托·比利亚马林球场，他的表现堪称卓越，以压倒性的个性带领球队前进。",
+    "words": []
+   },
+   {
+    "es": "Aunque lo más destacable de su encuentro sean lógicamente sus dos goles decisivos, hay que destacar también la multitud de apoyos y combinaciones que facilitó Antoine para que el Atlético de Madrid se sacudiera el dominio bético, saliera de su campo y se acercara al último tercio rival. La zona donde Grizi decide partidos .",
+    "zh": "虽然这场比赛最亮眼的无疑是他两个决定性的进球，但同样值得称道的是安托万做出的大量接应与配合，帮助马竞摆脱贝蒂斯的压制，从本方半场推进到对方最后三分之一区域——那正是格列兹曼决定比赛的区域。",
+    "words": [
+     {
+      "w": "el dominio",
+      "m": "掌控、主导",
+      "form": [
+       "el dominio"
+      ]
+     },
+     {
+      "w": "destacar",
+      "m": "赞扬、突出",
+      "form": [
+       "destacar"
+      ]
+     },
+     {
+      "w": "tambien",
+      "m": "也",
+      "form": [
+       "también"
+      ]
+     }
+    ]
+   },
+   {
+    "es": "Sin ir más lejos: el origen del saque de esquina que Griezmann convierte en el primer gol olímpico de su carrera se provoca por un buen centro lateral del francés. Y el Atleti consigue llegar a zona de centro lateral porque Antoine, desde su campo, recupera un balón y combinando en carrera consigue asentar a su equipo en dicha zona. Como se puede apreciar en el mapa de calor, aunque parta de inicio cerca de Morata, el 8 rojiblanco tiene libertad para moverse por todo el frente del ataque , porque su gran lectura de juego le permite interpretar dónde debe estar para ayudar a los suyos. Junto a Correa es uno de los mayores especialistas de la plantilla a la hora de recibir entre líneas, perfilado, con habilidad e intención de atacar una nueva línea.",
+    "zh": "就说最近的：格列兹曼打进职业生涯首个角球直接破门（奥林匹克进球）的那个角球，源自他一次出色的边路传中。而马竞能推进到传中区域，是因为安托万在本方半场抢断球后，带球配合推进，帮助球队站稳在那个区域。正如热力图所示，虽然他开局时靠近莫拉塔，但这位红白8号拥有在前场全线自由活动的空间，因为他出色的阅读比赛能力让他知道该出现在哪里帮助球队。与科雷亚一样，他是队内最擅长在两线之间接球、侧身接球并有意攻击下一条防线的专家之一。",
+    "words": [
+     {
+      "w": "la plantilla",
+      "m": "阵容",
+      "form": [
+       "la plantilla"
+      ]
+     },
+     {
+      "w": "rojiblanco",
+      "m": "红白军团的（马竞）",
+      "form": [
+       "rojiblanco"
+      ]
+     },
+     {
+      "w": "apreciar",
+      "m": "欣赏、认可",
+      "form": [
+       "apreciar"
+      ]
+     },
+     {
+      "w": "atacar",
+      "m": "进攻",
+      "form": [
+       "atacar"
+      ]
+     },
+     {
+      "w": "juego",
+      "m": "我踢（jugar）",
+      "form": [
+       "juego"
+      ]
+     }
+    ]
+   }
+  ],
+  "quiz": [
+   {
+    "q": "文中「rojiblanco」是什么意思？",
+    "options": [
+     "红白军团的（马竞）",
+     "出色的",
+     "掌控、主导"
+    ],
+    "answer": 0,
+    "explain": "rojiblanco = 红白军团的（马竞）"
+   },
+   {
+    "q": "这篇文章主要讲什么？",
+    "options": [
+     "足球相关的内容",
+     "做饭的步骤",
+     "天气预报"
+    ],
+    "answer": 0,
+    "explain": "本文是足球场景的西语阅读语料。"
+   }
+  ],
+  "real": true
+ },
+ {
+  "id": "PG-REAL3-C004",
+  "cat": "culture",
+  "level": "B1",
+  "club": "塞维利亚",
+  "title": "西甲将调查并起诉塞维利亚横幅事件",
+  "source": "西甲官网 · 塞维利亚",
+  "url": "https://www.laliga.com/noticias/laliga-investigara-y-denunciara-los-hechos-alrededor-de-la-pancarta-colgada-en-sevilla",
+  "context": "西甲谴责塞维利亚发生的不当事件，并宣布将向司法机关提起诉讼。",
+  "paras": [
+   {
+    "es": "LaLiga condena los hechos ocurridos hoy en Sevilla , y en las próximas horas procederá a denunciar ante los Juzgados de Instrucción de Sevilla lo acontecido. Una pancarta con el lema “Sevilla odia Nervión” y un muñeco vestido con una camiseta con el número 8 del jugador Joan Jordán han aparecido colgados en un puente de la ciudad.",
+    "zh": "西甲谴责今天发生在塞维利亚的事件，并将在接下来数小时内向塞维利亚预审法院提起诉讼。一条写着“塞维利亚憎恨内尔维翁”的横幅，和一个穿着印有球员胡安·霍尔丹8号球衣的假人，被发现悬挂在市内一座桥上。",
+    "words": [
+     {
+      "w": "el jugador",
+      "m": "球员",
+      "form": [
+       "el jugador"
+      ]
+     },
+     {
+      "w": "el numero",
+      "m": "号码",
+      "form": [
+       "el número"
+      ]
+     }
+    ]
+   },
+   {
+    "es": "El objetivo de LaLiga es la violencia cero en el deporte y para ello se llevan a cabo diferentes prácticas de prevención, detección y denuncia en cada jornada, que son trasladadas a la Comisión Estatal contra la Violencia, el Racismo, la Xenofobia y la Intolerancia en el Deporte, así como la Fiscalia de delitos de odio. Del mismo modo, LaLiga denuncia y se persona como acusación en cualquier procedimiento penal relacionado con hechos violentos ocurridos en el ámbito del fútbol.",
+    "zh": "西甲的目标是让体育领域实现零暴力。为此，每一轮比赛都会采取不同的预防、识别和举报措施，并将情况通报给国家反暴力、反种族主义、反排外和反不容忍体育委员会，以及仇恨犯罪检察机关。同样，对于足球领域内发生的任何与暴力行为相关的刑事程序，西甲都会提出控告并作为控方参与其中。",
+    "words": [
+     {
+      "w": "el objetivo",
+      "m": "目标",
+      "form": [
+       "El objetivo"
+      ]
+     }
+    ]
+   }
+  ],
+  "quiz": [
+   {
+    "q": "这篇文章主要讲什么？",
+    "options": [
+     "足球相关的内容",
+     "做饭的步骤",
+     "天气预报"
+    ],
+    "answer": 0,
+    "explain": "本文是足球场景的西语阅读语料。"
+   }
+  ],
+  "real": true
+ },
+ {
+  "id": "PG-REAL3-C005",
+  "cat": "culture",
+  "level": "B1",
+  "club": "塞维利亚",
+  "title": "塞维利亚德比趣闻与数据",
+  "source": "西甲官网 · 塞维利亚",
+  "url": "https://www.laliga.com/noticias/curiosidades-y-datos-entre-sevilla-fc-y-real-betis",
+  "context": "西甲官网盘点塞维利亚与皇家贝蒂斯“大德比”的历史趣闻和关键数据。",
+  "paras": [
+   {
+    "es": "No te pierdas las curiosidades y datos entre el Sevilla FC y Real Betis. Tenemos toda la información sobre ElGranDerbi para ti.",
+    "zh": "别错过塞维利亚与皇家贝蒂斯之间的趣闻和数据。关于“大德比”的全部信息都在这里。",
+    "words": []
+   },
+   {
+    "es": "El Sevilla FC y el Real Betis protagonizarán ElGranDerbi de la segunda vuelta de la temporada 22/23 en LaLiga Santander, como uno de los encuentros más destacados de la jornada 35, que tendrá lugar el próximo 21 de mayo a las 21:00 horas en el Estadio Sánchez-Pizjuán.",
+    "zh": "塞维利亚与皇家贝蒂斯将在2022/23赛季西甲下半程上演“大德比”，作为第35轮最引人注目的比赛之一，将于5月21日21:00在桑切斯·皮斯胡安球场进行。",
+    "words": [
+     {
+      "w": "la temporada",
+      "m": "赛季",
+      "form": [
+       "la temporada"
+      ]
+     },
+     {
+      "w": "el estadio",
+      "m": "体育场",
+      "form": [
+       "el Estadio"
+      ]
+     },
+     {
+      "w": "la jornada",
+      "m": "比赛轮次",
+      "form": [
+       "la jornada"
+      ]
+     },
+     {
+      "w": "el es",
+      "m": "他是（ser）",
+      "form": [
+       "el Es"
+      ]
+     }
+    ]
+   },
+   {
+    "es": "Tras el empate a uno del choque liguero de la primera vuelta en el estadio Benito Villamarín, ambos conjuntos vuelven a verse las caras, con la vista puesta en derrotar a su máximo rival. El árbitro extremeño Gil Manzano será el árbitro del encuentro. El colegiado ha dirigido dos derbis y en ambos el Real Betis se impuso al Sevilla FC.",
+    "zh": "在上半程贝尼托·比利亚马林球场1比1战平之后，两队再次交锋，都瞄准击败最大对手。来自埃斯特雷马杜拉的裁判吉尔·曼萨诺将执法本场比赛。这位裁判执法过两场德比，两场都是皇家贝蒂斯战胜塞维利亚。",
+    "words": [
+     {
+      "w": "el encuentro",
+      "m": "比赛；对决",
+      "form": [
+       "el encuentro"
+      ]
+     },
+     {
+      "w": "el estadio",
+      "m": "体育场",
+      "form": [
+       "el estadio"
+      ]
+     },
+     {
+      "w": "el arbitro",
+      "m": "裁判",
+      "form": [
+       "El árbitro"
+      ]
+     },
+     {
+      "w": "el es",
+      "m": "他是（ser）",
+      "form": [
+       "el es"
+      ]
+     }
+    ]
+   },
+   {
+    "es": "No te pierdas ‘ElGranDerbi’ de la segunda vuelta de LaLiga Santander en directo desde el Content Hub de ‘ElGranDerbi’ . Sigue el minuto a minuto del encuentro más esperado del año. Además, no te pierdas toda la actualidad, noticias, alineaciones, horario, sorteos y la previa del Sevilla FC vs Real Betis.",
+    "zh": "别错过从“大德比”内容中心直播的本赛季最受期待之战，跟随分钟级的实时报道。此外，还有塞维利亚对贝蒂斯的全部动态、新闻、首发、时间、抽签和赛前前瞻。",
+    "words": [
+     {
+      "w": "el encuentro",
+      "m": "比赛；对决",
+      "form": [
+       "el encuentro"
+      ]
+     },
+     {
+      "w": "en directo",
+      "m": "直播",
+      "form": [
+       "en directo"
+      ]
+     },
+     {
+      "w": "el minuto",
+      "m": "分钟",
+      "form": [
+       "el minuto"
+      ]
+     },
+     {
+      "w": "la previa",
+      "m": "赛前前瞻",
+      "form": [
+       "la previa"
+      ]
+     }
+    ]
+   }
+  ],
+  "quiz": [
+   {
+    "q": "文中「el estadio」是什么意思？",
+    "options": [
+     "比赛轮次",
+     "体育场",
+     "他是（ser）"
+    ],
+    "answer": 1,
+    "explain": "el estadio = 体育场"
+   },
+   {
+    "q": "这篇文章主要讲什么？",
+    "options": [
+     "足球相关的内容",
+     "做饭的步骤",
+     "天气预报"
+    ],
+    "answer": 0,
+    "explain": "本文是足球场景的西语阅读语料。"
+   }
+  ],
+  "real": true
+ },
+ {
+  "id": "PG-REAL3-C006",
+  "cat": "culture",
+  "level": "B1",
+  "club": "塞维利亚",
+  "title": "塞维利亚球员上起韩语课玩得不亦乐乎",
+  "source": "西甲官网 · 塞维利亚",
+  "url": "https://www.laliga.com/noticias/los-jugadores-del-sevilla-fc-se-divierten-con-una-clase-de-coreano",
+  "context": "塞维利亚季前巡回韩国期间，纳瓦斯和阿库尼亚体验韩语发音与书写文化课。",
+  "paras": [
+   {
+    "es": "Jesús Navas y Marcos Acuña se adentraron en la cultura coreana como parte de su visita al país asiático en la gira de pretemporada del Sevilla FC con una clase de pronunciación y escritura.",
+    "zh": "赫苏斯·纳瓦斯和马科斯·阿库尼亚在塞维利亚季前巡回韩国期间，通过一节发音与书写课，深入体验了韩国文化。",
+    "words": []
+   },
+   {
+    "es": "El Sevilla FC continúa con su gira de pretemporada en Corea del Sur de la mano de LaLiga y del operador coreano Coupang Play y sus jugadores están viviendo cada vez más de cerca la cultura del país asiático.",
+    "zh": "塞维利亚在西甲和韩国运营商Coupang Play的陪同下继续其韩国季前巡回，队员们正越来越多地近距离感受这个亚洲国家的文化。",
+    "words": [
+     {
+      "w": "la mano",
+      "m": "手球",
+      "form": [
+       "la mano"
+      ]
+     }
+    ]
+   },
+   {
+    "es": "Los dos jugadores aprendieron a pronunciar algunas palabras básicas en coreano y también otras para dirigirse a sus aficionados, y más tarde recibieron un taller en el que aprendieron a escribir con letras coreanas su propio nombre y el del Sevilla FC.",
+    "zh": "两名球员学习了韩语一些基础词汇的发音，以及一些向球迷打招呼的说法，随后还参加了一个工作坊，学习用韩文字母写下自己的名字和塞维利亚俱乐部的名字。",
+    "words": [
+     {
+      "w": "tambien",
+      "m": "也",
+      "form": [
+       "también"
+      ]
+     }
+    ]
+   },
+   {
+    "es": "“Me ha encantado. Aprender siempre es importante y he disfrutado mucho”, comentó Jesús Navas tras la actividad. Mientras tanto, su compañero Marcos Acuña añadió: “Se disfrutó y creo que es más fácil escribir que hablar. Es lindo aprender otra cultura”.",
+    "zh": "“我非常喜欢。学习总是很重要的，我玩得很开心，”纳瓦斯在活动后说。他的队友马科斯·阿库尼亚则补充道：“大家都很享受，我觉得写比说更容易。学习另一种文化很美好。”",
+    "words": [
+     {
+      "w": "siempre",
+      "m": "总是",
+      "form": [
+       "siempre"
+      ]
+     }
+    ]
+   }
+  ],
+  "quiz": [
+   {
+    "q": "这篇文章主要讲什么？",
+    "options": [
+     "足球相关的内容",
+     "做饭的步骤",
+     "天气预报"
+    ],
+    "answer": 0,
+    "explain": "本文是足球场景的西语阅读语料。"
+   }
+  ],
+  "real": true
+ },
+ {
+  "id": "PG-REAL3-I001",
+  "cat": "interview",
+  "level": "B1",
+  "club": "塞维利亚",
+  "title": "塞维利亚在皮斯胡安球的怒吼中找回状态",
+  "source": "西甲官网 · 塞维利亚",
+  "url": "https://www.laliga.com/noticias/el-sevilla-fc-recupera-la-forma-al-son-del-rugido-del-estadio-ramon-sanchez-pizjuan",
+  "context": "桑保利率队在世界杯休赛期后主场四连胜，走出赛季初主场不胜的低谷。",
+  "paras": [
+   {
+    "es": "El equipo de Jorge Sampaoli ha ganado los cuatro partidos que ha disputado en casa desde la pausa del Mundial, después de no haber ganado ningún partido de LaLiga Santander en casa antes del parón",
+    "zh": "豪尔赫·桑保利的球队在世界杯休赛期后的四个主场全部取胜，而在此之前，他们赛季前半段主场一场未胜。",
+    "words": [
+     {
+      "w": "el equipo",
+      "m": "球队",
+      "form": [
+       "El equipo"
+      ]
+     },
+     {
+      "w": "el paron",
+      "m": "间歇期",
+      "form": [
+       "el parón"
+      ]
+     }
+    ]
+   },
+   {
+    "es": "Algo muy extraño ocurría en el barrio sevillano de Nervión a principios de temporada. Los vecinos están acostumbrados a oír las celebraciones de los aficionados del Sevilla FC que abarrotan el Estadio Ramón Sánchez-Pizjuán semana tras semana, pero había más silencio de lo habitual. Y es que no había victorias en LaLiga Santander que celebrar. Cuando el fútbol de clubes se detuvo por el Mundial, Los Nervionenses aún no habían sumado ninguna victoria en casa, con tres empates y cuatro derrotas en siete partidos, lo que suponía su mayor racha sin ganar en casa para empezar una nueva temporada.",
+    "zh": "赛季初，塞维利亚的内尔维翁街区发生了一件非常奇怪的事。居民们习惯了每周都听到挤满拉蒙·桑切斯·皮斯胡安球场的球迷的庆祝声，但那段时间的异常安静。原因是西甲没有胜利值得庆祝。当世界杯让俱乐部足球停摆时，“内尔维翁人”主场仍未尝胜绩——七场比赛三平四负，这是他们新赛季开局主场最长的不胜纪录。",
+    "words": [
+     {
+      "w": "el estadio",
+      "m": "体育场",
+      "form": [
+       "el Estadio"
+      ]
+     },
+     {
+      "w": "el bar",
+      "m": "酒吧",
+      "form": [
+       "el bar"
+      ]
+     },
+     {
+      "w": "ganar",
+      "m": "赢，获胜",
+      "form": [
+       "ganar"
+      ]
+     },
+     {
+      "w": "el es",
+      "m": "他是（ser）",
+      "form": [
+       "el Es"
+      ]
+     }
+    ]
+   },
+   {
+    "es": "Sin embargo, todo eso ha cambiado en las primeras semanas del nuevo año. Ha habido que esperar hasta el 8 de enero de 2023 para que el Sevilla FC ganara por fin su primer partido de liga en casa, pero ahora lleva cuatro victorias consecutivas en el estadio Ramón Sánchez-Pizjuán, al derrotar al Getafe CF (2-1), Cádiz CF (1-0), Elche CF (3-0) y RCD Mallorca (2-0).",
+    "zh": "然而，新年伊始这一切都变了。塞维利亚直到2023年1月8日才终于赢得主场联赛首胜，但此后他们在拉蒙·桑切斯·皮斯胡安球场取得四连胜，先后击败赫塔菲（2-1）、加的斯（1-0）、埃尔切（3-0）和马略卡（2-0）。",
+    "words": [
+     {
+      "w": "el estadio",
+      "m": "体育场",
+      "form": [
+       "el estadio"
+      ]
+     },
+     {
+      "w": "el es",
+      "m": "他是（ser）",
+      "form": [
+       "el es"
+      ]
+     }
+    ]
+   },
+   {
+    "es": "Los aficionados del famoso estadio del Sevilla FC tienen de nuevo algo por lo que alegrarse, ya que el equipo de Jorge Sampaoli ha ascendido al 12º puesto de la tabla, después de haberse encontrado en la desconocida posición de la zona de descenso hace tan sólo unas semanas.",
+    "zh": "这座著名球场的球迷们重新有了高兴的理由。桑保利的球队已升至积分榜第12位，而就在几周前，他们还身处陌生的降级区。",
+    "words": [
+     {
+      "w": "el equipo",
+      "m": "球队",
+      "form": [
+       "el equipo"
+      ]
+     }
+    ]
+   }
+  ],
+  "quiz": [
+   {
+    "q": "文中「el es」是什么意思？",
+    "options": [
+     "体育场",
+     "间歇期",
+     "他是（ser）"
+    ],
+    "answer": 2,
+    "explain": "el es = 他是（ser）"
+   },
+   {
+    "q": "这篇文章主要讲什么？",
+    "options": [
+     "足球相关的内容",
+     "做饭的步骤",
+     "天气预报"
+    ],
+    "answer": 0,
+    "explain": "本文是足球场景的西语阅读语料。"
+   }
+  ],
+  "real": true
+ },
+ {
+  "id": "PG-REAL3-R001",
+  "cat": "report",
+  "level": "B1",
+  "club": "塞维利亚",
+  "title": "第三届西甲吉祥物日亮相塞维利亚",
+  "source": "西甲官网 · 塞维利亚",
+  "url": "https://www.laliga.com/noticias/sevilla-acoge-la-iii-edicion-de-laliga-de-las-mascotas-en-una-jornada-llena-de-diversion-para-familias",
+  "context": "16支西甲球队吉祥物齐聚拉卡尔图哈球场，Curro与NFL吉祥物KC Wolf等特邀嘉宾助阵。",
+  "paras": [
+   {
+    "es": "El espectáculo reunirá, el 22 de marzo en el estadio La Cartuja, a 16 mascotas de clubes de LALIGA y contará con invitados especiales como Curro, símbolo de la Expo de Sevilla, y KC Wolf, la mascota de los Kansas City Chiefs de la NFL.",
+    "zh": "这场盛会将于3月22日在拉卡尔图哈球场汇集16支西甲俱乐部的吉祥物，并有塞维利亚世博会标志Curro、NFL堪萨斯城酋长队吉祥物KC Wolf等特邀嘉宾。",
+    "words": [
+     {
+      "w": "el estadio",
+      "m": "体育场",
+      "form": [
+       "el estadio"
+      ]
+     },
+     {
+      "w": "el es",
+      "m": "他是（ser）",
+      "form": [
+       "El es"
+      ]
+     }
+    ]
+   },
+   {
+    "es": "Tras el éxito de las dos primeras ediciones, LALIGA de las Mascotas regresa con su tercera edición, que se celebrará el próximo domingo 22 de marzo en el Estadio La Cartuja de Sevilla. El evento, organizado por LALIGA, reunirá a algunas de las mascotas más emblemáticas del fútbol español en una jornada pensada para disfrutar en familia y acercar el fútbol a los más pequeños a través del entretenimiento.",
+    "zh": "在前两届成功举办后，“西甲吉祥物日”回归第三届，将于3月22日周日在塞维利亚拉卡尔图哈球场举行。该活动由西甲主办，汇集西班牙足坛一些最具代表性的吉祥物，是一个以家庭娱乐为核心、通过趣味让足球走近孩子的日子。",
+    "words": [
+     {
+      "w": "el estadio",
+      "m": "体育场",
+      "form": [
+       "el Estadio"
+      ]
+     },
+     {
+      "w": "el es",
+      "m": "他是（ser）",
+      "form": [
+       "el Es"
+      ]
+     }
+    ]
+   },
+   {
+    "es": "En esta edición participarán 16 mascotas, que competirán en diferentes pruebas diseñadas para poner a prueba su habilidad, compañerismo y capacidad de animación. Las mascotas que formarán parte de la competición serán: Granaín (Granada CF), Palmerín (Real Betis), Tamarro (FC Andorra), Pío Pío (UD Las Palmas), Koki (Córdoba CF), Pepe Zorrillo (Real Valladolid), Babazorro (Deportivo Alavés), La Sisa (Girona FC), Amunt (Valencia CF), Súper Boke (Málaga CF), Quecete (Albacete Balompié), Dimonió (RCD Mallorca), Txurdin (Real Sociedad), Súper Pepino (CD Leganés), Caballati (AD Ceuta) y Datigol (Elche CF).",
+    "zh": "本届将有16只吉祥物参赛，在不同项目中比拼技巧、团队协作和带动气氛的能力。参赛的吉祥物包括：格拉纳达的Granaín、贝蒂斯的Palmerín、安道尔的Tamarro、拉斯帕尔马斯的Pío Pío、科尔多瓦的Koki、巴利亚多利德的Pepe Zorrillo、阿拉维斯的Babazorro、赫罗纳的La Sisa、瓦伦西亚的Amunt、马拉加的Súper Boke、阿尔巴塞特的Quecete、马略卡的Dimonió、皇家社会的Txurdin、莱加内斯的Súper Pepino、休达的Caballati和埃尔切的Datigol。",
+    "words": []
+   },
+   {
+    "es": "Además, el evento contará con dos invitados especiales: Curro, la emblemática mascota de la Expo de Sevilla, y KC Wolf, la mascota de los Kansas City Chiefs de la NFL, que aportará un toque internacional y que también competirá contra el resto de mascotas.",
+    "zh": "此外，活动还有两位特邀嘉宾：塞维利亚世博会的标志性吉祥物Curro，以及NFL堪萨斯城酋长队的吉祥物KC Wolf，后者将带来国际元素，也会与其他吉祥物同场竞技。",
+    "words": [
+     {
+      "w": "tambien",
+      "m": "也",
+      "form": [
+       "también"
+      ]
+     }
+    ]
+   }
+  ],
+  "quiz": [
+   {
+    "q": "文中「el estadio」是什么意思？",
+    "options": [
+     "他是（ser）",
+     "体育场",
+     "他是（ser）"
+    ],
+    "answer": 1,
+    "explain": "el estadio = 体育场"
+   },
+   {
+    "q": "这篇文章主要讲什么？",
+    "options": [
+     "足球相关的内容",
+     "做饭的步骤",
+     "天气预报"
+    ],
+    "answer": 0,
+    "explain": "本文是足球场景的西语阅读语料。"
+   }
+  ],
+  "real": true
+ },
+ {
+  "id": "PG-REAL3-C007",
+  "cat": "culture",
+  "level": "B1",
+  "club": "瓦伦西亚",
+  "title": "关于瓦伦西亚比赛延期的官方说明",
+  "source": "西甲官网 · 瓦伦西亚",
+  "url": "https://www.laliga.com/noticias/nota-informativa-sobre-los-aplazamientos-del-granada-cf-valencia-cf-y-levante-ud-fc-andorra",
+  "context": "因瓦伦西亚发生重大火灾，西甲宣布延期两场比赛并默哀三天。",
+  "paras": [
+   {
+    "es": "LALIGA, tras recibir la resolución de la Jueza de Competición Profesional de la RFEF, comunica el aplazamiento de los partidos entre Granda CF y Valencia CF previsto para mañana día 24 de febrero a las 14 horas y el que enfrentaba al Levante UD y FC Andorra previsto para ese mismo día a las 21 horas.",
+    "zh": "西甲在收到西班牙足协职业竞赛法官的裁决后，宣布原定于明天2月24日14:00进行的格拉纳达对瓦伦西亚的比赛，以及同一天21:00莱万特对阵安道尔的比赛延期。",
+    "words": []
+   },
+   {
+    "es": "Se atiende así la solicitud de aplazamiento trasladada por Valencia CF y Levante UD, que contaba con la conformidad de los equipos afectados Granada CF y FC Andorra, debido al dramático incendio sucedido ayer Valencia, que ha supuesto la pérdida de vidas humanas, y por el que se han decretado ya tres días de luto en la ciudad de Valencia.",
+    "zh": "此举是应瓦伦西亚和莱万特的延期申请，并得到受影响球队格拉纳达和安道尔的同意。原因是昨天瓦伦西亚发生的惨重火灾，已造成人员伤亡，瓦伦西亚市已宣布哀悼三天。",
+    "words": []
+   },
+   {
+    "es": "Esta suspensión se une al minuto de silencio, en señal de duelo, decretado en el resto de los partidos de LALIGA EASPORTS y LALIGA HYPERMOTION, como ya se ha anunciado.",
+    "zh": "此次延期加上此前已宣布的、西甲EA SPORTS和西甲HYPERMOTION其余比赛中的默哀一分钟，以表哀悼。",
+    "words": []
+   },
+   {
+    "es": "Las nuevas fechas y horarios de disputa de los partidos serán comunicados próximamente por LALIGA.",
+    "zh": "比赛的新日期和时间将由西甲稍后公布。",
+    "words": []
+   }
+  ],
+  "quiz": [
+   {
+    "q": "这篇文章主要讲什么？",
+    "options": [
+     "足球相关的内容",
+     "做饭的步骤",
+     "天气预报"
+    ],
+    "answer": 0,
+    "explain": "本文是足球场景的西语阅读语料。"
+   }
+  ],
+  "real": true
+ },
+ {
+  "id": "PG-REAL3-C008",
+  "cat": "culture",
+  "level": "B1",
+  "club": "瓦伦西亚",
+  "title": "与瓦伦西亚共度的激情数日·西甲体验行",
+  "source": "西甲官网 · 瓦伦西亚",
+  "url": "https://www.laliga.com/noticias/dias-de-emociones-con-el-valencia-cf-en-laliga-experience",
+  "context": "来自意大利、南非和尼日利亚的转播商嘉宾近距离体验瓦伦西亚俱乐部的激情。",
+  "paras": [
+   {
+    "es": "Nuestros invitados disfrutaron de varios días cerca del Valencia CF donde pudieron conocer a protagonistas de cerca y vivir desde dentro toda la pasión del conjunto ché",
+    "zh": "我们的嘉宾与瓦伦西亚共度数日，近距离认识球队主角，从内而外感受这支“蝙蝠军团”的激情。",
+    "words": []
+   },
+   {
+    "es": "LaLiga Experience vive su última parada de la temporada 2022-2023 junto al Valencia CF . Nuestros invitados de DAZN Italia, SuperSport Sudáfrica y Nigera pudieron disfrutar de unos primeros días llenos de emociones y pasión junto al conjunto ché.",
+    "zh": "西甲体验行2022-23赛季来到瓦伦西亚这一站。来自DAZN意大利、南非SuperSport和尼日利亚的嘉宾，与“蝙蝠军团”一起度过了最初几天充满激情与感动的时光。",
+    "words": [
+     {
+      "w": "la temporada",
+      "m": "赛季",
+      "form": [
+       "la temporada"
+      ]
+     }
+    ]
+   },
+   {
+    "es": "Tras las presentaciones y retos realizados a su llegada, nuestros protagonistas pudieron conocer de primera mano las instalaciones deportivas de Paterna donde entrena el Valencia CF. Allí conocieron a los futbolistas del equipo valencianista Ilaix Moriba y Mouctar Diakhaby ; quienes se animaron a realizar algún reto junto a nuestros invitados.",
+    "zh": "在抵达后的介绍与挑战环节之后，我们的主角们得以第一时间参观帕特纳体育城——瓦伦西亚的训练基地。在那里，他们认识了瓦伦西亚球员伊莱克斯·莫里巴和穆克塔尔·迪亚卡比，两位球员还和嘉宾一起玩起了挑战。",
+    "words": [
+     {
+      "w": "el equipo",
+      "m": "球队",
+      "form": [
+       "el equipo"
+      ]
+     }
+    ]
+   },
+   {
+    "es": "Los miembros del cuerpo técnico del Valencia Rubén Bajara y Carlos Marchena dieron la bienvenida a LaLiga Experience y especialmente fue el reencuentro con Borja Valero (DAZN Italia).",
+    "zh": "瓦伦西亚教练组的鲁本·巴拉哈和卡洛斯·马切纳欢迎了西甲体验行，而最特别的则是与博尔哈·巴莱罗（DAZN意大利）的重逢。",
+    "words": []
+   }
+  ],
+  "quiz": [
+   {
+    "q": "这篇文章主要讲什么？",
+    "options": [
+     "足球相关的内容",
+     "做饭的步骤",
+     "天气预报"
+    ],
+    "answer": 0,
+    "explain": "本文是足球场景的西语阅读语料。"
+   }
+  ],
+  "real": true
+ },
+ {
+  "id": "PG-REAL3-C009",
+  "cat": "culture",
+  "level": "B1",
+  "club": "瓦伦西亚",
+  "title": "下一站：西甲体验行走进瓦伦西亚看德比",
+  "source": "西甲官网 · 瓦伦西亚",
+  "url": "https://www.laliga.com/noticias/proxima-parada-laliga-experience-visita-valencia-para-vivir-un-partidazo",
+  "context": "瓦伦西亚为西甲体验行嘉宾敞开大门，迎接周六巴萨客场挑战梅斯塔利亚的焦点战。",
+  "paras": [
+   {
+    "es": "El Valencia CF abre sus puertas a los invitados de LaLiga Experience con la vista puesta en el atractivo partido del sábado: la visita del FC Barcelona a Mestalla.",
+    "zh": "瓦伦西亚为西甲体验行的嘉宾敞开大门，目光锁定周六这场极具吸引力的比赛——巴塞罗那做客梅斯塔利亚。",
+    "words": []
+   },
+   {
+    "es": "El tercer capítulo de LaLiga Experience 2022/23 viene cargado de emociones fuertes. Los invitados en esta ocasión serán suscriptores, periodistas y un influencer de los broadcasters internacionales de LaLiga; ASTRO, de Malasia y beIN Sports, de Indonesia y Tailandia. Todos ellos vivirán días inolvidables conociendo de primera mano todo sobre un club histórico como el Valencia CF y los toques locales que ofrece la ciudad.",
+    "zh": "西甲体验行2022/23第三章充满强烈情感。这次的嘉宾是来自西甲国际转播商的订阅用户、记者和一位网红：马来西亚的ASTRO，以及印尼和泰国的beIN Sports。他们将度过难忘的几天， 近距离 了解瓦伦西亚这家历史悠久的俱乐部，以及这座城市提供的本地风情。",
+    "words": [
+     {
+      "w": "historico",
+      "m": "历史性的",
+      "form": [
+       "histórico"
+      ]
+     },
+     {
+      "w": "ellos",
+      "m": "他们",
+      "form": [
+       "ellos"
+      ]
+     }
+    ]
+   },
+   {
+    "es": "Entre los invitados podemos encontrar periodistas como Keeshaanan Sundaresan e influencers como Afif Xavi (al que vemos en la imagen inferior), pero también a ganadores del concurso de LaLiga´s Ultimate Challenge de la temporada pasada que realizaron los operadores entre sus suscriptores para poder vivir esta increíble experiencia.",
+    "zh": "嘉宾中既有记者Keeshaanan Sundaresan，也有网红Afif Xavi（见下图），还有上赛季西甲终极挑战赛的获奖者——那是转播商们在订阅用户中举办的比赛，让他们赢得这次奇妙体验。",
+    "words": [
+     {
+      "w": "la temporada",
+      "m": "赛季",
+      "form": [
+       "la temporada"
+      ]
+     },
+     {
+      "w": "increible",
+      "m": "难以置信的",
+      "form": [
+       "increíble"
+      ]
+     },
+     {
+      "w": "tambien",
+      "m": "也",
+      "form": [
+       "también"
+      ]
+     }
+    ]
+   },
+   {
+    "es": "¿Qué van a hacer durante su estancia? Realizarán actividades de todo tipo: en lo deportivo, visitarán Mestalla en un tour privado y entrevistarán a jugadores del Valencia CF en sus instalaciones de entrenamiento, entre otras cosas. Pero habrá tiempo para más: conocer la ciudad, visitar sus principales puntos turísticos, degustar la gastronomía local…",
+    "zh": "他们逗留期间会做什么？各种活动应有尽有：体育方面，他们将私人参观梅斯塔利亚球场，并在训练基地采访瓦伦西亚球员。当然还有更多：认识这座城市、参观主要景点、品尝当地美食……",
+    "words": []
+   }
+  ],
+  "quiz": [
+   {
+    "q": "文中「increible」是什么意思？",
+    "options": [
+     "表示惊讶的语气",
+     "难以置信的",
+     "历史性的"
+    ],
+    "answer": 1,
+    "explain": "increible = 难以置信的"
+   },
+   {
+    "q": "这篇文章主要讲什么？",
+    "options": [
+     "足球相关的内容",
+     "做饭的步骤",
+     "天气预报"
+    ],
+    "answer": 0,
+    "explain": "本文是足球场景的西语阅读语料。"
+   }
+  ],
+  "real": true
+ },
+ {
+  "id": "PG-REAL3-N002",
+  "cat": "news",
+  "level": "B1",
+  "club": "瓦伦西亚",
+  "title": "鲁本·巴拉哈出任瓦伦西亚主帅",
+  "source": "西甲官网 · 瓦伦西亚",
+  "url": "https://www.laliga.com/noticias/ruben-baraja-nuevo-tecnico-del-valencia-cf",
+  "context": "瓦伦西亚官方宣布传奇球员巴拉哈回归执教一线队，马切纳入主教练组。",
+  "paras": [
+   {
+    "es": "El club valenciano anuncia la llegada a su banquillo de un jugador considerado como una leyenda de la entidad.",
+    "zh": "这家瓦伦西亚俱乐部宣布，一位被视为球队传奇的球员回归执教。",
+    "words": []
+   },
+   {
+    "es": "El Valencia CF ha hecho oficial la contratación de Rubén Baraja como entrenador del primer equipo esta mañana. El técnico regresa con otra leyenda che, como Carlos Marchena, que formará parte de su equipo técnico. En los próximos días se hará cargo del equipo en la Ciutat Esportiva de Paterna.",
+    "zh": "瓦伦西亚今天上午正式宣布聘请鲁本·巴拉哈出任一线队主教练。这位教练与另一位“蝙蝠军团”传奇卡洛斯·马切纳一同回归，后者将加入他的教练组。未来几天，他将在帕特纳体育城接管球队。",
+    "words": [
+     {
+      "w": "el equipo",
+      "m": "球队",
+      "form": [
+       "el equipo"
+      ]
+     },
+     {
+      "w": "oficial",
+      "m": "正版的、官方的",
+      "form": [
+       "oficial"
+      ]
+     }
+    ]
+   },
+   {
+    "es": "El club asegura en su comunicado: \"El ‘Pipo’, uno de los jugadores más laureados e ilustres de la historia del Valencia CF, conoce la idiosincrasia del Club y vuelve a casa como entrenador para aportar su profesionalidad y compromiso después de forjar su leyenda en la década de los 2000 contribuyendo a ganar dos Ligas, una Copa de la UEFA, una Supercopa de Europa y una Copa del Rey\".",
+    "zh": "俱乐部在声明中表示：“‘皮波’是瓦伦西亚历史上获奖最多、最杰出的球员之一，他了解俱乐部特有的气质，如今作为教练回家，带来他的专业与担当。他在2000年代铸就自己的传奇，帮助球队赢得两次联赛冠军、一次欧洲联盟杯、一次欧洲超级杯和一次国王杯。”",
+    "words": [
+     {
+      "w": "aportar",
+      "m": "贡献、带来",
+      "form": [
+       "aportar"
+      ]
+     },
+     {
+      "w": "ganar",
+      "m": "赢，获胜",
+      "form": [
+       "ganar"
+      ]
+     }
+    ]
+   }
+  ],
+  "quiz": [
+   {
+    "q": "文中「aportar」是什么意思？",
+    "options": [
+     "贡献、带来",
+     "赢，获胜",
+     "正版的、官方的"
+    ],
+    "answer": 0,
+    "explain": "aportar = 贡献、带来"
+   },
+   {
+    "q": "这篇文章主要讲什么？",
+    "options": [
+     "足球相关的内容",
+     "做饭的步骤",
+     "天气预报"
+    ],
+    "answer": 0,
+    "explain": "本文是足球场景的西语阅读语料。"
+   }
+  ],
+  "real": true
+ },
+ {
+  "id": "PG-REAL3-C010",
+  "cat": "culture",
+  "level": "B1",
+  "club": "贝蒂斯",
+  "title": "贝蒂斯：一场难忘西甲体验行的完美东道主",
+  "source": "西甲官网 · 贝蒂斯",
+  "url": "https://www.laliga.com/noticias/el-real-betis-un-anfitrion-perfecto-para-un-episodio-inolvidable-de-laliga-experience",
+  "context": "来自ESPN美国、DAZN日本等转播商嘉宾在塞维利亚度过四天，以贝蒂斯对皇马大战收尾。",
+  "paras": [
+   {
+    "es": "Los invitados de los operadores internacionales de ESPN USA, DAZN Japón, ZAP y ZIGGO han vivido cuatro días irrepetibles en Sevilla, con el partidazo entre el Real Betis y el Real Madrid como el gran colofón.",
+    "zh": "来自ESPN美国、DAZN日本、ZAP和ZIGGO等国际转播商的嘉宾在塞维利亚度过了四天独一无二的时光，以贝蒂斯对皇马这场精彩大战作为压轴。",
+    "words": []
+   },
+   {
+    "es": "Sevilla ha sido el escenario del último episodio de LALIGA EXPERIENCE, en el que el Real Betis ha ejercido de anfitrión para regalar una experiencia inolvidable a los invitados de los operadores internacionales de ESPN USA, DAZN Japón, ZAP (Angola y Mozambique) y ZIGGO (Países Bajos).",
+    "zh": "塞维利亚成为西甲体验行最新一期的舞台，皇家贝蒂斯作为东道主，为ESPN美国、DAZN日本、ZAP（安哥拉和莫桑比克）和ZIGGO（荷兰）等国际转播商的嘉宾献上一次难忘的体验。",
+    "words": [
+     {
+      "w": "inolvidable",
+      "m": "难忘的",
+      "form": [
+       "inolvidable"
+      ]
+     },
+     {
+      "w": "el es",
+      "m": "他是（ser）",
+      "form": [
+       "el es"
+      ]
+     }
+    ]
+   },
+   {
+    "es": "Durante cuatro días, los influencer y creadores de contenido han podido disfrutar de la magia de una ciudad como Sevilla y vivir en primera persona el sentimiento bético. En el primer día, visitaron la Ciudad Deportiva Luis del Sol, donde conocieron todas las instalaciones y pudieron entrevistar a Manuel Pellegrini, Natan, Cucho Hernández y Adrián San Miguel, compartiendo momentos inolvidables también junto a Antony, que les firmó las camisetas a todos ellos. También realizaron el Tour por el Estadio Benito Villamarín, donde descubrieron la historia y filosofía de la entidad verdiblanca.",
+    "zh": "四天里，网红和内容创作者们沉浸在塞维利亚这座城市的魔力中，亲身感受贝蒂斯的球迷情怀。第一天，他们参观了路易斯·德尔索尔体育城，了解全部设施，采访了曼努埃尔·佩莱格里尼、纳坦、库乔·埃尔南德斯和阿德里安·圣米格尔，还与安东尼共度难忘时刻——他为每个人签了球衣。他们还游览了贝尼托·比利亚马林球场，了解这家绿白俱乐部的历史与理念。",
+    "words": [
+     {
+      "w": "el sentimiento",
+      "m": "情感",
+      "form": [
+       "el sentimiento"
+      ]
+     },
+     {
+      "w": "el estadio",
+      "m": "体育场",
+      "form": [
+       "el Estadio"
+      ]
+     },
+     {
+      "w": "tambien",
+      "m": "也",
+      "form": [
+       "también"
+      ]
+     },
+     {
+      "w": "el es",
+      "m": "他是（ser）",
+      "form": [
+       "el Es"
+      ]
+     },
+     {
+      "w": "ellos",
+      "m": "他们",
+      "form": [
+       "ellos"
+      ]
+     }
+    ]
+   },
+   {
+    "es": "En el segundo día, los invitados recorrieron las calles más conocidas de Sevilla y conocieron sus principales monumentos y rincones más emblemáticos, como la Plaza de España, la Giralda y el Río Guadalquivir. El sábado llegó el momento más esperado, con el partidazo entre el Real Betis y el Real Madrid que se vivió en el Estadio Villamarín. Allí, los invitados pudieron recorrer los vestuarios, visitar la zona de prensa y disfrutar del partido desde la zona VIP para, después, entrevistar a los protagonistas en la Flash Zone y compartir momentos únicos con Isco Alarcón y Altimira en el Meet&Greet.",
+    "zh": "第二天，嘉宾走过塞维利亚最著名的街道，参观主要地标和最具代表性的角落，如西班牙广场、希拉尔达塔和瓜达尔基维尔河。周六迎来了最期待的时刻——贝蒂斯对皇马在比利亚马林球场的精彩大战。在那里，嘉宾参观更衣室、新闻区，在VIP区观赛，赛后在闪电区采访主角，并在见面会上与伊斯科·阿拉尔孔和阿尔蒂米拉共享独特时刻。",
+    "words": [
+     {
+      "w": "el estadio",
+      "m": "体育场",
+      "form": [
+       "el Estadio"
+      ]
+     },
+     {
+      "w": "el partido",
+      "m": "比赛",
+      "form": [
+       "el partido"
+      ]
+     },
+     {
+      "w": "compartir",
+      "m": "分享",
+      "form": [
+       "compartir"
+      ]
+     },
+     {
+      "w": "el es",
+      "m": "他是（ser）",
+      "form": [
+       "el Es"
+      ]
+     }
+    ]
+   }
+  ],
+  "quiz": [
+   {
+    "q": "文中「el es」是什么意思？",
+    "options": [
+     "体育场",
+     "难忘的",
+     "他是（ser）"
+    ],
+    "answer": 2,
+    "explain": "el es = 他是（ser）"
+   },
+   {
+    "q": "这篇文章主要讲什么？",
+    "options": [
+     "足球相关的内容",
+     "做饭的步骤",
+     "天气预报"
+    ],
+    "answer": 0,
+    "explain": "本文是足球场景的西语阅读语料。"
+   }
+  ],
+  "real": true
+ },
+ {
+  "id": "PG-REAL3-C011",
+  "cat": "culture",
+  "level": "B1",
+  "club": "贝蒂斯",
+  "title": "西甲与Motorpress在塞维利亚推出体育赛事制作课程",
+  "source": "西甲官网 · 贝蒂斯",
+  "url": "https://www.laliga.com/noticias/laliga-y-motorpress-iberica-lanzan-en-sevilla-el-curso-el-making-of-del-evento-deportivo-de-la-mano-de-real-betis-el-sevilla-fc-y-la-junta-de-andalucia",
+  "context": "西甲商学院联合Motorpress及塞维利亚、贝蒂斯俱乐部开设体育赛事管理与组织课程。",
+  "paras": [
+   {
+    "es": "El curso, organizado por el Departamento Educativo de LaLiga, LaLiga Business School, abordará la gestión y organización de eventos deportivos.",
+    "zh": "这门由西甲教育部门西甲商学院主办的课程，将探讨体育赛事的管理与组织。",
+    "words": []
+   },
+   {
+    "es": "LaLiga, a través de su departamento educativo LaLiga Business School, y Motorpress Ibérica, en colaboración con el Sevilla FC, el Real Betis Balompié y la Junta de Andalucía (a través del Instituto Andaluz del Deporte), lanzan el curso ‘El Making Of del Evento Deportivo’, donde se abordará la gestión y organización de los eventos deportivos .",
+    "zh": "西甲通过其教育部门西甲商学院，与Motorpress Ibérica合作，并联合塞维利亚、皇家贝蒂斯以及安达卢西亚政府（通过安达卢西亚体育学院），推出“体育赛事的制作”课程，探讨体育赛事的管理与组织。",
+    "words": []
+   },
+   {
+    "es": "Los profesionales de Motorpress Ibérica (empresa organizadora del Zurich Maratón de Sevilla), de LaLiga, del Real Betis y del Sevilla FC, compartirán sus conocimientos, metodologías, herramientas y experiencia, de primera mano, para que los asistentes al curso obtengan la visión y comprensión de cómo se diseña, estructura e implementa un gran evento deportivo desde dentro, y sean capaces de desarrollar sus propias habilidades en la planificación, la gestión y el desarrollo de un evento deportivo o de cualquier proyecto que presente características similares.",
+    "zh": "来自Motorpress Ibérica（塞维利亚苏黎世马拉松的主办方）、西甲、皇家贝蒂斯和塞维利亚的专业人士，将 亲自 分享他们的知识、方法论、工具和经验，让学员从内部理解一场大型体育赛事如何设计、架构和实施，并培养他们在体育赛事或类似项目中的策划、管理与执行能力。",
+    "words": []
+   },
+   {
+    "es": "El curso también tiene una parte práctica, en el que los 25 asistentes completarán sus conocimientos siendo testigos directos del desarrollo de dos eventos deportivos: un partido de LaLiga, en el que acompañarán al Director de Partido de LaLiga en el desarrollo de sus funciones (acciones antes, durante y después del partido, en el césped, en los vestuarios, en la sala de prensa…); y el Zurich Maratón de Sevilla, siendo partícipe de todo el proceso de organización e implementación de este evento que utiliza la ciudad como recinto deportivo.",
+    "zh": "课程还有实践部分：25名学员将通过亲身见证两项体育赛事的举办来补充知识——一场西甲比赛，他们陪同西甲比赛监督履行赛前、赛中、赛后的职责（在草坪、更衣室、新闻厅等）；以及塞维利亚苏黎世马拉松，全程参与这项以城市为赛场的赛事的组织与实施。",
+    "words": [
+     {
+      "w": "el partido",
+      "m": "比赛",
+      "form": [
+       "el partido"
+      ]
+     },
+     {
+      "w": "el cesped",
+      "m": "草坪",
+      "form": [
+       "el césped"
+      ]
+     },
+     {
+      "w": "tambien",
+      "m": "也",
+      "form": [
+       "también"
+      ]
+     }
+    ]
+   }
+  ],
+  "quiz": [
+   {
+    "q": "这篇文章主要讲什么？",
+    "options": [
+     "足球相关的内容",
+     "做饭的步骤",
+     "天气预报"
+    ],
+    "answer": 0,
+    "explain": "本文是足球场景的西语阅读语料。"
+   }
+  ],
+  "real": true
+ },
+ {
+  "id": "PG-REAL3-N003",
+  "cat": "news",
+  "level": "B1",
+  "club": "贝蒂斯",
+  "title": "佩莱格里尼当选三月西甲EA SPORTS最佳主帅",
+  "source": "西甲官网 · 贝蒂斯",
+  "url": "https://www.laliga.com/noticias/manuel-pellegrini-mejor-entrenador-de-laliga-ea-sports-en-marzo",
+  "context": "贝蒂斯主帅佩莱格里尼凭借三月的出色表现，与微软共同颁发的西甲最佳教练奖。",
+  "paras": [
+   {
+    "es": "El técnico del Real Betis Balompié ha sido elegido como el mejor tras un sobresaliente mes de marzo.",
+    "zh": "这位皇家贝蒂斯主教练凭借卓越的三月表现当选最佳。",
+    "words": []
+   },
+   {
+    "es": "Manuel Pellegrini ha sido elegido Mejor Entrenador de LALIGA EA SPORTS en marzo, una distinción que entrega LALIGA junto a Microsoft . El Real Betis Balompié ha llegado a puestos europeos y se encuentra en sexta posición con 44 puntos en su casillero particular, acumulando una racha de cinco victorias consecutivas.",
+    "zh": "曼努埃尔·佩莱格里尼当选三月西甲EA SPORTS最佳主教练，该奖项由西甲与微软联合颁发。皇家贝蒂斯已进入欧战区，以44分排名第六，并取得五连胜。",
+    "words": []
+   },
+   {
+    "es": "El conjunto verdiblanco ha vencido a CD Leganés (2-3), Las Palmas (1-0) y Real Madrid (2-1) en un mes de marzo impoluto de los de Pellegrini, lo que le han llevado a encontrar su mejor versión de la temporada en LALIGA EA SPORTS hasta alzarse a puestos europeos.",
+    "zh": "在这位佩莱格里尼无可挑剔的三月里，绿白军团先后击败莱加内斯（2-3）、拉斯帕尔马斯（1-0）和皇家马德里（2-1），这让他们在西甲EA SPORTS找回赛季最佳状态，一路攀升至欧战区。",
+    "words": [
+     {
+      "w": "la temporada",
+      "m": "赛季",
+      "form": [
+       "la temporada"
+      ]
+     }
+    ]
+   },
+   {
+    "es": "Manuel Pellegrini se ha impuesto a Hansi Flick (FC Barcelona) y Claudio Giráldez (RC Celta) en la votación, obteniendo así el trofeo de Mejor Entrenador del Mes de marzo en LALIGA.",
+    "zh": "佩莱格里尼在评选中战胜了汉西·弗利克（巴塞罗那）和克劳迪奥·吉拉尔德斯（塞尔塔），从而获得西甲三月最佳主教练奖杯。",
+    "words": [
+     {
+      "w": "el trofeo",
+      "m": "奖杯",
+      "form": [
+       "el trofeo"
+      ]
+     }
+    ]
+   }
+  ],
+  "quiz": [
+   {
+    "q": "这篇文章主要讲什么？",
+    "options": [
+     "足球相关的内容",
+     "做饭的步骤",
+     "天气预报"
+    ],
+    "answer": 0,
+    "explain": "本文是足球场景的西语阅读语料。"
+   }
+  ],
+  "real": true
+ },
+ {
+  "id": "PG-REAL3-C012",
+  "cat": "culture",
+  "level": "B1",
+  "club": "毕尔巴鄂",
+  "title": "西甲体验行感受毕尔巴鄂竞技的全部激情",
+  "source": "西甲官网 · 毕尔巴鄂",
+  "url": "https://www.laliga.com/noticias/laliga-experience-vivio-toda-la-emocion-del-athletic-club",
+  "context": "来自希腊、越南和日本的转播商嘉宾沉浸四天，体验毕尔巴鄂竞技的青训传统与圣马梅斯球场。",
+  "paras": [
+   {
+    "es": "Los invitados de las cadenas Nova Sports, SCTV y U-Next se sumergieron durante 4 días en la identidad del Athletic Club, un viaje que fusionó deporte y tradición, y que tuvo su punto más alto en el San Mamés viviendo la pasión del fútbol español.",
+    "zh": "来自Nova Sports、SCTV和U-Next的嘉宾在四天里沉浸于毕尔巴鄂竞技的俱乐部特质，这是一段融合体育与传统的旅程，在圣马梅斯感受西班牙足球的激情达到高潮。",
+    "words": []
+   },
+   {
+    "es": "La aventura comenzó en el corazón del club, las instalaciones de Lezama , donde los representantes de Nova Sports, SCTV y U-Next conocieron de cerca la mística de la cantera rojiblanca. Allí, los invitados internacionales pudieron entrevistar a referentes como el capitán Iñaki Williams y el goleador Gorka Guruzeta , además de compartir divertidos desafíos con las jugadoras del equipo femenino, integrándose plenamente en la estructura deportiva de la entidad.",
+    "zh": "旅程从俱乐部的心脏——莱萨马训练基地开始，Nova Sports、SCTV和U-Next的代表近距离了解红白青训的神秘面纱。在那里，国际嘉宾采访了队长伊尼亚基·威廉姆斯和射手戈尔卡·古鲁泽塔等地标人物，还与女足球员一起玩有趣的挑战，完全融入俱乐部的体育架构。",
+    "words": [
+     {
+      "w": "el capitan",
+      "m": "队长",
+      "form": [
+       "el capitán"
+      ]
+     },
+     {
+      "w": "el corazon",
+      "m": "心",
+      "form": [
+       "el corazón"
+      ]
+     },
+     {
+      "w": "el equipo",
+      "m": "球队",
+      "form": [
+       "el equipo"
+      ]
+     },
+     {
+      "w": "compartir",
+      "m": "分享",
+      "form": [
+       "compartir"
+      ]
+     },
+     {
+      "w": "el gol",
+      "m": "进球；球门",
+      "form": [
+       "el gol"
+      ]
+     }
+    ]
+   },
+   {
+    "es": "Más allá del balón, LALIGA EXPERIENCE ofreció un recorrido por los headquarters del club y los puntos más emblemáticos de Bilbao, permitiendo a los invitados sumergirse en la cultura y la vida cotidiana que definen al Athletic Club . Esta fase del viaje fue fundamental para comprender que la identidad del equipo trasciende lo deportivo, formando un pilar social y tradicional inquebrantable en todo el territorio vizcaíno.",
+    "zh": "除了足球，西甲体验行还安排了参观俱乐部总部和毕尔巴鄂最具代表性的地点，让嘉宾沉浸在定义毕尔巴鄂竞技的文化与日常生活中。这一阶段至关重要，让人理解球队的特质超越体育本身，在整个比斯开地区构成不可动摇的社会与传统支柱。",
+    "words": [
+     {
+      "w": "los puntos",
+      "m": "积分",
+      "form": [
+       "los puntos"
+      ]
+     },
+     {
+      "w": "el equipo",
+      "m": "球队",
+      "form": [
+       "el equipo"
+      ]
+     },
+     {
+      "w": "el balon",
+      "m": "足球（球）",
+      "form": [
+       "el balón"
+      ]
+     },
+     {
+      "w": "un pilar",
+      "m": "支柱、栋梁",
+      "form": [
+       "un pilar"
+      ]
+     }
+    ]
+   },
+   {
+    "es": "El broche de oro llegó en San Mamés con el vibrante partido frente al FC Barcelona . Los invitados vivieron una jornada de acceso total, conociendo el vestuarios y el recibimiento a pie de campo, hasta las entrevistas exclusivas post-partido con los protagonistas. Fue una experiencia cinematográfica que permitió a los cronistas de Grecia, Vietnam y Japón llevarse un recuerdo imborrable de cómo se late y se siente el fútbol en \"La Catedral\".",
+    "zh": "压轴大戏在圣马梅斯——对阵巴塞罗那的精彩比赛。嘉宾体验了全方位开放的一天，从参观更衣室、球场边的迎接，到赛后与主角的独家采访。这是一段电影般的经历，让来自希腊、越南和日本的记者带走对“大教堂”如何跳动、如何感受足球的难忘记忆。",
+    "words": [
+     {
+      "w": "el vestuario",
+      "m": "更衣室",
+      "form": [
+       "el vestuario"
+      ]
+     }
+    ]
+   }
+  ],
+  "quiz": [
+   {
+    "q": "文中「un pilar」是什么意思？",
+    "options": [
+     "足球（球）",
+     "进球；球门",
+     "支柱、栋梁"
+    ],
+    "answer": 2,
+    "explain": "un pilar = 支柱、栋梁"
+   },
+   {
+    "q": "这篇文章主要讲什么？",
+    "options": [
+     "足球相关的内容",
+     "做饭的步骤",
+     "天气预报"
+    ],
+    "answer": 0,
+    "explain": "本文是足球场景的西语阅读语料。"
+   }
+  ],
+  "real": true
+ },
+ {
+  "id": "PG-REAL3-N004",
+  "cat": "news",
+  "level": "B1",
+  "club": "毕尔巴鄂",
+  "title": "阿西尔·加里塔诺出任特内里费主帅",
+  "source": "西甲官网 · 毕尔巴鄂",
+  "url": "https://www.laliga.com/noticias/asier-garitano-nuevo-entrenador-del-cd-tenerife",
+  "context": "加那利俱乐部宣布巴斯克教练加里塔诺将在新赛季执教球队。",
+  "paras": [
+   {
+    "es": "El club canario ha anunciado este lunes que el técnico vasco dirigirá al equipo durante la próxima temporada.",
+    "zh": "这家加那利俱乐部周一宣布，这位巴斯克教练将在下个赛季执教球队。",
+    "words": []
+   },
+   {
+    "es": "El CD Tenerife puso fin a su campaña 2022/23 el pasado viernes con su empate 1-1 ante el Real Zaragoza y ya está manos a la obra preparando la nueva temporada. El club canario anunció este lunes que Asier Garitano será su nuevo entrenador para la próxima campaña.",
+    "zh": "特内里费上周五以1比1战平萨拉戈萨，结束了2022/23赛季，如今已着手准备新赛季。加那利俱乐部周一宣布，阿西尔·加里塔诺将成为下赛季的新任主教练。",
+    "words": []
+   },
+   {
+    "es": "El técnico vasco, con amplia experiencia tanto en LaLiga SmartBank como en LaLiga Santander, sustituye en el cargo a Luis Miguel Ramis, y dirigirá el nuevo proyecto tinerfeño en la categoría después de haber entrenado con anterioridad a equipos como CD Leganés, al que llevó a los mayores logros de su historia, Real Sociedad y Deportivo Alavés.",
+    "zh": "这位巴斯克教练在西乙和西甲都有丰富经验，接替路易斯·米格尔·拉米斯执教特内里费的新项目。他此前曾执教莱加内斯——带领球队取得队史最佳成绩——以及皇家社会和阿拉维斯。",
+    "words": []
+   },
+   {
+    "es": "El CD Tenerife ha terminado la temporada en la décima posición de LaLiga SmartBank .",
+    "zh": "特内里费本赛季在西乙排名第十。",
+    "words": [
+     {
+      "w": "la temporada",
+      "m": "赛季",
+      "form": [
+       "la temporada"
+      ]
+     },
+     {
+      "w": "la decima",
+      "m": "第十座欧冠",
+      "form": [
+       "la décima"
+      ]
+     }
+    ]
+   }
+  ],
+  "quiz": [
+   {
+    "q": "文中「la decima」是什么意思？",
+    "options": [
+     "表示惊讶的语气",
+     "表示惊讶的语气",
+     "第十座欧冠"
+    ],
+    "answer": 2,
+    "explain": "la decima = 第十座欧冠"
+   },
+   {
+    "q": "这篇文章主要讲什么？",
+    "options": [
+     "足球相关的内容",
+     "做饭的步骤",
+     "天气预报"
+    ],
+    "answer": 0,
+    "explain": "本文是足球场景的西语阅读语料。"
+   }
+  ],
+  "real": true
+ },
+ {
+  "id": "PG-REAL3-I002",
+  "cat": "interview",
+  "level": "B1",
+  "club": "皇家社会",
+  "title": "皇家社会队徽的演变与历史",
+  "source": "西甲官网 · 皇家社会",
+  "url": "https://www.laliga.com/noticias/evolucion-historia-escudo-real-sociedad",
+  "context": "西甲官网梳理皇家社会自1909年成立以来队徽的演变与沿革。",
+  "paras": [
+   {
+    "es": "El escudo de la Real Sociedad ha tenido modificaciones desde que se fundó el club. Descubre la evolución y la historia de su escudo en LALIGA",
+    "zh": "皇家社会的队徽自俱乐部成立以来历经修改。在西甲了解其队徽的演变与历史。",
+    "words": [
+     {
+      "w": "la evolucion",
+      "m": "恢复进展、演变",
+      "form": [
+       "la evolución"
+      ]
+     },
+     {
+      "w": "el escudo",
+      "m": "队徽",
+      "form": [
+       "El escudo"
+      ]
+     },
+     {
+      "w": "desde que",
+      "m": "自从",
+      "form": [
+       "desde que"
+      ]
+     },
+     {
+      "w": "el es",
+      "m": "他是（ser）",
+      "form": [
+       "El es"
+      ]
+     }
+    ]
+   },
+   {
+    "es": "Pocos escudos en el mundo son tan reconocibles desde sus inicios hasta la actualidad como el escudo de la Real Sociedad . Desde su fundación en 1909 los elementos representativos de su emblema se encuentran incluidos y salvo en determinados momentos por motivos políticos, han permanecido casi inalterables. La corona, el balón, la bandera con los colores ‘txuri-urdin’ y las iniciales de San Sebastián son elementos representativos e insustituibles.",
+    "zh": "世界上很少有队徽能像皇家社会的队徽那样，从诞生至今如此易于辨认。自1909年成立以来，队徽上的代表性元素就已包含其中，除因政治原因的个别时期外，几乎从未改变。王冠、足球、带有“txuri-urdin”（蓝白）颜色的旗帜，以及圣塞瓦斯蒂安的首字母，都是代表性且不可替代的元素。",
+    "words": [
+     {
+      "w": "la bandera",
+      "m": "旗帜",
+      "form": [
+       "la bandera"
+      ]
+     },
+     {
+      "w": "el escudo",
+      "m": "队徽",
+      "form": [
+       "el escudo"
+      ]
+     },
+     {
+      "w": "el balon",
+      "m": "足球（球）",
+      "form": [
+       "el balón"
+      ]
+     },
+     {
+      "w": "el es",
+      "m": "他是（ser）",
+      "form": [
+       "el es"
+      ]
+     }
+    ]
+   },
+   {
+    "es": "Ya en aquel tiempo el escudo de la Real Sociedad presentaba la corona real sobre el balón de fútbol y una bandera con los colores ‘ txuri-urdin ’ . La enseña cuenta con una bandera que presenta las iniciales SS (San Sebastián) entrelazadas dentro de un semicírculo y está sujeta por un asta, envolviendo una pelota de cuero clásica.",
+    "zh": "早在当时，皇家社会的队徽就有置于足球之上的王冠，以及一面带“txuri-urdin”颜色的旗帜。这面旗帜的图案是在半圆内交织的SS（圣塞瓦斯蒂安）首字母，由旗杆支撑，环绕着一颗经典皮球。",
+    "words": [
+     {
+      "w": "el escudo",
+      "m": "队徽",
+      "form": [
+       "el escudo"
+      ]
+     },
+     {
+      "w": "el balon",
+      "m": "足球（球）",
+      "form": [
+       "el balón"
+      ]
+     },
+     {
+      "w": "el es",
+      "m": "他是（ser）",
+      "form": [
+       "el es"
+      ]
+     }
+    ]
+   },
+   {
+    "es": "Perfectamente vinculable la insignia con la actual y con la que ha representado a los donostiarras en todo momento. Tanto es así que hubo que esperar a la II República (1931-1936) para que el escudo de la Real Sociedad sufriera modificaciones sustanciales . Previamente, apenas se puede señalar la ‘desvinculación’ de las iniciales SS, que aparecen desde 1923 juntas, pero sin cruzarse.",
+    "zh": "这个徽记与如今、以及始终代表“多诺斯蒂亚人”的队徽完美相连。事实上，直到第二共和国时期（1931-1936），皇家社会队徽才有实质性修改。在此之前，几乎只能指出SS首字母的“分离”——它们从1923年起并排出现，但不再交叉。",
+    "words": [
+     {
+      "w": "el escudo",
+      "m": "队徽",
+      "form": [
+       "el escudo"
+      ]
+     },
+     {
+      "w": "senalar",
+      "m": "判罚、示意",
+      "form": [
+       "señalar"
+      ]
+     },
+     {
+      "w": "el es",
+      "m": "他是（ser）",
+      "form": [
+       "el es"
+      ]
+     }
+    ]
+   }
+  ],
+  "quiz": [
+   {
+    "q": "文中「el balon」是什么意思？",
+    "options": [
+     "足球（球）",
+     "恢复进展、演变",
+     "他是（ser）"
+    ],
+    "answer": 0,
+    "explain": "el balon = 足球（球）"
+   },
+   {
+    "q": "这篇文章主要讲什么？",
+    "options": [
+     "足球相关的内容",
+     "做饭的步骤",
+     "天气预报"
+    ],
+    "answer": 0,
+    "explain": "本文是足球场景的西语阅读语料。"
+   }
+  ],
+  "real": true
+ },
+ {
+  "id": "PG-REAL3-I003",
+  "cat": "interview",
+  "level": "B1",
+  "club": "皇家社会",
+  "title": "皇家社会阿诺埃塔球场的历史",
+  "source": "西甲官网 · 皇家社会",
+  "url": "https://www.laliga.com/noticias/historia-reale-arena-estadio-real-sociedad",
+  "context": "西甲官网讲述阿诺埃塔球场从1993年启用至今的故事与趣闻。",
+  "paras": [
+   {
+    "es": "Descubre la historia de Anoeta, estadio de la Real Sociedad. Entra en LALIGA para saber las curiosidades y momentos más destacados",
+    "zh": "了解皇家社会阿诺埃塔球场的历史。走进西甲，探寻那些趣闻和最精彩的时刻。",
+    "words": []
+   },
+   {
+    "es": "El Estadio de Anoeta, fuedo de la Real Sociedad, fue inaugurado en 1993 . Lo hizo sustituyendo al mítico Atocha, que fue feudo del equipo ‘ txuri-urdin ’ entre 1913 y 1993. Un estadio que llamaba la atención por la cercanía de las gradas con el terreno de juego, pero que presentaba serias deficiencias de accesibilidad. Por ello, se decidió construir un nuevo campo. Se optó por ubicarlo en el barrio de Amara, en el mismo lugar en el que se encontraba el complejo deportivo de Anoeta. Las obras se prolongaron hasta el verano de 1993.",
+    "zh": "阿诺埃塔球场是皇家社会的主场，于1993年启用。它取代了传奇的阿托查球场——后者在1913至1993年间是“蓝白军团”的主场。这座球场因看台与球场草坪距离之近而引人注目，但无障碍通行方面存在严重缺陷。因此，决定建造一座新球场，选址在阿马拉街区，即原阿诺埃塔体育综合设施所在之地。工程一直持续到1993年夏天。",
+    "words": [
+     {
+      "w": "el terreno de juego",
+      "m": "球场、场地",
+      "form": [
+       "el terreno de juego"
+      ]
+     },
+     {
+      "w": "el estadio",
+      "m": "体育场",
+      "form": [
+       "El Estadio"
+      ]
+     },
+     {
+      "w": "el equipo",
+      "m": "球队",
+      "form": [
+       "el equipo"
+      ]
+     },
+     {
+      "w": "el bar",
+      "m": "酒吧",
+      "form": [
+       "el bar"
+      ]
+     },
+     {
+      "w": "el es",
+      "m": "他是（ser）",
+      "form": [
+       "El Es"
+      ]
+     },
+     {
+      "w": "juego",
+      "m": "我踢（jugar）",
+      "form": [
+       "juego"
+      ]
+     }
+    ]
+   },
+   {
+    "es": "En julio de 1993 el atletismo sirvió de estreno de Anoeta. Y el fútbol llegó dos semanas después, con un amistoso entre la Real Sociedad y el Real Madrid. Se disputó el 13 de agosto de 1993, en plena pretemporada futbolística de LALIGA EA SPORTS.",
+    "zh": "1993年7月，田径率先为阿诺埃塔揭幕。两周后，足球随之而来——皇家社会与皇家马德里的友谊赛，于1993年8月13日在西甲EA SPORTS季前赛期间进行。",
+    "words": []
+   },
+   {
+    "es": "No fue sencillo para la Real Sociedad, sin embargo, lograr el visto bueno de las autoridades para retirar las pistas de atletismo y ampliar el aforo , que en sus inicios era de 32.000.",
+    "zh": "对皇家社会而言，要获得当局批准拆除田径跑道、扩大容量并非易事——球场最初容量为3.2万人。",
+    "words": []
+   }
+  ],
+  "quiz": [
+   {
+    "q": "文中「el es」是什么意思？",
+    "options": [
+     "体育场",
+     "球场、场地",
+     "他是（ser）"
+    ],
+    "answer": 2,
+    "explain": "el es = 他是（ser）"
+   },
+   {
+    "q": "这篇文章主要讲什么？",
+    "options": [
+     "足球相关的内容",
+     "做饭的步骤",
+     "天气预报"
+    ],
+    "answer": 0,
+    "explain": "本文是足球场景的西语阅读语料。"
+   }
+  ],
+  "real": true
+ }
+]

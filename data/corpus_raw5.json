@@ -1,0 +1,386 @@
+[
+ {
+  "id": "PG-W024",
+  "cat": "narration",
+  "level": "B1",
+  "club": "综合",
+  "title": "越位，一条看不见的线",
+  "source": "规则与解说 · 真实语境",
+  "url": "https://www.laliga.com/reglamento",
+  "context": "用解说员的视角讲清越位规则。",
+  "paras": [
+   ["El fuera de juego es quizá la regla más difícil de entender para quien empieza a ver fútbol. Un jugador está en posición ilegal si, en el momento del pase, se encuentra por delante del balón y del último defensor, salvo el portero.", "对刚开始看球的人来说，越位或许是最难懂的规则。如果在传球瞬间，球员位于球和最后一名后卫（门将除外）之前，就处于非法位置。"],
+   ["El árbitro asistente levanta la banderita cuando detecta la infracción. Muchas veces la decisión es tan ajustada que solo unos centímetros separan el gol válido del fuera de juego.", "助理裁判发现越位时会举起小旗。很多时候判罚极其细微，有效进球与越位之间只差几厘米。"],
+   ["Los equipos han convertido el fuera de juego en un arma: la trampa consiste en adelantar la línea defensiva justo antes del pase para dejar al atacante en falta.", "球队把越位变成了一种武器：造越位就是在传球前瞬间前压防线，让进攻球员处于越位。"],
+   ["Hoy el VAR revisa las jugadas dudosas con imágenes de líneas virtuales. Aunque la tecnología ha traído más precisión, también ha quitado parte de la emoción instantánea de la grada.", "如今视频助理裁判用虚拟线回放争议球。虽然科技带来了更高精度，但也让看台失去了部分即时激情。"]
+  ]
+ },
+ {
+  "id": "PG-W025",
+  "cat": "narration",
+  "level": "A2",
+  "club": "综合",
+  "title": "黄牌与红牌",
+  "source": "规则与解说 · 真实语境",
+  "url": "https://www.fifa.com/es/about-fifa/laws",
+  "context": "解说中常见的纪律处罚用语。",
+  "paras": [
+   ["El árbitro muestra una tarjeta amarilla para amonestar una falta. Dos amarillas en el mismo partido significan la expulsión, así que los jugadores con una amarilla caminan sobre hielo el resto del encuentro.", "裁判出示黄牌警告犯规。同一场比赛两张黄牌意味着罚下，所以已经吃牌的球员在余下比赛里如履薄冰。"],
+   ["La tarjeta roja es directa y supone abandonar el campo. El equipo se queda con diez y suele cambiar por completo su planteamiento táctico para no recibir más goles.", "红牌是直接的，意味着离场。球队只剩十人，往往会彻底改变战术部署以免再丢球。"],
+   ["Las entradas duras, los agarrones y las protestas son las causas más habituales. Los capitanes suelen hablar con el árbitro para calmar a sus compañeros y evitar una expulsión innecesaria.", "凶狠的铲抢、拉扯和抗议是最常见的原因。队长常和裁判沟通，让队友冷静，避免不必要的罚下。"],
+   ["Desde la grada, una roja cambia el partido en un segundo. El ambiente se transforma: unos animan más fuerte y otros miran al banquillo esperando un cambio que quizá ya no llegue.", "在看台上，一张红牌一秒改变比赛。气氛随之转变：有人喊得更响，有人望着替补席，等一个也许不会来的换人。"]
+  ]
+ },
+ {
+  "id": "PG-W026",
+  "cat": "narration",
+  "level": "B1",
+  "club": "综合",
+  "title": "十二码前的沉默",
+  "source": "规则与解说 · 真实语境",
+  "url": "https://www.fifa.com/es/about-fifa/laws",
+  "context": "点球判罚与罚球时的心理博弈。",
+  "paras": [
+   ["El penalti se señala cuando se comete una falta dentro del área. El balón se coloca a once metros de la portería y el lanzador se queda a solas con el portero en un duelo de nervios.", "在禁区内犯规会被判点球。球放在距球门十一米处，罚球者与门将独自进行一场心理较量。"],
+   ["El estadio entero contiene la respiración. El jugador mira al portero y el portero lee los movimientos del jugador. Hay quienes fallan por presión y quienes se convierten en héroes para siempre.", "全场屏住呼吸。球员盯着门将，门将读着球员的动作。有人因压力罚失，也有人就此成为永远的英雄。"],
+   ["Antes de lanzar, algunos futbolistas esperan tanto que el árbitro les apremia. Otros, en cambio, no dudan ni un instante y golpean el balón con una seguridad que parece imposible de sentir.", "罚球前，有些球员等得太久，裁判催促。另一些人则毫不犹豫，带着似乎难以置信的笃定一脚抽射。"],
+   ["Cuando el balón entra, la grada estalla; cuando se para, el silencio es aún más fuerte. Por eso el penalti es, probablemente, el momento más tenso del fútbol.", "球进了，看台沸腾；球被扑出，寂静更甚。正因如此，点球大概是足球中最紧张的瞬间。"]
+  ]
+ },
+ {
+  "id": "PG-W027",
+  "cat": "narration",
+  "level": "B2",
+  "club": "综合",
+  "title": "解说员的声音",
+  "source": "规则与解说 · 真实语境",
+  "url": "https://www.laliga.com/",
+  "context": "足球解说语言与 radios 听觉体验。",
+  "paras": [
+   ["Un buen narrador de fútbol no solo dice lo que pasa: también transmite la emoción del momento. Su voz sube de tono cuando el balón se acerca al área y estalla en un grito cuando llega el gol.", "好的足球解说不只是描述发生了什么，还传递当下的情绪。球靠近禁区时他提高声调，进球时爆发出呐喊。"],
+   ["Hay locutores que se han hecho famosos por una frase repetida mil veces. Esa palabra o ese apodo se quedan en la memoria de los aficionados durante generaciones.", "有些解说员因一句重复千遍的话而出名。那个词或绰号会在球迷的记忆里留存几代人。"],
+   ["El comentarista técnico, sentado junto al narrador, explica la táctica y comenta lo que la cámara no muestra. Entre los dos construyen la historia del partido que el oyente imagina en su cabeza.", "坐在解说员旁边的技术评论员解释战术，点评镜头没拍到的东西。两人共同构建起听众脑中想象的比赛故事。"],
+   ["Escuchar un partido por radio es una experiencia distinta: sin imágenes, la voz del narrador dibuja el campo y cada jugada cobra vida en la imaginación.", "用收音机听比赛是另一种体验：没有画面，解说员的声音勾勒出球场，每一次进攻都在想象中活了起来。"]
+  ]
+ },
+ {
+  "id": "PG-W028",
+  "cat": "narration",
+  "level": "A2",
+  "club": "综合",
+  "title": "角球的战术",
+  "source": "规则与解说 · 真实语境",
+  "url": "https://www.fifa.com/es/about-fifa/laws",
+  "context": "角球判罚与战术。",
+  "paras": [
+   ["El córner se concede cuando el balón sale por la línea de fondo tras tocar al defensor. El atacante coloca el balón en la esquina y centra al área, donde esperan sus compañeros.", "球触及防守球员后从底线出界即判角球。进攻球员把球放在角旗区，向禁区传中，队友在那里等待。"],
+   ["Muchos goles nacen de un buen saque de esquina. El centrocampista busca el cabezazo del delantero centro, mientras los defensores intentan despejar el balón como sea.", "许多进球源自一次漂亮的角球。中场寻找中锋的头球，后卫则想方设法把球解围出去。"],
+   ["La grada se pone de pie en cada córner porque sabe que es una oportunidad de oro. Los porteros dan instrucciones a gritos y organizan a sus defensores antes del centro.", "每次角球看台都站起来，因为知道这是黄金机会。门将大声指挥，传中前安排好后卫的站位。"],
+   ["Cuando el balón acaba en la red, el lanzador del córner se convierte en el héroe improvisado del día. Un saque bien dado puede cambiar un partido entero.", "当球飞入网窝，开角球的球员就成了当天的临时英雄。一次开得好球能改变整场比赛。"]
+  ]
+ },
+ {
+  "id": "PG-W029",
+  "cat": "narration",
+  "level": "B1",
+  "club": "综合",
+  "title": "视频助理裁判",
+  "source": "规则与解说 · 真实语境",
+  "url": "https://www.fifa.com/es/about-fifa/technology",
+  "context": "VAR 如何改变争议判罚。",
+  "paras": [
+   ["El VAR revolucionó el fútbol al permitir revisar las jugadas polémicas con imágenes de televisión. Antes, una decisión discutida se quedaba para siempre en la memoria; ahora se analiza desde todos los ángulos.", "视频助理裁判通过电视画面回看争议球，革新了足球。过去一个有争议的判罚永远留在记忆里，如今则从各个角度被分析。"],
+   ["El árbitro de campo puede pedir la revisión o recibir un aviso desde la sala de vídeo. La pantalla muestra las repeticiones y, tras unos segundos, se toma una decisión que todos aceptan, aunque no guste.", "主裁判可以要求回看，或收到视频室的提示。屏幕播放慢镜，几秒后做出决定，大家虽不情愿但都接受。"],
+   ["Los aficionados en el estadio viven un momento extraño: mientras revisan, el partido se detiene y nadie sabe qué pasa. La grada mira al videomarcador esperando una señal.", "现场球迷经历奇怪的时刻：回看时比赛暂停，没人知道发生什么。看台盯着大屏，等待一个信号。"],
+   ["Aunque genera debates, el VAR ha corregido errores evidentes. Muchos dicen que el fútbol ha ganado justicia, mientras otros echan de menos las decisiones rápidas de antes.", "尽管争议不断，视频助理裁判纠正了明显的错误。有人说足球赢得了公正，也有人怀念过去快速的判定。"]
+  ]
+ },
+ {
+  "id": "PG-W030",
+  "cat": "narration",
+  "level": "B2",
+  "club": "综合",
+  "title": "手球的界限",
+  "source": "规则与解说 · 真实语境",
+  "url": "https://www.fifa.com/es/about-fifa/laws",
+  "context": "手球规则的争议与判罚。",
+  "paras": [
+   ["La regla del mano es una de las más discutidas. No es falta todo contacto con el brazo: solo se sanciona cuando el jugador agranda artificialmente su cuerpo o cuando el balón golpea un brazo separado del tronco.", "手球规则是最具争议的之一。并非所有手臂触球都犯规：只有当球员人为放大身体，或球打到远离躯干的手臂时才判罚。"],
+   ["Los defensores saltan con los brazos pegados al cuerpo para evitar la infracción. Aun así, en el área siempre hay dudas y el VAR tiene la última palabra.", "后卫起跳时把手臂贴紧身体以免犯规。即便如此，禁区里总有疑问，最终还得由视频助理裁判定夺。"],
+   ["Los delanteros, por su parte, buscan el rebote en el brazo rival. A veces consiguen un penalti que parece claro en el vídeo, pero que en directo pasó desapercibido.", "而前锋则寻找打在对方手臂上的反弹。有时他们赢得一个在录像里很清楚、但现场没被察觉的点球。"],
+   ["Al final, ni jugadores ni aficionados terminan de ponerse de acuerdo. Es una regla que existe para proteger el juego, pero que todavía genera más de un dolor de cabeza.", "到头来，球员和球迷都难以达成一致。这条规则是为保护比赛而设，却仍惹出不少头疼事。"]
+  ]
+ },
+ {
+  "id": "PG-W031",
+  "cat": "narration",
+  "level": "B1",
+  "club": "综合",
+  "title": "任意球的威胁",
+  "source": "规则与解说 · 真实语境",
+  "url": "https://www.fifa.com/es/about-fifa/laws",
+  "context": "任意球、人墙与射门方式。",
+  "paras": [
+   ["Cuando se comete una falta fuera del área, el equipo perjudicado lanza un tiro libre. Si la distancia es corta, se forma una barrera de defensores que intenta tapar el disparo.", "在禁区外犯规，被侵犯方罚任意球。距离近时，会排起一道人墙试图挡住射门。"],
+   ["El lanzador estudia el ángulo y la altura de la barrera. Hay quienes prefieren el golpe fuerte y directo, y otros que buscan una vaselina suave por encima de los jugadores.", "罚球者观察角度和人墙高度。有人喜欢又猛又直的抽射，有人则用一记轻巧的挑射越过人墙。"],
+   ["En los estadios grandes, el público guarda silencio cuando el especialista pisa el balón. Todos saben que un buen libre puede valer tres puntos.", "在大球场，主罚者踩球时观众会安静下来。大家都知道一记漂亮的任意球可能值三分。"],
+   ["El portero coloca a sus hombres en la barrera y da instrucciones de último momento. En esos segundos, todo el estadio mira al balón sin pestañear.", "门将安排人墙，做最后关头的交代。那几秒里，全场目不转睛地盯着球。"]
+  ]
+ },
+ {
+  "id": "PG-W032",
+  "cat": "narration",
+  "level": "B2",
+  "club": "综合",
+  "title": "造越位的艺术",
+  "source": "规则与解说 · 真实语境",
+  "url": "https://www.laliga.com/reglamento",
+  "context": "越位陷阱战术的解说分析。",
+  "paras": [
+   ["Adelantar la línea defensiva para dejar al delantero en fuera de juego es una táctica clásica. Requiere que todos los defensores suban al mismo tiempo y que el árbitro no vea lo que ellos ven.", "前压防线让前锋越位是一招经典战术。它要求所有后卫同时压上，而且裁判没看到他们看到的东西。"],
+   ["Cuando funciona, el ataque rival se detiene en seco y el público aplaude la inteligencia de la defensa. Cuando falla, el delantero se queda solo ante el portero.", "成功时，对方进攻戛然而止，观众为防守的智慧鼓掌。失败时，前锋就单独面对门将了。"],
+   ["Los equipos que dominan esta técnica suelen tener una defensa muy organizada y un portero que habla constantemente para coordinar la línea.", "精通此道的球队通常有一条组织严密的防线，还有一位不停喊话、协调防线的门将。"],
+   ["Es un recurso arriesgado: un solo defensor que se retrase puede arruinar toda la jugada. Por eso se usa más en partidos cerrados que en los de ida y vuelta.", "这是冒险的手段：只要一名后卫拖在后面，就能毁掉整个部署。所以它在胶着比赛里用得比对攻战更多。"]
+  ]
+ },
+ {
+  "id": "PG-W033",
+  "cat": "narration",
+  "level": "B1",
+  "club": "综合",
+  "title": "门线上的悬案",
+  "source": "规则与解说 · 真实语境",
+  "url": "https://www.fifa.com/es/about-fifa/technology",
+  "context": "门线技术与进球判定。",
+  "paras": [
+   ["Antes de la tecnología, muchos goles fantasmas se quedaron sin validar. El balón podía haber entrado completamente, pero ni el árbitro ni sus asistentes lo veían con claridad.", "在科技出现前，许多『幽灵进球』没被判有效。球可能已完全越过门线，但裁判和助理都看不清楚。"],
+   ["Hoy el sistema de gol detecta si el balón ha superado por completo la línea. Una señal llega al reloj del árbitro en menos de un segundo y el tanto se confirma de forma definitiva.", "如今门线系统能检测球是否完全越线。信号不到一秒就传到裁判手表上，进球被最终确认。"],
+   ["Aun así, sigue habiendo polémica en los goles muy ajustados, cuando el balón roza el poste o el portero lo saca en el último instante. La imagen definitiva tarda unos segundos en llegar.", "尽管如此，极其接近的进球仍有争议：球擦柱而过，或门将最后一刻捞出。决定性的画面要几秒后才出现。"],
+   ["La grada, mientras tanto, ya está celebrando o ya está protestando. El fútbol siempre va un paso por delante de la tecnología en cuestión de emociones.", "看台这时要么已在庆祝，要么已在抗议。在情绪这件事上，足球永远比科技快一步。"]
+  ]
+ },
+ {
+  "id": "PG-W034",
+  "cat": "narration",
+  "level": "A2",
+  "club": "综合",
+  "title": "伤停补时的紧张",
+  "source": "规则与解说 · 真实语境",
+  "url": "https://www.fifa.com/es/about-fifa/laws",
+  "context": "伤停补时的规则与现场气氛。",
+  "paras": [
+   ["El cuarto árbitro levanta un cartel con los minutos añadidos al final de cada parte. Esos minutos, llamados de descuento, compensan el tiempo perdido en cambios, lesiones y protestas.", "第四官员举牌显示每半场增加的分钟数。这些补时用来弥补换人、受伤和抗议损失的时间。"],
+   ["En un partido ajustado, el descuento se vive con una intensidad enorme. Cada pase cuenta y el equipo que va ganando solo piensa en que suene el silbato definitivo.", "在比分胶着的比赛里，补时紧张万分。每次传球都算数，领先的球队只盼着终场哨响起。"],
+   ["Los aficionados miran el reloj del estadio y cuentan los segundos. Los jugadores cansados se apoyan en los muslos y respiran hondo antes de cada saque.", "球迷盯着球场大钟数秒。疲惫的球员双手撑膝，每次开球前深深吸气。"],
+   ["Cuando el árbitro señala el final, unos corren a abrazarse y otros se quedan mirando el césped sin entender cómo se les escapó. El fútbol no perdona en los últimos minutos.", "裁判示意结束时，有人跑去拥抱，有人盯着草皮，不明白球怎么就溜走了。足球在最后几分钟从不留情。"]
+  ]
+ },
+ {
+  "id": "PG-W035",
+  "cat": "narration",
+  "level": "B2",
+  "club": "综合",
+  "title": "听懂解说的话",
+  "source": "规则与解说 · 真实语境",
+  "url": "https://www.laliga.com/",
+  "context": "足球解说常用表达与各国风格。",
+  "paras": [
+   ["El lenguaje del fútbol tiene su propio vocabulario. Decir que un equipo juega al contragolpe o que cierra el centro del campo describe una forma muy concreta de entender el partido.", "足球语言有自己的词汇。说一支球队打反击，或封锁中场，都是在用很具体的方式描述对比赛的理解。"],
+   ["Un narrador dice que el balón se pasea por el área cuando nadie lo disputa, o que el portero se come un gol cuando lo deja escapar. Son expresiones que los aficionados aprenden con los años.", "解说员说球在禁区里散步，是指没人争抢；说门把球吃了，是指他漏球。这些表达是球迷多年听出来的。"],
+   ["Escuchar partidos en español es la mejor forma de familiarizarse con estos giros. Al principio cuesta, pero enseguida empiezas a anticipar lo que va a decir el narrador antes de que lo haga.", "听西语比赛是熟悉这些说法的最好办法。起初费劲，但很快你就能在解说员开口前猜到他要说什么。"],
+   ["Cada país tiene sus palabras favoritas: en España se oye mucho ¡Qué jugada! y en América ¡Goooool!. Ambas versiones transmiten la misma alegría compartida.", "每个国家都有偏爱的词：西班牙常听到『好球！』，美洲则是『进球啦——！』。两种说法传递着同样的共同喜悦。"]
+  ]
+ },
+ {
+  "id": "PG-W036",
+  "cat": "narration",
+  "level": "B1",
+  "club": "综合",
+  "title": "换人的时机",
+  "source": "规则与解说 · 真实语境",
+  "url": "https://www.fifa.com/es/about-fifa/laws",
+  "context": "换人规则与战术意图。",
+  "paras": [
+   ["Los entrenadores tienen derecho a realizar tres cambios por partido, aunque el reglamento permite un cuarto en la prórroga. Cada sustitución es una decisión que puede cambiar el rumbo del encuentro.", "教练每场有权换三人，规则还允许加时赛换第四人。每一次换人都是可能改变比赛走向的决定。"],
+   ["Cuando un equipo va perdiendo, el técnico apuesta por un delantero más y abre el campo. Si va ganando, prefiere refrescar la defensa y meter un centrocampista que retenga el balón.", "落后时，教练会增加一名前锋、拉开阵型。领先时，他更愿意更新防线，换上能控球的中场。"],
+   ["El jugador que sale se dirige al banquillo con la mirada baja. El que entra lo hace con una energía que a veces despierta a todo el equipo en los minutos finales.", "被换下的球员低着头走向替补席。替补上场的球员带着活力，有时在最后几分钟唤醒整支球队。"],
+   ["Los aficionados suelen tener su propia opinión sobre el cambio: cada uno habría puesto a otro jugador. Esa discusión forma parte de la conversación del fútbol.", "球迷对换人往往有自己的看法：每个人都觉得该换另一个人。这种讨论本身就是足球话题的一部分。"]
+  ]
+ },
+ {
+  "id": "PG-W037",
+  "cat": "champions",
+  "level": "B2",
+  "club": "皇马",
+  "title": "三连冠的王朝",
+  "source": "荣誉与欧冠 · 真实语境",
+  "url": "https://www.uefa.com/uefachampionsleague/",
+  "context": "皇马欧冠三连冠的历史回顾。",
+  "paras": [
+   ["Entre 2016 y 2018, el Real Madrid ganó tres Ligas de Campeones consecutivas, algo que no lograba ningún club en la era moderna. Aquel equipo convirtió la Champions en su terreno habitual.", "2016至2018年，皇马连续三年夺得欧冠，这是现代足坛此前无人做到的壮举。那支球队把欧冠变成了自己的主场。"],
+   ["La final de Kiev quedó para la historia por el gol de chilena de Bale y la actuación decisiva del portero. Era como si el equipo supiera que cada final podía ser la última.", "基辅决赛因贝尔的倒钩和门将的关键发挥载入史册。仿佛球队知道，每一场决赛都可能是最后一场。"],
+   ["Los jugadores hablaban de que la Champions es especial y ese mantra parecía hacerse realidad cada temporada. El Bernabéu se acostumbró a recibir la copa en mayo.", "球员们总说欧冠很特别，这句箴言每个赛季似乎都应验。伯纳乌习惯了在五月迎接奖杯。"],
+   ["Los aficionados de otros clubes admiraban aquella racha con una mezcla de respeto y envidia. Tres títulos seguidos no se olvidan: se convierten en parte de la historia del fútbol.", "其他俱乐部的球迷带着尊敬与羡慕之心看待那段连胜。三连冠不会被遗忘，它成了足球历史的一部分。"]
+  ]
+ },
+ {
+  "id": "PG-W038",
+  "cat": "champions",
+  "level": "B1",
+  "club": "巴萨",
+  "title": "六冠王的一年",
+  "source": "荣誉与欧冠 · 真实语境",
+  "url": "https://www.fcbarcelona.es/es/club/historia",
+  "context": "巴萨2009年六冠王的辉煌赛季。",
+  "paras": [
+   ["En 2009, el Barcelona de Guardiola consiguió seis títulos en una sola temporada: Liga, Copa del Rey, Champions, Supercopa de España, Supercopa de Europa y Mundial de Clubes.", "2009年，瓜迪奥拉执教的巴萨单赛季豪取六冠：西甲、国王杯、欧冠、西班牙超级杯、欧洲超级杯和世俱杯。"],
+   ["Aquella plantilla combinaba la cantera con fichajes que encajaban a la perfección. El juego de posesión parecía fácil cuando lo ejecutaban ellos, aunque nadie más podía hacerlo igual.", "那套阵容把青训球员与完美契合的引援结合到一起。他们踢起控球来似乎轻松，但没人能做得一样好。"],
+   ["La final de Roma, en la que ganaron dos a cero al Manchester United, se recuerda como una obra maestra colectiva. El equipo tocaba el balón como si fuera un solo jugador.", "罗马决赛两球战胜曼联，被铭记为一场集体杰作。球队传球时仿佛只是一个人在踢。"],
+   ["Los aficionados azulgranas todavía hablan de ese año con una mezcla de orgullo y nostalgia. Fue el momento en el que el club se sintió dueño del fútbol mundial.", "红蓝球迷至今带着骄傲与怀念谈起那年。那是俱乐部自觉坐拥世界足坛的时刻。"]
+  ]
+ },
+ {
+  "id": "PG-W039",
+  "cat": "champions",
+  "level": "B1",
+  "club": "马竞",
+  "title": "决赛的两次叹息",
+  "source": "荣誉与欧冠 · 真实语境",
+  "url": "https://www.uefa.com/uefachampionsleague/",
+  "context": "马竞两次欧冠决赛惜败的经历。",
+  "paras": [
+   ["El Atlético de Madrid ha sufrido más de una final europea perdida en los últimos minutos. En 2014 y 2016, el Real Madrid le arrebató la Champions cuando ya se cantaba el campeón en el Metropolitano.", "马竞不止一次在最后时刻痛失欧战决赛。2014和2016年，皇马在大都会已唱起冠军歌时抢走了欧冠。"],
+   ["En aquellas noches, el estadio se quedó en silencio tras el gol del empate. Los jugadores rojiblancos miraban el marcador con una mezcla de dolor e incredulidad.", "那些夜晚，扳平球后球场陷入寂静。红白球员望着记分牌，神情里混杂着痛苦与难以置信。"],
+   ["A pesar de todo, esas finales no borraron lo que el equipo había conseguido. Llegar tan lejos ya era un mérito enorme para un club que siempre compite con presupuestos más modestos.", "尽管如此，那些决赛没有抹掉球队取得的成就。对一支预算一直不大的俱乐部来说，走这么远已是了不起的功劳。"],
+   ["Los aficionados del Atlético son de los que más saben de resistencia. Cada derrota se convirtió en combustible para volver a intentarlo temporada tras temporada.", "马竞球迷最懂什么是坚韧。每一次失利都成了燃料，让他们一个赛季又一个赛季重新去拼。"]
+  ]
+ },
+ {
+  "id": "PG-W040",
+  "cat": "champions",
+  "level": "B2",
+  "club": "综合",
+  "title": "抽签仪式的夜晚",
+  "source": "荣誉与欧冠 · 真实语境",
+  "url": "https://www.uefa.com/uefachampionsleague/draws",
+  "context": "欧冠抽签仪式的过程与看点。",
+  "paras": [
+   ["La ceremonia del sorteo de la Champions es todo un espectáculo. Representantes de los clubes y leyendas del fútbol suben al escenario para sacar las bolas de un bombo y decidir los emparejamientos.", "欧冠抽签仪式本身就是一场表演。俱乐部代表和足球名宿走上舞台，从抽签罐里摸出球，决定对阵。"],
+   ["Los aficionados siguen el sorteo con nerviosismo, especialmente cuando su equipo puede caer en el grupo de la muerte. Un sorteo favorable puede abrir las puertas de los octavos de final.", "球迷紧张地观看抽签，尤其当自己的球队可能掉进死亡之组时。好签能打开通往八强的大门。"],
+   ["En Nyon, la sede de la UEFA, cada nombre que se lee provoca reacciones en las redes sociales. Los clubes analizan al instante el calendario y los desplazamientos que les esperan.", "在欧足联总部尼永，每读出一个名字都会在社交网络引发反应。俱乐部立刻分析赛程和即将到来的客场旅程。"],
+   ["Para los equipos españoles, evitar cruzarse en octavos es casi imposible cuando hay tantos representantes. El derbi europeo es una posibilidad que nadie descarta.", "对西班牙球队来说，因为有这么多代表，想不在八强相遇几乎不可能。欧洲德比是谁都不排除的可能。"]
+  ]
+ },
+ {
+  "id": "PG-W041",
+  "cat": "champions",
+  "level": "B1",
+  "club": "皇马",
+  "title": "伯纳乌的欧冠夜",
+  "source": "荣誉与欧冠 · 真实语境",
+  "url": "https://www.realmadrid.com/es-ES/estadio-santiago-bernabeu",
+  "context": "伯纳乌欧冠比赛日的独特氛围。",
+  "paras": [
+   ["Hay noches en las que el Bernabéu parece otro estadio. Con la Champions en juego, las gradas brillan con miles de teléfonos encendidos y el himno europeo suena antes del pitido inicial.", "有些夜晚，伯纳乌仿佛变成另一座球场。欧冠开打时，看台被成千上万点亮的手机照亮，开场哨前响起欧歌。"],
+   ["El ambiente es distinto al de liga: hay más tensión, más respeto y una sensación de que cada jugada puede acabar en leyenda.", "气氛与联赛不同：更多紧张，更多敬意，还有一种每次进攻都可能写成传奇的感觉。"],
+   ["Los jugadores dicen que se sienten más fuertes en casa en estas fechas. El público empuja desde el primer córner y no deja de cantar ni cuando el equipo va perdiendo.", "球员说这种日子里在主场更有力量。从第一个角球起观众就在推动，即便球队落后也歌声不停。"],
+   ["Después de una victoria europea, la gente no se va. Se queda en las gradas o en los bares de alrededor, reviviendo cada jugada una y otra vez hasta la madrugada.", "欧战胜利后，人们不愿离开。他们留在看台或周边酒吧，一遍遍重温每次进攻，直到凌晨。"]
+  ]
+ },
+ {
+  "id": "PG-W042",
+  "cat": "champions",
+  "level": "B2",
+  "club": "巴萨",
+  "title": "诺坎普的奇迹之夜",
+  "source": "荣誉与欧冠 · 真实语境",
+  "url": "https://www.uefa.com/uefachampionsleague/",
+  "context": "巴萨2017年欧冠惊天逆转。",
+  "paras": [
+   ["En 2017, el Barcelona protagonizó una de las remontadas más recordadas de la Champions. Después de perder cuatro a cero en París, el equipo necesitaba ganar por seis goles en casa para pasar.", "2017年，巴萨上演了欧冠最令人难忘的逆转之一。客场零比四负于巴黎后，他们需要主场净胜六球才能晋级。"],
+   ["El Camp Nou fue un calderón desde el primer minuto. Cada gol del equipo local hacía crecer la fe de una grada que ya se daba por vencida antes del partido.", "诺坎普从第一分钟起就像一口沸腾的锅。主队每进一球，赛前本已认命的看台信念就增长一分。"],
+   ["El sexto gol, en el minuto noventa y cuatro, llegó de falta directa y provocó una explosión de alegría difícil de describir. El estadio entero saltó como un solo hombre.", "第九十四分钟，第六球以直接任意球的方式到来，引发难以言喻的喜悦爆发。全场像一个人一样跳起。"],
+   ["Aquella noche demostró que en el fútbol nada está decidido hasta que suena el pitido final. Los aficionados que la vivieron todavía la cuentan con los ojos brillantes.", "那晚证明，足球在终场哨响前什么都没定。亲历那一刻的球迷至今讲起来眼里仍闪着光。"]
+  ]
+ },
+ {
+  "id": "PG-W043",
+  "cat": "champions",
+  "level": "B1",
+  "club": "巴萨",
+  "title": "读懂四三三",
+  "source": "荣誉与欧冠 · 真实语境",
+  "url": "https://www.fcbarcelona.es/es/club/estilo",
+  "context": "433阵型与西班牙球队风格。",
+  "paras": [
+   ["El cuatro-tres-tres es el sistema que han usado con más éxito el Barcelona y el Real Madrid en las últimas décadas. Cuatro defensas, tres centrocampistas y tres delanteros dibujan un campo equilibrado.", "四三三是巴萨和皇马近几十年用得最成功的体系。四后卫、三中场、三前锋，勾勒出一块平衡的球场。"],
+   ["Su punto fuerte es la posesión: los tres centrocampistas dan salida al balón y los extremos abren las bandas para que el delantero centro reciba en el área.", "它的强项是控球：三名中场负责出球，边锋拉开边路，让中锋在禁区里接球。"],
+   ["El Barça lo convirtió en su seña de identidad con el famoso tiki-taka. El Madrid, en cambio, le dio un aire más directo con contragolpes rapidísimos.", "巴萨用著名的传控把它变成身份标志。皇马则赋予它更直接的气息，配合极快的反击。"],
+   ["Ver un partido sabiendo reconocer la forma del equipo ayuda a entender por qué unos jugadores están donde están. El fútbol también se juega con la cabeza.", "看比赛时能认出阵型，有助于理解球员为何站在某个位置。足球也是用脑子踢的。"]
+  ]
+ },
+ {
+  "id": "PG-W044",
+  "cat": "champions",
+  "level": "B1",
+  "club": "马竞",
+  "title": "经典四四二",
+  "source": "荣誉与欧冠 · 真实语境",
+  "url": "https://www.atleticodemadrid.com/",
+  "context": "442阵型与马竞的战术纪律。",
+  "paras": [
+   ["El cuatro-cuatro-dos fue durante años el sistema más utilizado en el fútbol español y europeo. Dos líneas de cuatro y dos delanteros ofrecían orden defensivo y presencia arriba.", "四四二多年来是西班牙和欧洲足坛最常用的体系。两条四人线和两名前锋，兼顾防守秩序与锋线存在感。"],
+   ["El Atlético de Madrid lo adoptó con éxito bajo Simeone, convirtiendo la disciplina táctica en su mayor virtud. Cada jugador conocía perfectamente su zona del campo.", "马竞在西蒙尼手下成功采用这一体系，把战术纪律变成最大优点。每个球员都清楚自己的防区。"],
+   ["Su debilidad es que deja poco espacio en el centro cuando el rival tiene tres centrocampistas. Por eso muchos equipos lo han sustituido por sistemas con cinco mediocampistas.", "它的弱点是当对手有三名中场时，中路空间太小。因此许多球队改用五中场的体系。"],
+   ["Aun así, sigue siendo un esquema muy didáctico para quien empieza: es fácil ver dónde está cada línea y entender el concepto de bloque.", "尽管如此，它对初学者仍是很有教学意义的阵型：容易看清每条线的位置，理解『整体』的概念。"]
+  ]
+ },
+ {
+  "id": "PG-W045",
+  "cat": "champions",
+  "level": "B2",
+  "club": "综合",
+  "title": "金球奖的夜晚",
+  "source": "荣誉与欧冠 · 真实语境",
+  "url": "https://www.francefootball.fr/",
+  "context": "金球奖颁奖礼与球星竞争。",
+  "paras": [
+   ["Cada año, la entrega del Balón de Oro reúne a los mejores futbolistas del mundo en una gala elegante. El premio reconoce al jugador más destacado de la temporada, elegido por periodistas de todo el planeta.", "每年金球奖颁奖礼把世界最佳球员聚到一场典雅的晚宴上。奖项表彰赛季最出色的球员，由全球记者投票选出。"],
+   ["Los finalistas esperan sentados mientras se abre el sobre con el nombre del ganador. Las cámaras captan cada gesto: una sonrisa, un apretón de manos, una mirada al compañero.", "候选人坐着等待装获奖名字的信封被打开。镜头捕捉每个动作：微笑、握手、看向同伴的一瞥。"],
+   ["En los últimos quince años, Messi y Cristiano Ronaldo protagonizaron una rivalidad que llenó titulares. Sus nombres aparecieron una y otra vez en la lista de ganadores.", "过去十五年，梅西与C罗的较量占满头条。他们的名字一次次出现在获奖名单上。"],
+   ["Más allá del trofeo, la gala es una oportunidad para ver a las estrellas fuera del césped, con traje y corbata, hablando de fútbol con la misma pasión de siempre.", "除奖杯之外，颁奖礼也是看球星场外一面的机会：西装领带，谈足球时依旧是那份激情。"]
+  ]
+ },
+ {
+  "id": "PG-W046",
+  "cat": "champions",
+  "level": "B1",
+  "club": "综合",
+  "title": "联赛冠军的争夺",
+  "source": "荣誉与欧冠 · 真实语境",
+  "url": "https://www.laliga.com/",
+  "context": "西甲联赛漫长的夺冠马拉松。",
+  "paras": [
+   ["La liga española se decide en treinta y ocho jornadas, un maratón que premia la regularidad. A diferencia de la Champions, no hay noches de gloria: cada partido cuenta igual desde agosto hasta mayo.", "西甲由三十八轮决定，是一场奖励稳定性的马拉松。和欧冠不同，这里没有一夜封神：从八月到五月，每场都一样重要。"],
+   ["El Real Madrid y el Barcelona han ganado la mayoría de los títulos, pero el Atlético se ha sumado a la pelea en la última década. Cada temporada surge un equipo que sorprende.", "皇马和巴萨赢得了大部分冠军，但马竞近十年加入了争夺。每个赛季都会冒出一支令人惊喜的球队。"],
+   ["La clasificación se sigue minuto a minuto los domingos. Un empate en el último minuto puede costar el liderato y cambiar por completo el panorama de la lucha final.", "周日人们一分钟一分钟地盯着积分榜。最后一分钟的平局可能丢掉榜首，彻底改变争冠格局。"],
+   ["Al terminar, el campeón recibe el trofeo en el último partido, rodeado de su afición. Es un momento de fiesta que corona meses de trabajo invisible.", "赛季结束时，冠军在最后一场被球迷簇拥着接过奖杯。这是为数月默默付出加冕的欢庆时刻。"]
+  ]
+ },
+ {
+  "id": "PG-W047",
+  "cat": "champions",
+  "level": "B1",
+  "club": "综合",
+  "title": "奖杯陈列室",
+  "source": "荣誉与欧冠 · 真实语境",
+  "url": "https://www.fcbarcelona.es/es/club/museo",
+  "context": "俱乐部博物馆里的奖杯陈列。",
+  "paras": [
+   ["En las vitrinas de los grandes clubes españoles se acumulan copas de muchas formas y tamaños. Cada una lleva grabada una fecha y un nombre que los aficionados saben de memoria.", "西班牙豪门的展柜里堆满各种形状和尺寸的奖杯。每一座都刻着日期和名字，球迷们倒背如流。"],
+   ["La Copa de Europa, con sus asas grandes y su forma inconfundible, es la más codiciada. Verla de cerca en el museo del club es un momento especial para cualquier seguidor.", "欧洲杯有着大把手和标志性外形，是最令人垂涎的。在俱乐部博物馆近距离看它，对任何球迷都是特别时刻。"],
+   ["También están la Copa del Rey, la Supercopa y los trofeos de liga, que se alinean en estanterías cuidadas con esmero. Las etiquetas indican el año y el entrenador que los consiguió.", "还有国王杯、超级杯和联赛奖杯，整齐排列在精心打理的架子上。标签注明年份和夺冠时的教练。"],
+   ["Para el club, esas copas son mucho más que metal: son la prueba de que cada generación supo estar a la altura. Por eso se cuidan y se muestran con orgullo.", "对俱乐部而言，这些奖杯远不止是金属：它们证明每一代人都扛起了责任。因此它们被珍视，被骄傲地展示。"]
+  ]
+ }
+]

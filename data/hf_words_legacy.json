@@ -1,0 +1,623 @@
+[
+  {
+    "es": "seguir",
+    "zh": "继续",
+    "type": "word",
+    "emoji": "",
+    "ex": "Hay que seguir trabajando.",
+    "exZh": "必须继续努力。",
+    "tip": "真实语篇高频词"
+  },
+  {
+    "es": "increible",
+    "zh": "难以置信的",
+    "type": "word",
+    "emoji": "",
+    "ex": "El ambiente es increíble.",
+    "exZh": "气氛不可思议。",
+    "tip": "真实语篇高频词"
+  },
+  {
+    "es": "mantener",
+    "zh": "保持",
+    "type": "word",
+    "emoji": "",
+    "ex": "Debemos mantener la calma.",
+    "exZh": "我们必须保持冷静。",
+    "tip": "真实语篇高频词"
+  },
+  {
+    "es": "recordar",
+    "zh": "记得",
+    "type": "word",
+    "emoji": "",
+    "ex": "Recuerdo aquel partido.",
+    "exZh": "我记得那场比赛。",
+    "tip": "真实语篇高频词"
+  },
+  {
+    "es": "inolvidable",
+    "zh": "难忘的",
+    "type": "word",
+    "emoji": "",
+    "ex": "Fue una noche inolvidable.",
+    "exZh": "那是一个难忘的夜晚。",
+    "tip": "真实语篇高频词"
+  },
+  {
+    "es": "cerrado",
+    "zh": "收缩防守的",
+    "type": "word",
+    "emoji": "",
+    "ex": "El equipo jugó cerrado atrás.",
+    "exZh": "球队在后场收缩防守。",
+    "tip": "真实语篇高频词"
+  },
+  {
+    "es": "decisivo",
+    "zh": "决定性的",
+    "type": "word",
+    "emoji": "",
+    "ex": "Mbappé es decisivo.",
+    "exZh": "姆巴佩起到决定性作用。",
+    "tip": "真实语篇高频词"
+  },
+  {
+    "es": "arriba",
+    "zh": "前场",
+    "type": "word",
+    "emoji": "",
+    "ex": "Tenemos jugadores arriba.",
+    "exZh": "我们前场有球员。",
+    "tip": "真实语篇高频词"
+  },
+  {
+    "es": "aprovechar",
+    "zh": "利用、把握",
+    "type": "word",
+    "emoji": "",
+    "ex": "Hay que aprovechar la ocasión.",
+    "exZh": "要把握住机会。",
+    "tip": "真实语篇高频词"
+  },
+  {
+    "es": "conseguir",
+    "zh": "取得、获得",
+    "type": "word",
+    "emoji": "",
+    "ex": "Conseguimos la victoria.",
+    "exZh": "我们取得了胜利。",
+    "tip": "真实语篇高频词"
+  },
+  {
+    "es": "reforzar",
+    "zh": "加强",
+    "type": "word",
+    "emoji": "",
+    "ex": "Quieren reforzar la plantilla.",
+    "exZh": "他们想加强阵容。",
+    "tip": "真实语篇高频词"
+  },
+  {
+    "es": "adelantar",
+    "zh": "使领先",
+    "type": "word",
+    "emoji": "",
+    "ex": "Se adelantaron en el marcador.",
+    "exZh": "他们领先了比分。",
+    "tip": "真实语篇高频词"
+  },
+  {
+    "es": "mostrar",
+    "zh": "展示、证明",
+    "type": "word",
+    "emoji": "",
+    "ex": "Quieren mostrar su nivel.",
+    "exZh": "他们想展示自己的水平。",
+    "tip": "真实语篇高频词"
+  },
+  {
+    "es": "apoyar",
+    "zh": "支持",
+    "type": "word",
+    "emoji": "",
+    "ex": "La afición nos apoya.",
+    "exZh": "球迷支持我们。",
+    "tip": "真实语篇高频词"
+  },
+  {
+    "es": "golear",
+    "zh": "大胜、狂胜",
+    "type": "word",
+    "emoji": "",
+    "ex": "Golearon al rival.",
+    "exZh": "他们大胜对手。",
+    "tip": "真实语篇高频词"
+  },
+  {
+    "es": "definitivo",
+    "zh": "锁定胜局的",
+    "type": "word",
+    "emoji": "",
+    "ex": "Fue un gol definitivo.",
+    "exZh": "那是一粒锁定胜局的球。",
+    "tip": "真实语篇高频词"
+  },
+  {
+    "es": "validar",
+    "zh": "确认有效",
+    "type": "word",
+    "emoji": "",
+    "ex": "El VAR validó el gol.",
+    "exZh": "VAR 确认进球有效。",
+    "tip": "真实语篇高频词"
+  },
+  {
+    "es": "cuartos",
+    "zh": "八强",
+    "type": "word",
+    "emoji": "",
+    "ex": "Están en cuartos de final.",
+    "exZh": "他们进入了八强。",
+    "tip": "真实语篇高频词"
+  },
+  {
+    "es": "superar",
+    "zh": "通过、克服",
+    "type": "word",
+    "emoji": "",
+    "ex": "Quieren superar este partido.",
+    "exZh": "他们想挺过这场比赛。",
+    "tip": "真实语篇高频词"
+  },
+  {
+    "es": "rojiblanco",
+    "zh": "红白军团（马竞）的",
+    "type": "word",
+    "emoji": "",
+    "ex": "Es un equipo rojiblanco.",
+    "exZh": "这是一支红白军团（马竞）的球队。",
+    "tip": "真实语篇高频词"
+  },
+  {
+    "es": "comparecer",
+    "zh": "出席（媒体见面）",
+    "type": "word",
+    "emoji": "",
+    "ex": "Compareció ante los medios.",
+    "exZh": "他出席了媒体见面会。",
+    "tip": "真实语篇高频词"
+  },
+  {
+    "es": "divertirse",
+    "zh": "享受、玩得开心",
+    "type": "word",
+    "emoji": "",
+    "ex": "Los jugadores se divirtieron.",
+    "exZh": "球员们玩得很开心。",
+    "tip": "真实语篇高频词"
+  },
+  {
+    "es": "regresar",
+    "zh": "回归",
+    "type": "word",
+    "emoji": "",
+    "ex": "Regresa al equipo.",
+    "exZh": "他回归球队。",
+    "tip": "真实语篇高频词"
+  },
+  {
+    "es": "apreciar",
+    "zh": "欣赏、认可",
+    "type": "word",
+    "emoji": "",
+    "ex": "Apreciamos su esfuerzo.",
+    "exZh": "我们欣赏他的努力。",
+    "tip": "真实语篇高频词"
+  },
+  {
+    "es": "cumplido",
+    "zh": "达成的",
+    "type": "word",
+    "emoji": "",
+    "ex": "El objetivo está cumplido.",
+    "exZh": "目标已经达成。",
+    "tip": "真实语篇高频词"
+  },
+  {
+    "es": "clinico",
+    "zh": "冷静致命的",
+    "type": "word",
+    "emoji": "",
+    "ex": "Fue un remate clínico.",
+    "exZh": "那是一次冷静致命的射门。",
+    "tip": "真实语篇高频词"
+  },
+  {
+    "es": "florecer",
+    "zh": "绽放、发挥",
+    "type": "word",
+    "emoji": "",
+    "ex": "El equipo floreció en la segunda parte.",
+    "exZh": "球队在下半场绽放光彩。",
+    "tip": "真实语篇高频词"
+  },
+  {
+    "es": "agradecido",
+    "zh": "感激的",
+    "type": "word",
+    "emoji": "",
+    "ex": "Estoy agradecido.",
+    "exZh": "我很感激。",
+    "tip": "真实语篇高频词"
+  },
+  {
+    "es": "significar",
+    "zh": "意味着",
+    "type": "word",
+    "emoji": "",
+    "ex": "Esto significa mucho para mí.",
+    "exZh": "这对我意义重大。",
+    "tip": "真实语篇高频词"
+  },
+  {
+    "es": "unicamente",
+    "zh": "仅仅、只",
+    "type": "word",
+    "emoji": "",
+    "ex": "Queremos ganar únicamente.",
+    "exZh": "我们只想赢。",
+    "tip": "真实语篇高频词"
+  },
+  {
+    "es": "firmar",
+    "zh": "签约",
+    "type": "word",
+    "emoji": "",
+    "ex": "Firmó un contrato nuevo.",
+    "exZh": "他签了一份新合同。",
+    "tip": "真实语篇高频词"
+  },
+  {
+    "es": "finalizar",
+    "zh": "完成终结",
+    "type": "word",
+    "emoji": "",
+    "ex": "Finalizó la jugada con un gol.",
+    "exZh": "他以进球完成了这次进攻。",
+    "tip": "真实语篇高频词"
+  },
+  {
+    "es": "sumar",
+    "zh": "累积、取得",
+    "type": "word",
+    "emoji": "",
+    "ex": "Sumamos tres puntos.",
+    "exZh": "我们拿到了三分。",
+    "tip": "真实语篇高频词"
+  },
+  {
+    "es": "acertar",
+    "zh": "命中、得分",
+    "type": "word",
+    "emoji": "",
+    "ex": "Acertó con el remate.",
+    "exZh": "他射门命中了。",
+    "tip": "真实语篇高频词"
+  },
+  {
+    "es": "encauzar",
+    "zh": "使步入正轨",
+    "type": "word",
+    "emoji": "",
+    "ex": "Encauzaron el partido.",
+    "exZh": "他们让比赛步入正轨。",
+    "tip": "真实语篇高频词"
+  },
+  {
+    "es": "anular",
+    "zh": "取消、判无效",
+    "type": "word",
+    "emoji": "",
+    "ex": "Anularon el gol.",
+    "exZh": "他们判罚进球无效。",
+    "tip": "真实语篇高频词"
+  },
+  {
+    "es": "anunciar",
+    "zh": "宣布",
+    "type": "word",
+    "emoji": "",
+    "ex": "Anunciaron la convocatoria.",
+    "exZh": "他们公布了大名单。",
+    "tip": "真实语篇高频词"
+  },
+  {
+    "es": "aportar",
+    "zh": "贡献、带来",
+    "type": "word",
+    "emoji": "",
+    "ex": "Aporta mucho al equipo.",
+    "exZh": "他为球队贡献很多。",
+    "tip": "真实语篇高频词"
+  },
+  {
+    "es": "identificar",
+    "zh": "认同、识别",
+    "type": "word",
+    "emoji": "",
+    "ex": "Nos identificamos con el club.",
+    "exZh": "我们认同这家俱乐部。",
+    "tip": "真实语篇高频词"
+  },
+  {
+    "es": "brillar",
+    "zh": "闪耀、出色",
+    "type": "word",
+    "emoji": "",
+    "ex": "Brilló en el campo.",
+    "exZh": "他在球场上闪耀。",
+    "tip": "真实语篇高频词"
+  },
+  {
+    "es": "vencer",
+    "zh": "击败",
+    "type": "word",
+    "emoji": "",
+    "ex": "Vencimos al rival.",
+    "exZh": "我们击败了对手。",
+    "tip": "真实语篇高频词"
+  },
+  {
+    "es": "internarse",
+    "zh": "切入、进入",
+    "type": "word",
+    "emoji": "",
+    "ex": "Se internó en el área.",
+    "exZh": "他切入了禁区。",
+    "tip": "真实语篇高频词"
+  },
+  {
+    "es": "senalar",
+    "zh": "判罚、示意",
+    "type": "word",
+    "emoji": "",
+    "ex": "El árbitro señaló la falta.",
+    "exZh": "裁判示意犯规。",
+    "tip": "真实语篇高频词"
+  },
+  {
+    "es": "encadenar",
+    "zh": "连续取得",
+    "type": "word",
+    "emoji": "",
+    "ex": "Encadenan varias victorias.",
+    "exZh": "他们连续取得多场胜利。",
+    "tip": "真实语篇高频词"
+  },
+  {
+    "es": "fraguar",
+    "zh": "铸就、形成",
+    "type": "word",
+    "emoji": "",
+    "ex": "Fraguaron la remontada.",
+    "exZh": "他们铸就了逆转。",
+    "tip": "真实语篇高频词"
+  },
+  {
+    "es": "consecutivo",
+    "zh": "连续的",
+    "type": "word",
+    "emoji": "",
+    "ex": "Es su tercer gol consecutivo.",
+    "exZh": "这是他连续第三个进球。",
+    "tip": "真实语篇高频词"
+  },
+  {
+    "es": "estallar",
+    "zh": "沸腾、爆发",
+    "type": "word",
+    "emoji": "",
+    "ex": "El estadio estalló de alegría.",
+    "exZh": "球场沸腾了。",
+    "tip": "真实语篇高频词"
+  },
+  {
+    "es": "transformar",
+    "zh": "罚进",
+    "type": "word",
+    "emoji": "",
+    "ex": "Transformó el penalti.",
+    "exZh": "他罚进了点球。",
+    "tip": "真实语篇高频词"
+  },
+  {
+    "es": "quedar",
+    "zh": "约见、约定",
+    "type": "word",
+    "emoji": "",
+    "ex": "Quedamos a las seis.",
+    "exZh": "我们约在六点。",
+    "tip": "真实语篇高频词"
+  },
+  {
+    "es": "calentar",
+    "zh": "热身",
+    "type": "word",
+    "emoji": "",
+    "ex": "Calentan antes del partido.",
+    "exZh": "他们赛前热身。",
+    "tip": "真实语篇高频词"
+  },
+  {
+    "es": "agotado",
+    "zh": "精疲力竭的",
+    "type": "word",
+    "emoji": "",
+    "ex": "Está agotado después del partido.",
+    "exZh": "赛后他精疲力竭。",
+    "tip": "真实语篇高频词"
+  },
+  {
+    "es": "despertarse",
+    "zh": "醒来",
+    "type": "word",
+    "emoji": "",
+    "ex": "Se despertó temprano.",
+    "exZh": "他醒得很早。",
+    "tip": "真实语篇高频词"
+  },
+  {
+    "es": "arrepentirse",
+    "zh": "后悔",
+    "type": "word",
+    "emoji": "",
+    "ex": "No se arrepiente.",
+    "exZh": "他不后悔。",
+    "tip": "真实语篇高频词"
+  },
+  {
+    "es": "imponerse",
+    "zh": "战胜、取胜",
+    "type": "word",
+    "emoji": "",
+    "ex": "Se impusieron al rival.",
+    "exZh": "他们战胜了对手。",
+    "tip": "真实语篇高频词"
+  },
+  {
+    "es": "comportar",
+    "zh": "包含、带来",
+    "type": "word",
+    "emoji": "",
+    "ex": "Esto comporta un riesgo.",
+    "exZh": "这带来一定风险。",
+    "tip": "真实语篇高频词"
+  },
+  {
+    "es": "hostil",
+    "zh": "敌对的、不友好的",
+    "type": "word",
+    "emoji": "",
+    "ex": "El ambiente era hostil.",
+    "exZh": "气氛是敌对的。",
+    "tip": "真实语篇高频词"
+  },
+  {
+    "es": "destrozar",
+    "zh": "粉碎、击溃",
+    "type": "word",
+    "emoji": "",
+    "ex": "Destrozaron al rival.",
+    "exZh": "他们击溃了对手。",
+    "tip": "真实语篇高频词"
+  },
+  {
+    "es": "imparable",
+    "zh": "不可阻挡的",
+    "type": "word",
+    "emoji": "",
+    "ex": "Es imparable.",
+    "exZh": "他不可阻挡。",
+    "tip": "真实语篇高频词"
+  },
+  {
+    "es": "vertical",
+    "zh": "直接快速的（打法）",
+    "type": "word",
+    "emoji": "",
+    "ex": "Juegan un fútbol vertical.",
+    "exZh": "他们踢直接快速的足球。",
+    "tip": "真实语篇高频词"
+  },
+  {
+    "es": "desviar",
+    "zh": "改变方向、蹭",
+    "type": "word",
+    "emoji": "",
+    "ex": "Desvió el balón.",
+    "exZh": "他蹭偏了球。",
+    "tip": "真实语篇高频词"
+  },
+  {
+    "es": "provocar",
+    "zh": "造成、制造",
+    "type": "word",
+    "emoji": "",
+    "ex": "Provocó una falta.",
+    "exZh": "他造成了一次犯规。",
+    "tip": "真实语篇高频词"
+  },
+  {
+    "es": "culminar",
+    "zh": "完成、达到高潮",
+    "type": "word",
+    "emoji": "",
+    "ex": "Culminó una gran jugada.",
+    "exZh": "他完成了一次精彩进攻。",
+    "tip": "真实语篇高频词"
+  },
+  {
+    "es": "sensacional",
+    "zh": "精彩的、轰动的",
+    "type": "word",
+    "emoji": "",
+    "ex": "Fue un partido sensacional.",
+    "exZh": "那是一场轰动的比赛。",
+    "tip": "真实语篇高频词"
+  },
+  {
+    "es": "valorar",
+    "zh": "评价、评估",
+    "type": "word",
+    "emoji": "",
+    "ex": "Valoramos su trabajo.",
+    "exZh": "我们评价他的工作。",
+    "tip": "真实语篇高频词"
+  },
+  {
+    "es": "destacar",
+    "zh": "赞扬、突出",
+    "type": "word",
+    "emoji": "",
+    "ex": "Destacó por su juego.",
+    "exZh": "他因出色表现受到赞扬。",
+    "tip": "真实语篇高频词"
+  },
+  {
+    "es": "anotador",
+    "zh": "进球的、得分手",
+    "type": "word",
+    "emoji": "",
+    "ex": "Fue el anotador del gol.",
+    "exZh": "他是进球的功臣。",
+    "tip": "真实语篇高频词"
+  },
+  {
+    "es": "excepcional",
+    "zh": "出众的、例外的",
+    "type": "word",
+    "emoji": "",
+    "ex": "Fue una actuación excepcional.",
+    "exZh": "那是一次出众的表现。",
+    "tip": "真实语篇高频词"
+  },
+  {
+    "es": "sufrir",
+    "zh": "遭受、受伤",
+    "type": "word",
+    "emoji": "",
+    "ex": "Sufrió una lesión.",
+    "exZh": "他遭受了伤病。",
+    "tip": "真实语篇高频词"
+  },
+  {
+    "es": "confirmar",
+    "zh": "确认",
+    "type": "word",
+    "emoji": "",
+    "ex": "Confirmaron la noticia.",
+    "exZh": "他们确认了消息。",
+    "tip": "真实语篇高频词"
+  }
+]

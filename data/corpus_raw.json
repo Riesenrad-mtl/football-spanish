@@ -1,0 +1,200 @@
+[
+  {
+    "id": "PG-X001", "cat": "stadium", "level": "A2", "club": "皇马",
+    "title": "一票难求的伯纳乌", "source": "球场观赛场景 · 真实语境", "url": "https://www.realmadrid.com/es-ES/entradas",
+    "context": "想在伯纳乌看一场皇马比赛，从买票到入场要经历什么？这篇短文带你走一遍。",
+    "paras": [
+      ["Conseguir una entrada para el Bernabéu no es fácil. Los partidos grandes se agotan en minutos y muchos aficionados se quedan sin localidad. Por eso conviene comprar con antelación en la web oficial del club.", "想在伯纳乌弄到一张球票并不容易。焦点比赛的门票几分钟就卖光，很多球迷买不到座位。所以最好提前在俱乐部官网购买。"],
+      ["El día del partido, llegué al estadio dos horas antes. Había mucha cola en la puerta y el control de seguridad fue rápido. Enseñé mi entrada en el móvil y pasé sin problema.", "比赛当天，我提前两小时到了球场。门口排着长队，安检很快。我在手机上出示球票，顺利入场。"],
+      ["Mi asiento estaba en la grada baja, muy cerca del terreno de juego. Desde allí se veía el césped perfecto y se oía el himno del club antes del pitido inicial.", "我的座位在看台下层，离球场很近。从那里能看清完美的草皮，开场哨响前还能听到队歌。"],
+      ["Cuando el equipo salió, toda la grada se puso de pie y gritó a una sola voz. Fue un momento inolvidable. Merece la pena vivirlo al menos una vez en la vida.", "当球队出场时，整个看台都站起来齐声呐喊。那是难忘的时刻。这辈子至少值得体验一次。"]
+    ]
+  },
+  {
+    "id": "PG-X002", "cat": "stadium", "level": "A2", "club": "巴萨",
+    "title": "第一次走进诺坎普", "source": "球场观赛场景 · 真实语境", "url": "https://www.fcbarcelona.es/es/entradas",
+    "context": "一个巴萨球迷第一次走进诺坎普的所见所感。",
+    "paras": [
+      ["Siempre había soñado con visitar el Camp Nou. Cuando por fin entré, me impresionó el tamaño del estadio. La grada parecía un mar de camisetas azulgranas.", "我一直梦想参观诺坎普。终于进去时，球场的宏伟让我震撼。看台像一片红蓝球衣的海洋。"],
+      ["Antes del partido di una vuelta por el museo del club. Allí vi los trofeos, las fotos de los jugadores históricos y la camiseta original del primer equipo.", "赛前我逛了俱乐部博物馆。在那里我看到了奖杯、历史球员的照片和一线队的原始球衣。"],
+      ["En la cantina del estadio pedí un café y un bocadillo. El ambiente era festivo: todos hablaban del once inicial y de las posibilidades del equipo.", "在球场的小吃部我点了咖啡和三明治。气氛很欢乐：大家都在聊首发阵容和球队的前景。"],
+      ["El partido terminó con victoria y la grada entera cantó el himno. Salí del estadio con un recuerdo que no olvidaré nunca.", "比赛以胜利结束，全场看台高唱队歌。我带着永生难忘的回忆离开了球场。"]
+    ]
+  },
+  {
+    "id": "PG-X003", "cat": "narration", "level": "B1", "club": "综合",
+    "title": "解说员是怎么喊球的", "source": "足球解说语言 · 真实语境", "url": "https://www.realmadrid.com/es-ES/noticias",
+    "context": "听懂西语解说，先要熟悉解说员常用的那些词和节奏。",
+    "paras": [
+      ["El balón va para el área, lo recibe el delantero, ¡dispara! Pero el portero hace una parada increíble y despeja el balón al córner.", "球传到禁区，前锋接球，射门！但门将做出了不可思议的扑救，把球解围到角球区。"],
+      ["El árbitro señala falta. El centrocampista coloca el balón, mira, y pita el silbato: ¡comienza la jugada! El equipo ataca por la banda derecha.", "裁判判罚犯规。中场球员摆好球，看了一眼，哨声响起：比赛继续！球队从右路发起进攻。"],
+      ["¡Qué golazo! El extremo regatea a dos defensas, se internó en el área y la metió por la escuadra. El estadio entero estalla de alegría.", "好一个世界波！边锋过掉两名后卫，突入禁区，把球打进球门死角。全场爆发出欢呼。"],
+      ["En el descanso, el narrador comenta las estadísticas: posesión, tiros a puerta y tarjetas. Después vuelve el segundo tiempo y todo empieza de nuevo.", "中场休息时，解说员评论统计数据：控球率、射正和牌。之后下半场开始，一切重新开始。"]
+    ]
+  },
+  {
+    "id": "PG-X004", "cat": "narration", "level": "B1", "club": "马竞",
+    "title": "一次快速反击的全程解说", "source": "足球解说语言 · 真实语境", "url": "https://www.atleticodemadrid.com/noticias",
+    "context": "跟着解说员的节奏，读懂一次反击从断球到进球的全过程。",
+    "paras": [
+      ["Roba el balón el lateral, mira hacia delante y lanza un pase largo. El delantero corre en carrera, supera al defensa y llega al área.", "边路球员断球，抬头看向前方，送出一脚长传。前锋加速奔跑，超过后卫，杀入禁区。"],
+      ["El portero sale, pero el delantero no duda: remata con la izquierda y el balón entra en la red. ¡Gol! El banquillo salta de alegría.", "门将出击，但前锋毫不犹豫：左脚射门，球进了！进球！替补席欢呼雀跃。"],
+      ["El árbitro da el gol por válido después de revisar el VAR. El marcador se pone por delante y el equipo rival busca reaccionar rápido.", "裁判看完 VAR 后判定进球有效。比分领先，对手试图迅速反击。"],
+      ["Los aficionados corean el nombre del goleador. Es una de esas jugadas que se quedan en la memoria de la grada durante mucho tiempo.", "球迷们高喊进球者的名字。这是那种会在看台记忆里留存很久的进球。"]
+    ]
+  },
+  {
+    "id": "PG-X005", "cat": "culture", "level": "B1", "club": "皇马",
+    "title": "什么是Hala Madrid", "source": "球队文化 · 真实语境", "url": "https://www.realmadrid.com/es-ES/club/historia",
+    "context": "一句口号为什么能成为一个俱乐部的灵魂？",
+    "paras": [
+      ["Hala Madrid es mucho más que un grito. Es el lema que los aficionados corean en cada partido, dentro y fuera del Bernabéu.", "Hala Madrid 不只是一声呐喊。它是球迷在每场比赛中、在伯纳乌内外齐声高呼的口号。"],
+      ["El himno del club habla de la historia, de los títulos y del orgullo de pertenecer a una institución grande. Cuando suena, todos los seguidores se ponen de pie.", "队歌唱的是历史、冠军和归属一家伟大俱乐部的自豪。音乐响起时，所有球迷都站了起来。"],
+      ["La rivalidad con otros clubes grandes de España es parte de la cultura del fútbol. Pero por encima de todo está el respeto y la pasión por el juego.", "与西班牙其他豪门的竞争是足球文化的一部分。但最重要的是尊重和热爱这项运动。"],
+      ["Los jugadores que visten la camiseta blanca saben que representan algo especial. Esa identidad se transmite de generación en generación.", "穿上白色球衣的球员明白，他们代表某种特殊的东西。这种认同感代代相传。"]
+    ]
+  },
+  {
+    "id": "PG-X006", "cat": "culture", "level": "B1", "club": "巴萨",
+    "title": "拉玛西亚的孩子们", "source": "球队文化 · 真实语境", "url": "https://www.fcbarcelona.es/es/club/la-masia",
+    "context": "巴萨的青训营拉玛西亚，为什么全世界闻名？",
+    "paras": [
+      ["La Masia es la academia de fútbol del Barça. Allí los niños aprenden a jugar desde muy pequeños, con una filosofía basada en el pase y la posesión del balón.", "拉玛西亚是巴萨的足球青训营。孩子们从很小就在这里学习踢球，理念是传球和控球。"],
+      ["Muchos de los mejores jugadores del club salieron de esta cantera. Algunos debutaron en el primer equipo siendo todavía muy jóvenes.", "俱乐部许多最优秀的球员都出自这座青训营。有些人年纪轻轻就在一线队完成了首秀。"],
+      ["La idea es sencilla: formar personas además de futbolistas. Por eso se cuida la educación y el comportamiento dentro y fuera del campo.", "理念很简单：除了球员，更要培养人。所以无论场内场外，教育和行为举止都很受重视。"],
+      ["Cuando un canterano sube al primer equipo, la grada lo recibe con orgullo. Es el sueño de cualquier niño que entrena en La Masia.", "当青训球员升入一线队时，看台自豪地迎接他。这是每个在拉玛西亚训练的孩子梦想。"]
+    ]
+  },
+  {
+    "id": "PG-X007", "cat": "champions", "level": "B2", "club": "皇马",
+    "title": "伯纳乌的又一个欧冠之夜", "source": "欧冠赛场 · 真实语境", "url": "https://www.realmadrid.com/es-ES/noticias",
+    "context": "欧冠比赛日的氛围，和联赛完全不同。",
+    "paras": [
+      ["La noche europea es especial. Las luces del estadio, el himno de la Champions y la tensión en la grada crean un ambiente único.", "欧战之夜很特别。球场的灯光、欧冠主题曲和看台上的紧张气氛营造出独一无二的氛围。"],
+      ["El equipo salió con una formación sólida y dominó el partido desde el principio. La posesión fue clara y las ocasiones llegaron una tras otra.", "球队以稳固的阵型出场，从一开始就掌控比赛。控球明显占优，机会一个接一个。"],
+      ["En la segunda parte, un gol de cabeza cambió el marcador. Después, el conjunto supo defender la ventaja hasta el pitido final.", "下半场，一个头球改变了比分。之后球队稳守优势直到终场哨响。"],
+      ["Al terminar, los jugadores celebraron con la grada. Otra noche para recordar en la historia del club.", "结束后，球员们和看台一起庆祝。这是俱乐部历史上又一个值得铭记的夜晚。"]
+    ]
+  },
+  {
+    "id": "PG-X008", "cat": "champions", "level": "B2", "club": "马竞",
+    "title": "马竞的欧战钢铁防线", "source": "欧冠赛场 · 真实语境", "url": "https://www.atleticodemadrid.com/noticias",
+    "context": "马竞以防守著称，欧战里常常上演以弱胜强。",
+    "paras": [
+      ["El Atlético es conocido por su defensa sólida y su disciplina táctica. En Europa, ese estilo ha dado grandes alegrías a sus aficionados.", "马竞以稳固的防守和战术纪律著称。在欧洲赛场，这种风格给球迷带来过巨大喜悦。"],
+      ["El partido fue igualado y tenso. El portero hizo varias paradas clave y la defensa aguantó cada embate del rival.", "比赛势均力敌、紧张激烈。门将几次关键扑救，后防线顶住了对手的每一次猛攻。"],
+      ["En el minuto ochenta, una contra rapidísima terminó en gol. El estadio entero se levantó en un solo movimiento.", "第八十分钟，一次极快的反击以进球告终。全场观众同时站了起来。"],
+      ["Al final, el equipo selló la victoria y los seguidores celebraron una noche más en la competición europea.", "最终球队锁定胜局，球迷们庆祝又一个欧战之夜。"]
+    ]
+  },
+  {
+    "id": "PG-X009", "cat": "interview", "level": "B1", "club": "皇马",
+    "title": "前锋谈自己的进球状态", "source": "球员专访 · 真实语境", "url": "https://www.realmadrid.com/es-ES/noticias",
+    "context": "一名前锋接受采访，谈进球、球队和球迷。",
+    "paras": [
+      ["Pregunta: Estás marcando muchos goles esta temporada. ¿Qué sientes? Respuesta: Estoy muy contento, pero el mérito es del equipo, que me da buenos pases.", "问：这赛季你进了很多球，感觉如何？答：我很开心，但功劳属于球队，他们给我送出好传球。"],
+      ["Pregunta: ¿Cómo preparas cada partido? Respuesta: Me concentro en mi trabajo, escucho al entrenador y trato de estar bien físicamente.", "问：你如何准备每场比赛？答：我专注于自己的工作，听教练安排，努力保持好身体状态。"],
+      ["Pregunta: La grada canta tu nombre. Respuesta: Se siente increíble. Me alegra mucho saber que la afición valora mi esfuerzo.", "问：看台在喊你的名字。答：感觉难以置信。知道球迷认可我的努力，我非常高兴。"],
+      ["Pregunta: ¿Cuál es tu objetivo? Respuesta: Seguir aprendiendo, ayudar al equipo y ganar títulos. Eso es lo que importa.", "问：你的目标是什么？答：继续学习，帮助球队，赢得冠军。这才是最重要的。"]
+    ]
+  },
+  {
+    "id": "PG-X010", "cat": "interview", "level": "B1", "club": "巴萨",
+    "title": "中场核心谈成长与梦想", "source": "球员专访 · 真实语境", "url": "https://www.fcbarcelona.es/es/futbol/primer-equipo/noticias",
+    "context": "一名中场球员讲述自己的成长经历。",
+    "paras": [
+      ["De pequeño jugaba en la calle con mis amigos. Nunca imaginé que llegaría a jugar en un club tan grande.", "小时候我和朋友们在街上踢球。我从没想过自己会在这么大的俱乐部踢球。"],
+      ["El aprendizaje fue importante. Tuve que mejorar mi técnica y entender el juego colectivo para adaptarme al primer equipo.", "学习很重要。我必须提高技术、理解团队打法，才能适应一线队。"],
+      ["Mi sueño era jugar la Champions y representar a mi país. Poco a poco he ido cumpliendo esos objetivos.", "我的梦想是踢欧冠、代表我的国家。我一点一点实现了这些目标。"],
+      ["Ahora quiero seguir creciendo y ayudar a los compañeros. Todavía me queda mucho por aprender.", "现在我想继续成长，帮助队友。我还有很多要学。"]
+    ]
+  },
+  {
+    "id": "PG-X011", "cat": "press", "level": "B2", "club": "皇马",
+    "title": "主帅发布会：谈伤病和轮换", "source": "教练发布会 · 真实语境", "url": "https://www.realmadrid.com/es-ES/noticias",
+    "context": "赛前发布会上，记者最关心伤病和首发安排。",
+    "paras": [
+      ["Pregunta: ¿Cómo está el equipo antes del partido? Respuesta: Bien. Hemos entrenado con intensidad y todos están concentrados en el objetivo.", "问：赛前球队状态如何？答：很好。我们训练强度不低，所有人都专注于目标。"],
+      ["Pregunta: Hay dudas sobre la alineación. Respuesta: Tomaré la decisión después del entrenamiento de mañana. Valoro el estado de cada jugador.", "问：首发阵容还有疑问。答：我会在明天训练后决定。我会评估每个球员的状态。"],
+      ["Pregunta: ¿Es importante rotar el once? Respuesta: Sí, el calendario es apretado y necesitamos a todos. La plantilla está preparada.", "问：轮换首发重要吗？答：是的，赛程密集，我们需要所有人。阵容已经准备好了。"],
+      ["Pregunta: ¿Qué espera del rival? Respuesta: Un partido difícil. Respetamos al adversario, pero confiamos en nuestro trabajo.", "问：你期待对手表现如何？答：一场艰难的比赛。我们尊重对手，但相信自己的工作。"]
+    ]
+  },
+  {
+    "id": "PG-X012", "cat": "news", "level": "B1", "club": "马竞",
+    "title": "球队公布最新伤病情况", "source": "球队新闻 · 真实语境", "url": "https://www.atleticodemadrid.com/noticias",
+    "context": "俱乐部官网常见的伤停公告，学会读懂球员状态。",
+    "paras": [
+      ["El club ha informado de que un jugador sufre una lesión muscular. Los servicios médicos le han realizado pruebas y confirmaron el diagnóstico.", "俱乐部通报一名球员遭遇肌肉伤病。队医为他做了检查并确认了诊断。"],
+      ["El centrocampista se retiró del último partido con molestias y no podrá entrenar con el grupo durante unos días.", "这名中场球员在上一场比赛中因不适离场，几天内无法与球队一起训练。"],
+      ["El equipo de fisioterapia trabajará con él para acelerar su recuperación. No hay fecha exacta de regreso.", "理疗团队将与他合作加快康复。目前没有确切的复出日期。"],
+      ["El entrenador confía en el resto de la plantilla y asegura que hay alternativas para cubrir su ausencia.", "教练信任其余队员，表示有备选方案来弥补他的缺席。"]
+    ]
+  },
+  {
+    "id": "PG-X013", "cat": "report", "level": "B2", "club": "皇马",
+    "title": "一场逆转取胜的战报", "source": "媒体战报 · 真实语境", "url": "https://www.realmadrid.com/es-ES/noticias",
+    "context": "读懂战报里是怎么描述比分变化和关键球的。",
+    "paras": [
+      ["El partido empezó con el equipo local dominando. En el minuto veinte, un gol del rival puso el marcador en contra.", "比赛开始时主队占据主动。第二十分钟，对手的进球让比分落后。"],
+      ["Tras el descanso, el conjunto visitante reaccionó. Dos goles en diez minutos dieron la vuelta al marcador y cambiaron el partido.", "中场休息后，客队奋起反击。十分钟内的两个进球扭转了比分，改变了比赛走势。"],
+      ["El delantero firmó un doblete y el mediocampista asistió en ambos goles. La defensa aguantó el empuje final del rival.", "前锋梅开二度，中场球员两次助攻。后防线顶住了对手最后的反扑。"],
+      ["Con este triunfo, el equipo suma tres puntos clave y se coloca en lo más alto de la clasificación.", "凭借这场胜利，球队拿到关键三分，登上积分榜首位。"]
+    ]
+  },
+  {
+    "id": "PG-X014", "cat": "report", "level": "B2", "club": "巴萨",
+    "title": "一场大胜背后的数据", "source": "媒体战报 · 真实语境", "url": "https://www.fcbarcelona.es/es/futbol/primer-equipo/noticias",
+    "context": "战报里的统计数据，是理解比赛的重要线索。",
+    "paras": [
+      ["El equipo goleó al rival con un resultado claro. Dominó la posesión durante casi todo el encuentro y creó muchas ocasiones de gol.", "球队以悬殊比分大胜对手。几乎全场掌控控球权，创造出很多进球机会。"],
+      ["Las estadísticas reflejan el dominio: más de sesenta por ciento de posesión y numerosos tiros a puerta.", "统计数据反映出优势：控球率超过百分之六十，射门次数众多。"],
+      ["El delantero firmó un doblete y varios compañeros también encontraron la red. El banquillo aportó frescura en la segunda parte.", "前锋梅开二度，几名队友也取得了进球。替补席在下半场带来了活力。"],
+      ["El técnico destacó la mentalidad del equipo y la importancia de mantener la exigencia en cada partido.", "主教练赞扬了球队的心态，以及每场比赛都保持高标准的重要性。"]
+    ]
+  },
+  {
+    "id": "PG-X015", "cat": "fifa", "level": "A2", "club": "综合",
+    "title": "酒吧里的看球之夜", "source": "球迷生活 · 真实语境", "url": "https://www.realmadrid.com/es-ES/noticias",
+    "context": "约上朋友去酒吧看球，是很多球迷的日常。",
+    "paras": [
+      ["El sábado por la noche quedé con mis amigos en un bar para ver el partido. Reservamos una mesa cerca de la pantalla grande.", "周六晚上我和朋友约在一家酒吧看球。我们订了靠近大屏幕的桌子。"],
+      ["Pedimos algo de comer y comentamos el once inicial. Todos teníamos una predicción distinta sobre el resultado.", "我们点了些吃的，聊着首发阵容。大家对结果各有预测。"],
+      ["Cuando el equipo marcó, el bar entero se levantó. Brindamos con nuestras copas y celebramos el gol como si estuviéramos en el estadio.", "球队进球时，整个酒吧都站了起来。我们举杯庆祝，就像身在球场一样。"],
+      ["Aunque perdiera, pasar la noche con los amigos siempre merece la pena. El fútbol es también una excusa para estar juntos.", "就算输了，和朋友共度这一晚总是值得的。足球也是相聚的理由。"]
+    ]
+  },
+  {
+    "id": "PG-X016", "cat": "fifa", "level": "A2", "club": "综合",
+    "title": "熬夜看球的代价", "source": "球迷生活 · 真实语境", "url": "https://www.realmadrid.com/es-ES/noticias",
+    "context": "欧冠比赛常常在中国是凌晨，熬夜看球是什么体验？",
+    "paras": [
+      ["La Champions se juega por la noche en Europa, pero para mí son las tres de la madrugada. Aun así, no me pierdo ni un partido.", "欧冠在欧洲晚上进行，但对我来说是凌晨三点。即便如此，我一场都不落下。"],
+      ["Preparo café antes del partido y intento mantenerme despierto. A veces me quedo dormido en el descanso y me despierto con el segundo tiempo empezado.", "赛前我准备好咖啡，努力保持清醒。有时中场休息时睡着了，下半场开始才醒。"],
+      ["Al día siguiente cuesta madrugar, pero no me arrepiento. Ver a mi equipo jugar vale cada minuto de sueño perdido.", "第二天早起很痛苦，但我不后悔。看球队比赛值得牺牲每一分钟睡眠。"],
+      ["Los fines de semana, la repetición del partido es mi plan favorito. La disfruto tranquilo, sin la presión del resultado.", "周末看重播是我最喜欢的安排。我悠闲地享受，没有结果的压力。"]
+    ]
+  },
+  {
+    "id": "PG-X017", "cat": "interview", "level": "B1", "club": "马竞",
+    "title": "老将谈更衣室的秘密", "source": "球员专访 · 真实语境", "url": "https://www.atleticodemadrid.com/noticias",
+    "context": "一名老队员讲述更衣室的氛围。",
+    "paras": [
+      ["El vestuario es el lugar donde se construye el equipo. Allí se habla de todo: del partido, de los compañeros y también de la vida.", "更衣室是打造团队的地方。在那里什么都能聊：比赛、队友，还有生活。"],
+      ["Los jugadores más jóvenes aprenden de los veteranos. Les enseñamos la importancia del esfuerzo diario y del respeto.", "年轻球员向老队员学习。我们教会他们日常努力和尊重的重要性。"],
+      ["Antes de los partidos, el capitán dice unas palabras. No son grandes discursos, pero nos ayudan a concentrarnos.", "比赛前，队长会说几句话。不是长篇大论，但能帮我们集中注意力。"],
+      ["Cuando ganamos, la celebración en el vestuario es especial. Es el momento que todos recordamos años después.", "赢球时，更衣室里的庆祝很特别。那是多年后大家仍会记起的时刻。"]
+    ]
+  },
+  {
+    "id": "PG-X018", "cat": "news", "level": "B1", "club": "巴萨",
+    "title": "新援加盟的第一天", "source": "球队新闻 · 真实语境", "url": "https://www.fcbarcelona.es/es/futbol/primer-equipo/noticias",
+    "context": "一名新球员加盟后的第一个交易日。",
+    "paras": [
+      ["El club ha anunciado la incorporación de un nuevo jugador. Ha firmado un contrato por varias temporadas y ya se ha unido al grupo.", "俱乐部宣布了一名新球员的加盟。他签下了一份多个赛季的合同，已经加入球队。"],
+      ["En su primer día, el jugador visitó las instalaciones y conoció a sus compañeros. También pasó el reconocimiento médico habitual.", "第一天，球员参观了训练设施，认识了队友，还完成了例行体检。"],
+      ["El técnico cuenta con él para reforzar una posición importante. Su polivalencia y su experiencia son muy valoradas.", "教练希望他加强一个重要位置。他的多面性和经验备受看重。"],
+      ["Los aficionados recibieron la noticia con ilusión. Todos esperan que aporte desde el primer momento.", "球迷们满怀期待地迎接这条消息。大家都希望他从一开始就做出贡献。"]
+    ]
+  }
+]
