@@ -76,9 +76,11 @@ a { color: inherit; }
 }
 .brand { display: flex; align-items: center; gap: 10px; cursor: pointer; user-select: none; }
 .brand-name {
-  font-family: "STXingkai", "华文行楷", "STKaiti", "KaiTi SC", "KaiTi", "楷体", "Kaiti SC", cursive, serif;
-  font-size: 21px; font-weight: 700; letter-spacing: .02em;
-  color: var(--accent); text-shadow: 0 1px 0 rgba(255,255,255,.6);
+  font-family: "STXinwei", "华文新魏", "Microsoft YaHei", "微软雅黑", "PingFang SC", serif;
+  font-size: 27px; font-weight: 800; letter-spacing: .1em;
+  color: var(--accent); line-height: 1;
+  -webkit-text-stroke: .4px var(--accent-hover);
+  text-shadow: 0 2px 6px rgba(0,0,0,.08), 0 1px 0 rgba(255,255,255,.7);
 }
 .top-stats { display: flex; gap: 8px; align-items: center; }
 .tstat {
@@ -111,8 +113,8 @@ button.tstat:hover b { color: var(--red); }
 }
 .hero-eyebrow .dash { width: 22px; height: 2px; background: var(--accent); opacity: .55; border-radius: 2px; }
 .hero h1 {
-  font-size: clamp(32px, 6.5vw, 52px); line-height: 1.06; font-weight: 800;
-  letter-spacing: -.04em; margin-bottom: 14px; max-width: 560px;
+  font-size: clamp(29px, 5vw, 42px); line-height: 1.12; font-weight: 800;
+  letter-spacing: -.035em; margin-bottom: 14px; max-width: 560px;
 }
 .hero p {
   font-size: 15px; line-height: 1.6; color: var(--ink-2);
@@ -152,7 +154,7 @@ button.tstat:hover b { color: var(--red); }
 .qc-value { font-size: 15px; font-weight: 750; letter-spacing: -.02em; }
 .qc-value b { font-size: 22px; font-weight: 800; }
 
-/* ---------- 九大场景网格 ---------- */
+/* ---------- 场景网格 ---------- */
 .scene-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; }
 .scene-card {
   position: relative; overflow: hidden;
@@ -204,7 +206,7 @@ button.tstat:hover b { color: var(--red); }
 }
 .back-btn:hover { background: var(--accent-soft); }
 .scene-title-row { display: flex; align-items: center; gap: 16px; }
-.scene-title-text h1 { font-size: 28px; font-weight: 800; letter-spacing: -.03em; }
+.scene-title-text h1 { font-size: 24px; font-weight: 800; letter-spacing: -.03em; }
 .scene-title-text .s { font-size: 14px; color: var(--ink-3); font-style: italic; margin-top: 2px; }
 .scene-desc { font-size: 14px; color: var(--ink-2); margin-top: 16px; line-height: 1.6; max-width: 620px; }
 
@@ -278,7 +280,7 @@ button.tstat:hover b { color: var(--red); }
 .pc-top { display: flex; align-items: center; gap: 8px; margin-bottom: 8px; flex-wrap: wrap; }
 .pc-club { font-size: 11px; font-weight: 700; padding: 3px 9px; border-radius: var(--r-pill); color: #fff; }
 .pc-level { font-size: 11px; font-weight: 700; padding: 3px 9px; border-radius: var(--r-pill); background: var(--bg); color: var(--ink-2); border: 1px solid var(--sep); }
-.pc-real { font-size: 11px; font-weight: 700; padding: 3px 9px; border-radius: var(--r-pill); background: #e8f5ee; color: #0b7a52; border: 1px solid #bfe5d1; }
+.pc-real { font-size: 11px; font-weight: 700; padding: 3px 9px; border-radius: var(--r-pill); background: var(--accent-soft); color: var(--accent); border: 1px solid transparent; }
 .pc-written { font-size: 11px; font-weight: 700; padding: 3px 9px; border-radius: var(--r-pill); background: var(--bg); color: var(--ink-3); border: 1px solid var(--sep); }
 .pc-done { font-size: 11px; font-weight: 700; color: var(--accent); margin-left: auto; }
 .pc-title { font-size: 16px; font-weight: 720; letter-spacing: -.02em; margin-bottom: 5px; }
@@ -662,9 +664,9 @@ button.tstat:hover b { color: var(--red); }
   display: flex; flex-direction: column; align-items: flex-start; gap: 10px;
   width: 100%; max-width: 480px; text-align: left;
   margin-top: 22px; padding: 22px 24px 21px 26px;
-  background: linear-gradient(135deg, #12875e 0%, #0b7a52 52%, #085f42 100%);
+  background: var(--accent-grad, linear-gradient(135deg, #12875e 0%, #0b7a52 52%, #085f42 100%));
   color: #fff; border-radius: 20px;
-  box-shadow: 0 12px 30px rgba(11,122,82,.28), inset 0 1px 0 rgba(255,255,255,.12);
+  box-shadow: 0 12px 30px rgba(var(--accent-glow, 11,122,82),.28), inset 0 1px 0 rgba(255,255,255,.12);
   transition: transform var(--fast), box-shadow var(--fast);
 }
 /* 左侧翡翠竖条 */
@@ -680,7 +682,7 @@ button.tstat:hover b { color: var(--red); }
   box-shadow: 0 0 0 22px rgba(255,255,255,.035), 0 0 0 46px rgba(255,255,255,.025);
   pointer-events: none;
 }
-.today-card:hover { transform: translateY(-3px); box-shadow: 0 18px 40px rgba(11,122,82,.36), inset 0 1px 0 rgba(255,255,255,.12); }
+.today-card:hover { transform: translateY(-3px); box-shadow: 0 18px 40px rgba(var(--accent-glow, 11,122,82),.36), inset 0 1px 0 rgba(255,255,255,.12); }
 .today-card:active { transform: translateY(-1px) scale(.995); }
 .tc-eyebrow {
   position: relative; z-index: 1;
@@ -707,24 +709,29 @@ button.tstat:hover b { color: var(--red); }
   background: var(--bg-elev); border: 1px solid var(--sep); border-radius: var(--r-lg);
   padding: 18px 20px; box-shadow: var(--sh-1); margin: 0 4px;
 }
-.fp-numbers { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-bottom: 18px; }
-.fp-num { display: flex; flex-direction: column; align-items: center; gap: 3px; }
-.fp-num b { font-size: 26px; font-weight: 800; letter-spacing: -.03em; color: var(--ink); font-variant-numeric: tabular-nums; }
+.fp-numbers { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0; margin-bottom: 20px; }
+.fp-num { display: flex; flex-direction: column; align-items: center; gap: 4px; position: relative; }
+.fp-num + .fp-num::before {
+  content: ''; position: absolute; left: 0; top: 8%; height: 84%;
+  width: 1px; background: var(--sep);
+}
+.fp-num b { font-size: 30px; font-weight: 800; letter-spacing: -.04em; color: var(--ink); font-variant-numeric: tabular-nums; line-height: 1; }
 .fp-num span { font-size: 11.5px; color: var(--ink-3); font-weight: 600; }
-.fp-calendar { display: flex; gap: 7px; justify-content: space-between; }
-.fp-day { flex: 1; display: flex; flex-direction: column; align-items: center; gap: 6px; }
+.fp-calendar { display: flex; gap: 6px; justify-content: space-between; }
+.fp-day { flex: 1; display: flex; flex-direction: column; align-items: center; gap: 7px; }
 .fp-dot {
-  width: 100%; max-width: 34px; height: 34px; border-radius: 10px;
+  width: 100%; max-width: 38px; height: 38px; border-radius: 12px;
   background: var(--bg); border: 1px solid var(--sep);
   display: flex; align-items: center; justify-content: center;
-  font-size: 13px; font-weight: 700; color: var(--ink-3);
+  font-size: 13px; font-weight: 700; color: var(--ink-3); font-variant-numeric: tabular-nums;
   transition: background var(--fast), color var(--fast), transform var(--fast);
 }
 .fp-day.studied .fp-dot { background: var(--accent-soft); border-color: transparent; color: var(--accent); }
-.fp-day.today .fp-dot { box-shadow: inset 0 0 0 1.5px var(--accent); }
-.fp-day.today.studied .fp-dot { background: var(--accent); color: #fff; }
+.fp-tick { font-size: 17px; font-weight: 800; line-height: 1; }
+.fp-day.today .fp-dot { box-shadow: inset 0 0 0 2px var(--accent); color: var(--accent); }
+.fp-day.today.studied .fp-dot { background: var(--accent); border-color: transparent; color: #fff; }
 .fp-label { font-size: 11px; color: var(--ink-3); font-weight: 600; }
-.fp-day.today .fp-label { color: var(--accent); }
+.fp-day.today .fp-label { color: var(--accent); font-weight: 750; }
 
 /* ---------- 语篇阅读进度条（滚动吸顶） ---------- */
 .pd-readbar {
@@ -870,3 +877,55 @@ button.tstat:hover b { color: var(--red); }
   font-size: 13px; font-weight: 650; color: var(--ink-3); cursor: pointer;
 }
 .transfer-close:hover { color: var(--ink); }
+
+/* ---------- 我的主队 ---------- */
+.fav-section { margin-bottom: 30px; }
+.fav-head { display: flex; flex-direction: column; gap: 4px; margin-bottom: 12px; }
+.fav-label { font-size: 15px; font-weight: 750; letter-spacing: -.02em; color: var(--ink); }
+.fav-sub { font-size: 12px; color: var(--ink-3); line-height: 1.5; }
+.fav-row { display: flex; flex-wrap: wrap; gap: 9px; }
+.fav-btn {
+  display: inline-flex; align-items: center; gap: 7px;
+  padding: 8px 15px; border: 1px solid var(--sep-strong); border-radius: var(--r-pill);
+  background: var(--bg-elev); color: var(--ink-2);
+  font-size: 13px; font-weight: 650; cursor: pointer;
+  transition: all var(--fast); box-shadow: var(--sh-1);
+}
+.fav-btn:hover { transform: translateY(-1px); border-color: var(--fav); color: var(--fav); }
+.fav-btn.active { background: var(--fav); border-color: var(--fav); color: #fff; box-shadow: 0 4px 14px rgba(0,0,0,.12); }
+.fav-btn.active .fav-dot { box-shadow: 0 0 0 2px rgba(255,255,255,.45); }
+.fav-dot { width: 9px; height: 9px; border-radius: 50%; display: inline-block; }
+
+/* 主队队徽展示区 */
+.fav-crest-box {
+  display: flex; align-items: center; gap: 15px;
+  margin-top: 16px; padding: 15px 18px;
+  background: var(--accent-tint); border: 1px solid var(--accent-soft);
+  border-radius: 18px;
+}
+.fav-crest-box[hidden] { display: none; }
+.crest-badge { width: 62px; height: 74px; flex: none; filter: drop-shadow(0 6px 10px rgba(0,0,0,.18)); }
+.crest-meta { display: flex; flex-direction: column; gap: 3px; }
+.crest-kicker { font-size: 11px; font-weight: 700; color: var(--accent); letter-spacing: .06em; }
+.crest-name { font-size: 18px; font-weight: 800; color: var(--ink); letter-spacing: -.02em; }
+.crest-desc { font-size: 12px; color: var(--ink-3); }
+
+/* ---------- 语篇难度筛选 ---------- */
+.passage-filters { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-bottom: 10px; }
+.pf-label { font-size: 12.5px; font-weight: 700; color: var(--ink-3); margin-right: 2px; }
+.pf-btn {
+  padding: 6px 14px; border: 1px solid var(--sep-strong); border-radius: var(--r-pill);
+  background: var(--bg-elev); color: var(--ink-2); font-size: 12.5px; font-weight: 650;
+  cursor: pointer; transition: all var(--fast);
+}
+.pf-btn:hover { border-color: var(--accent); color: var(--accent); }
+.pf-btn.active { background: var(--accent); border-color: var(--accent); color: #fff; }
+.fav-note {
+  font-size: 12px; color: var(--accent); font-weight: 650;
+  background: var(--accent-tint); border-radius: var(--r-sm);
+  padding: 7px 12px; margin-bottom: 12px;
+}
+.pc-fav {
+  font-size: 10px; font-weight: 750; color: #fff; letter-spacing: .02em;
+  background: var(--accent); border-radius: var(--r-pill); padding: 2px 7px;
+}
