@@ -99,6 +99,41 @@
   // 无图标：全部改为纯文字/数字排版（用户偏好）
   const ICON = { back: '', chev: '', check: '已完', plus: '', speak: '', flame: '', star: '', link: '', book: '', layers: '' };
 
+  // 我的主队：选项、队服主题色（选后全站强调色跟队服走）、队服渐变（语篇标签）
+  const FAV_CLUBS = [
+    { name: '皇马', short: '皇马', full: '皇家马德里', abbr: 'RMA', accent: '#1b3a8f', hover: '#152c6e', soft: '#e8ecf8', tint: '#f2f5fb', grad: ['#2b509f', '#1b3a8f', '#12275f'], glow: '27,58,143' },
+    { name: '巴萨', short: '巴萨', full: '巴塞罗那', abbr: 'FCB', accent: '#9b1a4a', hover: '#7d143b', soft: '#f7e8ee', tint: '#fbf2f5', grad: ['#b02055', '#9b1a4a', '#6d1233'], glow: '155,26,74' },
+    { name: '马竞', short: '马竞', full: '马德里竞技', abbr: 'ATM', accent: '#b52c25', hover: '#93231d', soft: '#f9eae8', tint: '#fcf4f3', grad: ['#d0322a', '#b52c25', '#8a1f1a'], glow: '181,44,37' }
+  ];
+  const DEFAULT_ACCENT = { accent: '#0b7a52', hover: '#096444', soft: '#e7f3ed', tint: '#f0f8f4', grad: ['#12875e', '#0b7a52', '#085f42'], glow: '11,122,82' };
+  function favClubCfg() { return FAV_CLUBS.find(c => c.name === progress.favClub) || null; }
+  function applyTheme() {
+    const c = favClubCfg() || DEFAULT_ACCENT;
+    const root = document.documentElement;
+    root.style.setProperty('--accent', c.accent);
+    root.style.setProperty('--accent-hover', c.hover);
+    root.style.setProperty('--accent-soft', c.soft);
+    root.style.setProperty('--accent-tint', c.tint);
+    root.style.setProperty('--accent-glow', c.glow);
+    root.style.setProperty('--accent-grad', 'linear-gradient(135deg,' + c.grad[0] + ' 0%,' + c.grad[1] + ' 52%,' + c.grad[2] + ' 100%)');
+  }
+
+  // 队徽：纯 SVG 盾形徽章，队服渐变色，不依赖外部图片、不碰俱乐部商标
+  function crestSvg(cfg, cls) {
+    if (!cfg) return '';
+    const id = 'crest-' + cfg.abbr;
+    return '<svg class="' + (cls || '') + '" viewBox="0 0 64 76" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="' + esc(cfg.full) + '队徽">' +
+      '<defs><linearGradient id="' + id + '" x1="0" y1="0" x2="0" y2="1">' +
+      '<stop offset="0" stop-color="' + cfg.grad[0] + '"/><stop offset="0.52" stop-color="' + cfg.grad[1] + '"/><stop offset="1" stop-color="' + cfg.grad[2] + '"/>' +
+      '</linearGradient></defs>' +
+      '<path d="M32 3 L59 12 L59 41 Q59 61 32 74 Q5 61 5 41 L5 12 Z" fill="url(#' + id + ')" stroke="rgba(255,255,255,.9)" stroke-width="2.5"/>' +
+      '<path d="M32 3 L59 12 L59 23 L32 15 L5 23 L5 12 Z" fill="rgba(255,255,255,.15)"/>' +
+      '<path d="M10 43 L54 43" stroke="rgba(255,255,255,.35)" stroke-width="1.4"/>' +
+      '<text x="32" y="38" text-anchor="middle" font-size="18" font-weight="800" fill="#fff" letter-spacing="1">' + esc(cfg.abbr) + '</text>' +
+      '<text x="32" y="60" text-anchor="middle" font-size="11" font-weight="700" fill="#fff" opacity=".92">' + esc(cfg.short) + '</text>' +
+      '</svg>';
+  }
+
   function speak(text, rate) {
     if (!('speechSynthesis' in window)) { toast('当前浏览器不支持朗读'); return; }
     try {
@@ -128,7 +163,7 @@
       srs: {}, learned: {}, wrongBook: {}, passageWords: {},
       streak: 0, lastStudy: '', todayDate: today(), todayReviewed: 0,
       passagesDone: {}, lessonDone: {},
-      dayLog: {}, seenIntro: {}
+      dayLog: {}, seenIntro: {}, favClub: ''
     };
   }
   // 规范化进度：确保字段齐全、类型正确（加载本地与导入转移码共用）
@@ -141,6 +176,7 @@
     obj.streak = Number.isFinite(p.streak) ? p.streak : 0;
     obj.todayReviewed = Number.isFinite(p.todayReviewed) ? p.todayReviewed : 0;
     obj.lastStudy = typeof p.lastStudy === 'string' ? p.lastStudy : '';
+    obj.favClub = typeof p.favClub === 'string' && FAV_CLUBS.some(c => c.name === p.favClub) ? p.favClub : '';
     obj.todayDate = typeof p.todayDate === 'string' ? p.todayDate : today();
     if (obj.todayDate !== today()) { obj.todayDate = today(); obj.todayReviewed = 0; }
     return obj;
@@ -287,17 +323,61 @@
     window.scrollTo(0, 0);
   }
 
+  // ---------- 我的主队选择 ----------
+  function renderFavRow() {
+    const row = $('favRow');
+    if (!row) return;
+    const cur = progress.favClub || '';
+    const hint = $('favHint');
+    if (hint) hint.textContent = cur
+      ? '已选 ' + cur + '，语篇优先给你看主队，界面换成队服色。再点一次可取消'
+      : '选一支，语篇优先给你看主队，界面也换成队服色';
+    let html = '<button class="fav-btn' + (cur ? '' : ' active') + '" data-club="" style="--fav:var(--accent)">全部</button>';
+    FAV_CLUBS.forEach(c => {
+      html += '<button class="fav-btn' + (cur === c.name ? ' active' : '') + '" data-club="' + esc(c.name) + '" style="--fav:' + c.accent + '">' +
+        '<span class="fav-dot" style="background:' + c.accent + '"></span>' + esc(c.short) + '</button>';
+    });
+    row.innerHTML = html;
+    const box = $('favCrestBox');
+    if (box) {
+      const cfg = favClubCfg();
+      if (cfg) {
+        box.innerHTML = crestSvg(cfg, 'crest-badge') +
+          '<div class="crest-meta"><span class="crest-kicker">我的主队</span>' +
+          '<strong class="crest-name">' + esc(cfg.full) + '</strong>' +
+          '<span class="crest-desc">语篇优先、队服配色都跟着它走</span></div>';
+        box.hidden = false;
+      } else {
+        box.innerHTML = '';
+        box.hidden = true;
+      }
+    }
+    row.querySelectorAll('.fav-btn').forEach(b => b.addEventListener('click', () => {
+      const next = b.dataset.club;
+      progress.favClub = (next && progress.favClub !== next) ? next : '';
+      saveProgress();
+      applyTheme();
+      renderFavRow();
+      toast(progress.favClub ? '已设为你的主队：' + progress.favClub : '已取消主队，显示全部');
+    }));
+  }
+
   // ---------- 首页 ----------
   function renderHome() {
     showView('viewHome');
+    applyTheme();
     $('statStreak').textContent = progress.streak || 0;
+    renderFavRow();
     if ($('topLibVal')) $('topLibVal').textContent = learnedCount();
     const due = dueItems().length;
 
     // 今日三分钟主卡：明确告诉初学者今天要做什么、产出什么
     const taskEl = $('todayTask'), goEl = $('todayGo');
     if (taskEl) {
-      if (due > 0) {
+      if (due > 20) {
+        taskEl.textContent = '有 ' + due + ' 个词欠着，今天先清最该记的 20 个';
+        if (goEl) goEl.textContent = '开始清欠账（分批消化）';
+      } else if (due > 0) {
         taskEl.textContent = '今天：复习 ' + due + ' 个到期的词';
         if (goEl) goEl.textContent = '开始今天的 3 分钟';
       } else if (learnedCount() === 0) {
@@ -342,7 +422,7 @@
     for (let i = 6; i >= 0; i--) {
       const d = new Date(Date.now() - i * DAY);
       const key = d.toISOString().slice(0, 10);
-      days.push({ key, label: dow[d.getDay()], studied: !!progress.dayLog[key] && (progress.dayLog[key].words + progress.dayLog[key].passages) > 0, today: key === todayStr });
+      days.push({ key, num: d.getDate(), label: dow[d.getDay()], studied: !!progress.dayLog[key] && (progress.dayLog[key].words + progress.dayLog[key].passages) > 0, today: key === todayStr });
     }
     let weekWords = 0, weekPassages = 0, weekDays = 0;
     days.forEach(d => {
@@ -357,8 +437,8 @@
     if (cal) {
       cal.innerHTML = days.map(d =>
         '<div class="fp-day' + (d.studied ? ' studied' : '') + (d.today ? ' today' : '') + '">' +
-        '<div class="fp-dot">' + (d.studied ? '·' : '') + '</div>' +
-        '<div class="fp-label">' + d.label + '</div></div>'
+        '<div class="fp-dot">' + (d.studied ? '<span class="fp-tick">✓</span>' : d.num) + '</div>' +
+        '<div class="fp-label">' + (d.today ? '今天' : d.label) + '</div></div>'
       ).join('');
     }
   }
@@ -393,10 +473,12 @@
 
   // ---------- 场景详情 ----------
   let curScene = null;
+  let passageLevelFilter = 'all';
   function openScene(id) {
     const sc = SCENES.find(s => s.id === id);
     if (!sc) { toast('场景不存在'); return; }
     curScene = sc;
+    passageLevelFilter = 'all';
     showView('viewScene');
     $('sceneTitle').textContent = sc.name;
     $('sceneSub').textContent = sc.sub;
@@ -443,13 +525,31 @@
   }
   function renderScenePassages() {
     const pane = $('panePassages');
-    const base = PASSAGES.filter(p => (curScene.cats || []).indexOf(p.cat) >= 0);
-    // 真实原文优先；同组内按球队交错轮转，避免皇马扎堆、让巴萨/马竞/西甲各队都能露面
+    // 难度筛选：只列出本场景里实际出现的难度，从易到难
+    const sceneAll = PASSAGES.filter(p => (curScene.cats || []).indexOf(p.cat) >= 0);
+    const levels = ['A2', 'B1', 'B2'].filter(l => sceneAll.some(p => p.level === l));
+    const fav = progress.favClub || '';
+    let html = '<div class="passage-filters"><span class="pf-label">难度</span>' +
+      '<button class="pf-btn' + (passageLevelFilter === 'all' ? ' active' : '') + '" data-lv="all">全部</button>';
+    levels.forEach(l => {
+      html += '<button class="pf-btn' + (passageLevelFilter === l ? ' active' : '') + '" data-lv="' + l + '">' + l + '</button>';
+    });
+    html += '</div>';
+    if (fav) html += '<div class="fav-note">已优先显示你支持的 ' + esc(fav) + ' 语篇</div>';
+
+    let base = passageLevelFilter === 'all' ? sceneAll : sceneAll.filter(p => p.level === passageLevelFilter);
+    // 真实原文优先；同组内按球队交错轮转，避免皇马扎堆
     const byReal = base.filter(p => p.real), byWritten = base.filter(p => !p.real);
     const interleave = arr => {
       const groups = {};
       arr.forEach(p => { const k = p.club || '综合'; (groups[k] = groups[k] || []).push(p); });
-      const keys = Object.keys(groups), out = [];
+      // 主队排到最前，其余按原顺序
+      const keys = Object.keys(groups).sort((a, b) => {
+        if (a === fav) return -1;
+        if (b === fav) return 1;
+        return 0;
+      });
+      const out = [];
       let i = 0;
       while (out.length < arr.length) {
         keys.forEach(k => { if (groups[k][i]) out.push(groups[k][i]); });
@@ -457,26 +557,35 @@
       }
       return out;
     };
-    const list = interleave(byReal).concat(interleave(byWritten));
-    if (!list.length) { pane.innerHTML = emptyState('文', '这个场景的语篇正在补充中'); return; }
-    let html = '<div class="passage-list">';
-    list.forEach(p => {
-      const done = !!progress.passagesDone[p.id];
-      const c = PASSAGE_CATS[p.cat] || { color: '#0b7a52' };
-      const clubColor = clubColorOf(p.club);
-      const badge = p.real
-        ? '<span class="pc-real">官网原文</span>'
-        : '<span class="pc-written">教学编写</span>';
-      html += '<button class="passage-card" data-passage="' + esc(p.id) + '" style="border-left-color:' + esc(c.color) + '">' +
-        '<div class="pc-top"><span class="pc-club" style="background:' + clubColor + '">' + esc(p.club || '综合') + '</span>' +
-        '<span class="pc-level">' + esc(p.level) + '</span>' + badge + (done ? '<span class="pc-done">已精读</span>' : '') + '</div>' +
-        '<div class="pc-title">' + esc(p.title) + '</div>' +
-        '<div class="pc-src">' + esc(p.source) + '</div>' +
-        '<div class="pc-foot"><span>' + (p.paras || []).length + ' 段</span>' +
-        '<span>' + (p.paras || []).reduce((s, x) => s + x.words.length, 0) + ' 词</span></div></button>';
-    });
-    html += '</div>';
-    pane.innerHTML = html;
+    let list = interleave(byReal).concat(interleave(byWritten));
+    // 主队整体提前（真实组里若有主队，把它提到最前）
+    if (fav) {
+      list = list.filter(p => p.club === fav).concat(list.filter(p => p.club !== fav));
+    }
+    if (!list.length) { pane.innerHTML = html + emptyState('文', '这个难度下暂时没有语篇，换个难度试试'); }
+    else {
+      html += '<div class="passage-list">';
+      list.forEach(p => {
+        const done = !!progress.passagesDone[p.id];
+        const clubColor = clubColorOf(p.club);
+        const badge = p.real
+          ? '<span class="pc-real">官网原文</span>'
+          : '<span class="pc-written">教学编写</span>';
+        html += '<button class="passage-card" data-passage="' + esc(p.id) + '">' +
+          '<div class="pc-top"><span class="pc-club" style="background:' + (fav && p.club === fav ? 'var(--accent)' : clubColor) + '">' + esc(p.club || '综合') + '</span>' +
+          '<span class="pc-level">' + esc(p.level) + '</span>' + badge + (done ? '<span class="pc-done">已精读</span>' : '') + '</div>' +
+          '<div class="pc-title">' + esc(p.title) + '</div>' +
+          '<div class="pc-src">' + esc(p.source) + '</div>' +
+          '<div class="pc-foot"><span>' + (p.paras || []).length + ' 段</span>' +
+          '<span>' + (p.paras || []).reduce((s, x) => s + x.words.length, 0) + ' 词</span></div></button>';
+      });
+      html += '</div>';
+      pane.innerHTML = html;
+    }
+    pane.querySelectorAll('[data-lv]').forEach(b => b.addEventListener('click', () => {
+      passageLevelFilter = b.dataset.lv;
+      renderScenePassages();
+    }));
     pane.querySelectorAll('[data-passage]').forEach(b => b.addEventListener('click', () => openPassage(b.dataset.passage)));
   }
   function clubColorOf(club) {
@@ -797,12 +906,31 @@
     session = { mode: 'lesson', title: l.title, questions: qs, index: 0, results: {}, correct: 0, lessonId: id };
     enterLesson();
   }
+  // 欠账排序：错词最优先，其次越不熟（level 低）越优先，再按逾期越久越优先
+  function priorityReviewItems() {
+    const now = Date.now();
+    const seen = {}, pool = [];
+    wrongItems().concat(dueItems()).forEach(it => {
+      if (seen[it._k]) return;
+      seen[it._k] = 1;
+      const s = progress.srs[it._k] || {};
+      const inWrong = !!progress.wrongBook[it._k];
+      const level = s.level || 0;
+      const overdueDays = s.due ? (now - s.due) / DAY : 0;
+      const score = (inWrong ? 1000 : 0) + (5 - Math.min(level, 5)) * 100 + Math.min(overdueDays, 30);
+      pool.push({ it, score });
+    });
+    pool.sort((a, b) => b.score - a.score);
+    return pool.map(x => x.it);
+  }
   function startReview() {
-    // 每天复习 = 所有错词（优先）+ 到期的词，去重后一起复习
-    const seen = {}, items = [];
-    wrongItems().concat(dueItems()).forEach(it => { if (!seen[it._k]) { seen[it._k] = 1; items.push(it); } });
+    // 每天复习 = 错词 + 到期词，按"最该记的"排序，一次消化一批 20 个
+    const items = priorityReviewItems();
     if (!items.length) { toast('今天没有要复习的词，先去学新内容吧'); return; }
-    session = { mode: 'review', title: '每日复习', questions: buildReviewQuestions(items), index: 0, results: {}, correct: 0 };
+    const batch = items.slice(0, 20);
+    const total = items.length;
+    const extra = total > 20 ? '（共 ' + total + ' 个欠账，这是最该记的 20 个）' : '';
+    session = { mode: 'review', title: '每日复习' + extra, questions: batch.map(it => makeQuestion(it)), index: 0, results: {}, correct: 0 };
     enterLesson();
   }
   function enterLesson() { showView('viewLesson'); renderQuestion(); }
@@ -934,7 +1062,10 @@
     const total = session.questions.length, acc = total ? Math.round(session.correct / total * 100) : 0;
     $('resultMedal').textContent = acc >= 80 ? '优秀' : (acc >= 60 ? '良好' : '继续加油');
     $('resultTitle').textContent = acc >= 80 ? '太棒了，通关！' : '关卡完成！';
-    $('resultSub').textContent = session.mode === 'review' ? '复习完成，记忆又加固了一层。' : '你又向听懂比赛迈进了一步。';
+    const rest = session.mode === 'review' ? priorityReviewItems().length : 0;
+    $('resultSub').textContent = session.mode === 'review'
+      ? (rest > 0 ? '这批清完了，还有 ' + rest + ' 个欠账，想继续就再点一次每日复习。' : '欠账全部清完，记忆又加固了一层。')
+      : '你又向听懂比赛迈进了一步。';
     $('resultCorrect').textContent = session.correct + '/' + total;
     $('resultOverlay').classList.remove('hidden');
   }
