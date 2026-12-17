@@ -58,6 +58,12 @@ __CSS__
       </button>
     </section>
 
+    <section class="section fav-section">
+      <div class="fav-head"><span class="fav-label">我支持哪支球队</span><span class="fav-sub" id="favHint">选一支，语篇优先给你看主队，界面也换成队服色</span></div>
+      <div class="fav-row" id="favRow"></div>
+      <div class="fav-crest-box" id="favCrestBox" hidden></div>
+    </section>
+
     <section class="section">
       <div class="section-head"><h2>本周足迹</h2><span class="sub" id="weekSub">坚持就是胜利</span></div>
       <div class="footprint-card">
@@ -71,7 +77,7 @@ __CSS__
     </section>
 
     <section class="section">
-      <div class="section-head"><h2>九大场景</h2><span class="sub">攒词 → 读真实语篇 → 入背诵</span></div>
+      <div class="section-head"><h2>十三场景</h2><span class="sub">攒词 → 读真实语篇 → 入背诵</span></div>
       <div class="scene-grid" id="sceneGrid"></div>
     </section>
 
