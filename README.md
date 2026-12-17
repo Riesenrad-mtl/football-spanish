@@ -8,7 +8,7 @@
 
 **直接用（最简单）** 双击 `index.html`，用浏览器打开就能用，推荐 Chrome 或 Edge。这是一个自包含的单文件，样式、功能和全部数据都在里面，拷到任何地方、断网都能打开。
 
-**装成桌面软件** 想要桌面图标和开始菜单入口，到本仓库的 [Releases 页面](https://github.com/Riesenrad-mtl/lvyin-spanish/releases) 下载 Windows 安装版，双击安装即可。详情见下方打包章节。
+**装成桌面软件** 想要桌面图标和开始菜单入口，到本仓库的 [Releases 页面](https://github.com/Riesenrad-mtl/football-spanish/releases) 下载 Windows 安装版，双击安装即可。详情见下方打包章节。
 
 ## 软件里有什么
 
